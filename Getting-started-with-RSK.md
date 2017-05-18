@@ -1,5 +1,3 @@
-# Starting with RSK Smart
-
 This introduction is intented to guide you through the process needed to create, publish and verify your first contract in RSK Smart network.
 
 ## Writting contracts

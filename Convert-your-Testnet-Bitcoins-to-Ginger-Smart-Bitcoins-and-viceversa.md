@@ -44,14 +44,14 @@ The process is popularly known as the 2-Way peg.
 9. Add the private key to your RSK node
     * Use the private key you got in the previous step
     * Execute the following two methods:
-    * $ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_importRawKey","params":["**RSKConvertedPrivateKey**", "**passPhraseToEncryptPrivKey**"],"id":71}' http://**RSKNode**:**RSKNodePort**
-    * $ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAddressAsReturnedByImportRawKey**", "**passPhraseJustUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**
+    * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_importRawKey","params":["**RSKConvertedPrivateKey**", "**passPhraseToEncryptPrivKey**"],"id":71}' http://**RSKNode**:**RSKNodePort**`
+    * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAddressAsReturnedByImportRawKey**", "**passPhraseJustUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**`
     * Note: rpc personal module should be enabled on the RSK node.
-10. Get your RSK address
-    * Your RSK address was shown to you when you used [https://utils.rsk.co](https://utils.rsk.co) and when you added the private key to the RSK node.
-11. Please note that if your node is configured with the database reset setting in true (check your RSK node configuration file), you will have to do this every time your node is restarted.
+10. Get your RSK account address
+    * Your RSK account address was shown to you when you used [https://utils.rsk.co](https://utils.rsk.co) and when you added the private key to the RSK node.
+11. Please note that if your node is configured with the database reset setting in true (check your RSK node configuration file), you will have add your private key to your node every time your node is restarted.
 12. Check that funds have arrived in RSK, executing the following command in the RSK command console:
-> web3.eth.getBalance("**RSKPublicAddress**");
+`> web3.eth.getBalance("**RSKAccountAddress**");`
     * RSK address must start with "0x". 
     * You have to wait for 10 BTC Testnet confirmations, and afterwards around 5 minutes until funds arrive in your RSK account.
 

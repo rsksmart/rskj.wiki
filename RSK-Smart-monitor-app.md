@@ -1,5 +1,3 @@
-# RSK Smart monitor app
-
 The monitor app allows you to get information about the current RSK Smart network (you can configure the tool to connect to a local network, the Tetsnet, the production network or any other), it's a *node js* application, in oder to run you first need to [install node.js](https://nodejs.org/) in your system.
 
 Then go to the directory utilities/explorer/ and run

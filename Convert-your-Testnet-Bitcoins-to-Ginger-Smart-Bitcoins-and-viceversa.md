@@ -1,3 +1,9 @@
+## Summary
+
+This document allows you to convert Testnet Bitcoins to RSK's Ginger Tesnet Smart Bitcoins and viceversa.
+The process is popularly known as the 2-Way peg.
+
+
 ## Requirements
 
 * You will need [bitcoin-qt](https://bitcoin.org/en/download) or [bitcoind](https://bitcoin.org/en/full-node) installed.

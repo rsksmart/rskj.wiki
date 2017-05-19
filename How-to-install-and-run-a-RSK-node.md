@@ -29,14 +29,13 @@ To do that follow the next steps:
 ![img](img/howToInstallAndRun/IdeaRskJWelcome.png)
 
 
-## Idea Run/Build configuration
+## IDEA Run/Build configuration
 
 We need to create a new configuration profile to run the node from IDEA.
-Part of the configuration information that needs to be provided is related to the node itself, you can find some configurations in the RSK utilities repo [here](https://github.com/rootstock/utilities)
-After download the utilities repo create a new configuration profile using the menu 
-- Run => Edit Configurations
+Part of the configuration information that needs to be provided is related to the node itself, you can find a sample configuration file on: /classes/production/rskj-core/config/rsk-sample.conf. Some settings need to be initialized and you can learn to do that here.
+Next step is to create a new configuration profile on IDEA, that can be done by clicking on *Run* -> *Edit Configurations* or as shown in the following picture:
 
-![img](img/edit%20configurations.png)
+![img](img/howToInstallAndRun/EditConfigs.png)
 
 Then set the diferent options like that:
 

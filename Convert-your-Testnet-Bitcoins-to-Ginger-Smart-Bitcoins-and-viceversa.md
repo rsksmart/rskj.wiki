@@ -35,15 +35,20 @@ The process is popularly known as the 2-Way peg.
     * The address that sent the BTC corresponds to the first input address in the tx. For instance, in [this transaction](https://www.blocktrail.com/tBTC/tx/01a3fb66c7b227e762b5ff429ed5936da0dd4efe9a70ea82337816974213e1da) the first input address is `mtZ81BSxSUr2BBhLhXGVwMQSVapgUEEuTn`.
     * The first input should spend a P2PKH (pay to public key hash) output, i.e. the most common output in bitcoin (Addresses in Testnet start with "m" or "n").
     * Copy the address.
-7. Get the private key of the address that sent the BTC executing the following command in a terminal:
-$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "dumpprivkey", "params": ["**btcAddressThatSentTheBtc**"] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332
-Yoy will get something like to this: cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV.
-8. Convert the private key to RSK format, using the following util: [https://utils.rsk.co](https://utils.rsk.co) 
-9. Add the private key you got in the previous step to your RSK node, executing the following two methods:
+7. Get the private key of the address that sent the BTC
+    * Execute the following command in a terminal:
+    * `$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "dumpprivkey", "params": ["**btcAddressThatSentTheBtc**"] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332`
+    * You will get something like to this: `cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV`.
+8. Convert the private key to RSK format
+    * Use the following util: [https://utils.rsk.co](https://utils.rsk.co) 
+9. Add the private key to your RSK node
+    * Use the private key you got in the previous step
+    * Execute the following two methods:
     * $ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_importRawKey","params":["**RSKConvertedPrivateKey**", "**passPhraseToEncryptPrivKey**"],"id":71}' http://**RSKNode**:**RSKNodePort**
-    * Note: rpc personal module should be enabled on the RSK node.
     * $ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAddressAsReturnedByImportRawKey**", "**passPhraseJustUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**
-10. The result is the public address in RSK format. In the following step, you can use this result, or use the address given as the result of the convertion of BTC to RSK private key.
+    * Note: rpc personal module should be enabled on the RSK node.
+10. Get your RSK address
+    * Your RSK address was shown to you when you used [https://utils.rsk.co](https://utils.rsk.co) and when you added the private key to the RSK node.
 11. Please note that if your node is configured with the database reset setting in true (check your RSK node configuration file), you will have to do this every time your node is restarted.
 12. Check that funds have arrived in RSK, executing the following command in the RSK command console:
 > web3.eth.getBalance("**RSKPublicAddress**");
@@ -77,7 +82,7 @@ $ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","param
             2. Run the "personal_dumpRawKey" command again.
 3. Convert the private key to BTC format using [https://utils.rsk.co](https://utils.rsk.co)
     * Run RskToBitcoinKeyUtils org.bitcoin.test *rskPrivateKey*
-    * Yoy should get something like "cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV"
+    * You should get something like "cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV"
 4. Import private key to bitcoind/bitcoin-qt rpc
 $ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importprivkey", "params": ["**privateKeyInBtcFormat**"] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332
 5. Send the funds you want to transfer from RSK to the Bridge contract. To do that 

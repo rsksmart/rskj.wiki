@@ -69,7 +69,7 @@ Congratulations! you're running a local RSK node :)
 
 In the previous steps we configured a single node and it was great but not very useful since the configuration used was not set for mining. As we know, mining is needed in order to publish contracts so let's configure our node to mine.
 
-A sample configuration for mining can be found in *\utilities\configs\miner1.conf* of [RSK utilities repo](https://github.com/rsksmart/utilities)
+A sample configuration for mining can be found in */utilities/configs/miner1.conf* of [RSK utilities repo](https://github.com/rsksmart/utilities)
 
 Like we did in the *RSK* configuration we created for IDEA we just fill the settings and that's all.
 

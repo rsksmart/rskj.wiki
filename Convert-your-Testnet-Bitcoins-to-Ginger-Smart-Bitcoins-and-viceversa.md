@@ -64,17 +64,15 @@ The process is popularly known as the 2-Way peg.
     * Obtaining the key from the configuration file
         * If you put your private key in the RSK node configuration file, you can get it from there.
         * See the `wallet` section of the configuration file, here is an example
-`
-wallet {
-   accounts = [
-       {
-           privateKey = "d19d0cc994e7be8497430f99018143dccf8533ac28a590c47f1a15800693387b"
-           publicKey = "041dc00e2027add16e8526e8b3f26af463a770899fdd11dc29f7862e39bfa4316608c76bc89521d75947233287698426fb7dd9acd34f794735235e00f75e28962d"
-           address = "db26f581cae26d743691cf327bdf517914fdba1f"
-       }
-   ]
-}
-`
+    wallet {
+       accounts = [
+           {
+               privateKey = "d19d0cc994e7be8497430f99018143dccf8533ac28a590c47f1a15800693387b"
+               publicKey = "041dc00e2027add16e8526e8b3f26af463a770899fdd11dc29f7862e39bfa4316608c76bc89521d75947233287698426fb7dd9acd34f794735235e00f75e28962d"
+               address = "db26f581cae26d743691cf327bdf517914fdba1f"
+           }
+       ]
+    }
     * Obtaining a private key added with personal_importRawKey or with web3.personal.newAccount()
         * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_dumpRawKey","params":["**RSKAccountAddressStartingWith0x**"],"id":71}' http://**RSKNode**:**RSKNodePort**`
         * If you get an "Address private key is locked or could not be found in this node" message:

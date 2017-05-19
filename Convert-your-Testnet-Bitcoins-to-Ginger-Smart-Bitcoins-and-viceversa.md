@@ -1,5 +1,3 @@
-# 2-Way peg instructions for users [Testnet]
-
 ## Requirements
 
 * You will need [bitcoin-qt](https://bitcoin.org/en/download) or [bitcoind](https://bitcoin.org/en/full-node) installed.

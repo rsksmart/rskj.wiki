@@ -1,5 +1,5 @@
 Next step to create our own contracts is to run a RSK node and publish our contracts there.
-In order to do that we need to download RskJ from [here](https://github.com/rsksmart/rskj).
+In order to do that we need to download RskJ from [here](https://github.com/rsksmart/rskj) and ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj).
 Once we have the code we need to compile and run it, to do that we can use the command line or IntelliJ IDEA.
 
 ## Running RSK node using IntelliJ IDEA
@@ -18,12 +18,12 @@ Check for JAVA_HOME environment variable to be set, JDK minimum required version
 
 ## Opening IDEA
 
-After open IDEA we need to load the RSKj project, this can be done by using the *Import project* option in IDEA
+After opening IDEA we need to load the RskJ project, this can be done by using the *Import project* option in IDEA
 To do that follow the next steps:
 
-- Go to *File* -> *New* -> *Import Project*
-- Browse the RSKj code and select *rootstockj/build.gradle* file
-- Within the dialog select the *Import Project from gradle* then press OK
+- Go to *File* -> *New* -> *Project from Existing Sources...*
+- Browse the RskJ code and select *Import project from external model* -> *Gradle*
+- Within the dialog select *Use default gradle wrapper* and then press Finish
 
 ![img](img/IDEA_RSK_loaded.png)
 

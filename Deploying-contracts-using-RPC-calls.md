@@ -51,28 +51,28 @@ To publish our contract we will use the [*eth_sendTransaction*](https://github.c
 
 And should be enought and the result will be something like this
 
-````javascript
+```javascript
 {
   "jsonrpc": "2.0",
   "id": 1,
   "result": "0x6755e3fa3a927b0b0c43764fc014334fd00cc121ec645566776ec2c8c2ae41c2"
 }
-`````
+```
 
 This *result* is the contract address, you must use it to get the contract information
 
-````javascript
+```javascript
 {
 	"jsonrpc" : "2.0",
 	"method" : "eth_getTransactionReceipt",
 	"params" : ["0x6755e3fa3a927b0b0c43764fc014334fd00cc121ec645566776ec2c8c2ae41c2"],
 	"id" : 1
 }
-````
+```
 
 Then it returns
 
-````javascript
+```javascript
 {
   "jsonrpc": "2.0",
   "id": 1,
@@ -89,13 +89,14 @@ Then it returns
     "to": "0x00",
     "root": "0x9182b4ffc855052ce52ad12d38eb2de42f068f3b6df9c218e7dba46fc404be21"
   }
-}````
+}
+```
 
 From here we get the contract address, in this case *0x73ec81da0c72dd112e06c09a6ec03b5544d26f05*
 
 Then we call the contract
 
-````javascript
+```javascript
 {
 	"jsonrpc" : "2.0",
 	"method" : "eth_call",
@@ -105,7 +106,7 @@ Then we call the contract
 		}, "latest"],
 	"id" : 1
 }
-````
+```
 
 
 

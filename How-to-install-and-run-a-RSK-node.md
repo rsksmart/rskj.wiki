@@ -32,7 +32,8 @@ To do that follow the next steps:
 ## IDEA Run/Build configuration
 
 We need to create a new configuration profile to run the node from IDEA.
-Part of the configuration information that needs to be provided is related to the node itself, you can find a sample configuration file on: /classes/production/rskj-core/config/rsk-sample.conf. Some settings need to be initialized and you can learn to do that here.
+Part of the configuration information that needs to be provided is related to the node itself, you can find a sample configuration file on: /classes/production/rskj-core/config/rsk-sample.conf. Some settings need to be initialized and you can learn to do that [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
+
 Next step is to create a new configuration profile on IDEA, that can be done by clicking on *Run* -> *Edit Configurations* or as shown in the following picture:
 
 ![img](img/howToInstallAndRun/EditConfigs.png)
@@ -46,16 +47,9 @@ Then set the options as shown below:
 - Working directory: /path/to/code/rskJ
 - Use classpath of module: rskj-core_main
 
-## Configuring node
-
-As you can see the VM Options targets the directory where the node1.conf file is localted, this file contains configuration details from our node.
-Open this file and change the location for Solidity compiler with yours 
-
-```` solc.path = "F:/Code/RSK/solidity-windows" ````
-
 ## Running the node
 
-We are ready to run the node using IDEA, just press the *start* button at the right of the configuration we've just created
+We are ready to run the node using IDEA, just press the *Start* button at the right of the configuration we've just created.
 
 ![img](img/run%20node.png)
 

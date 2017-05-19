@@ -26,7 +26,7 @@ To do that follow the next steps:
 - Browse the RskJ code and select *Import project from external model* -> *Gradle*
 - Within the dialog select *Use default gradle wrapper* and then press *Finish*.
 
-![img](img/IDEA_RSK_loaded.png)
+![img](img/howToInstallAndRun/IdeaRskJWelcome.png)
 
 
 ## Idea Run/Build configuration

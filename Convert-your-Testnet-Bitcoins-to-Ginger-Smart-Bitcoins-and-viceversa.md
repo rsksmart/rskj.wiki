@@ -58,7 +58,7 @@ The process is popularly known as the 2-Way peg.
 ## Sending money from RSK to BTC
 
 1. Check if your bitcoind/bitcoin-qt already has your private key 
-Note: if you have transferred funds from BTC to RSK, and you are now using the same RSK account address that received the funds to transfer back to BTC, then the BTC funds will be received at the original BTC address that sent the funds to RSK. If this is your case, and you have not deleted your bitcoind/bitcoin-qt database, you don’t need to obtain your private key nor add it to bitcoind/bitcoin-qt since it is already there, and you can skip steps until step #5. 
+    * If you have transferred funds from BTC to RSK, and you are now using the same RSK account address that received the funds to transfer back to BTC, then the BTC funds will be received at the original BTC address that sent the funds to RSK. If this is your case, and you have not deleted your bitcoind/bitcoin-qt database, you don’t need to obtain your private key nor add it to bitcoind/bitcoin-qt since it is already there, and you can skip steps until step #5. 
 2. Obtain the private key of the RSK sender account:
     * A sample private key is `1e1f57ca1bc380a6c79eb14668fe5756328583df91f524ee6a7a35ee11bd04f6`
     * Obtaining the key from the configuration file

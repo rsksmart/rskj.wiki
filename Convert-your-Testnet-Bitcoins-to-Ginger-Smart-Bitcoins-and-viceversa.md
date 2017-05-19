@@ -18,42 +18,41 @@ The process is popularly known as the 2-Way peg.
     * `$ **<path_to_bitcoind>**/bitcoind --testnet -server -rpcuser=**yourUser** -rpcpassword=**yourPassword**`
 2. Wait for the Bitcoin blockchain to be up-to-date.
 3. Make sure you have some Testnet BTCs to spend.
-4. Send a tx from bitcoind/bitcoin-qt to the federation address
+4. Send a tx from bitcoind/bitcoin-qt to the federation address.
     * Federation address is: `2NBPystfboREksK6hMCZesfH444zB3BkUUm`
     * Minimum value is: 0.01 BTC
     * If using bitcoin-qt press "Send" button and follow the instructions on screen
     * If using bitcoind, execute the following command: `$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "**sendtoaddress**", "params": ["**2NBPystfboREksK6hMCZesfH444zB3BkUUm**", <**valueToSend>** ] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332`
-5. Get the tx hash
+5. Get the bitcoin tx hash.
     * If using bitcoin-qt:
         * Go to the "Transactions" pane, right click on the tx and click the menu option “Copy transaction id”.
         * You will get something similar to this: `01a3fb66c7b227e762b5ff429ed5936da0dd4efe9a70ea82337816974213e1da`. Paste this id in a text document or similar, you will need this in the next step.
         * In case the id ends with `-000`, remove this trail and keep the rest of the id.
     * If using bitcoind you will get the tx hash when you execute the *"sendtoaddress"* method in the previous step.
-6. Get the BTC address that sent the BTC
+6. Get the BTC address that sent the BTC.
     * Open a web browser and go to: [https://www.blocktrail.com/tBTC](https://www.blocktrail.com/tBTC) or to any other Bitcoin Testnet block explorer. 
     * Search for the tx id obtained in the previous step.
     * The address that sent the BTC corresponds to the first input address in the tx. For instance, in [this transaction](https://www.blocktrail.com/tBTC/tx/01a3fb66c7b227e762b5ff429ed5936da0dd4efe9a70ea82337816974213e1da) the first input address is `mtZ81BSxSUr2BBhLhXGVwMQSVapgUEEuTn`.
     * The first input should spend a P2PKH (pay to public key hash) output, i.e. the most common output in bitcoin (Addresses in Testnet start with "m" or "n").
     * Copy the address.
-7. Get the private key of the address that sent the BTC
+7. Get the private key of the address that sent the BTC.
     * Execute the following command in a terminal:
     * `$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "dumpprivkey", "params": ["**btcAddressThatSentTheBtc**"] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332`
     * You will get something like to this: `cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV`.
-8. Convert the private key to RSK format
+8. Convert the private key to RSK format.
     * Use the following util: [https://utils.rsk.co](https://utils.rsk.co) 
-9. Add the private key to your RSK node
+9. Add the private key to your RSK node (optional).
     * Use the private key you got in the previous step
     * Execute the following two methods:
     * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_importRawKey","params":["**RSKConvertedPrivateKey**", "**passPhraseToEncryptPrivKey**"],"id":71}' http://**RSKNode**:**RSKNodePort**`
     * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAddressAsReturnedByImportRawKey**", "**passPhraseJustUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**`
     * Note: rpc personal module should be enabled on the RSK node.
-10. Get your RSK account address
+10. Get your RSK account address.
     * Your RSK account address was shown to you when you used [https://utils.rsk.co](https://utils.rsk.co) and when you added the private key to the RSK node.
 11. Please note that if your node is configured with the database reset setting in true (check your RSK node configuration file), you will have add your private key to your node every time your node is restarted.
-12. Check that funds have arrived in RSK, executing the following command in the RSK command console:
-`> web3.eth.getBalance("**RSKAccountAddress**");`
-    * RSK address must start with "0x". 
+12. Check that funds have arrived in RSK
     * You have to wait for 10 BTC Testnet confirmations, and afterwards around 5 minutes until funds arrive in your RSK account.
+    * Execute the following command in the RSK command console: `> web3.eth.getBalance("**RSKAccountAddress**");` (RSK account address must start with "0x"). 
 
 
 ## Sending money from RSK to BTC

@@ -63,7 +63,8 @@ Note: if you have transferred funds from BTC to RSK, and you are now using the s
     * A sample private key is `1e1f57ca1bc380a6c79eb14668fe5756328583df91f524ee6a7a35ee11bd04f6`
     * Obtaining the key from the configuration file
         * If you put your private key in the RSK node configuration file, you can get it from there.
-        * See the "wallet" section of the configuration file, here is an example
+        * See the `wallet` section of the configuration file, here is an example
+`
 wallet {
    accounts = [
        {
@@ -73,17 +74,16 @@ wallet {
        }
    ]
 }
+`
     * Obtaining a private key added with personal_importRawKey or with web3.personal.newAccount()
-        * $ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_dumpRawKey","params":["**RSKAddressStartingWith0x**"],"id":71}' http://**RSKNode**:**RSKNodePort**
+        * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_dumpRawKey","params":["**RSKAccountAddressStartingWith0x**"],"id":71}' http://**RSKNode**:**RSKNodePort**`
         * If you get an "Address private key is locked or could not be found in this node" message:
-            * Unlock the account:
-$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAddressStartingWith0x**", "**passPhraseUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**
-            * Run the "personal_dumpRawKey" command again.
+            * Unlock the account: `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAddressStartingWith0x**", "**passPhraseUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**`
+            * Run the `personal_dumpRawKey` command again.
 3. Convert the private key to BTC format using [https://utils.rsk.co](https://utils.rsk.co)
-    * Run RskToBitcoinKeyUtils org.bitcoin.test *rskPrivateKey*
-    * You should get something like "cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV"
+    * You should get something like `cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV`
 4. Import private key to bitcoind/bitcoin-qt rpc
-$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importprivkey", "params": ["**privateKeyInBtcFormat**"] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332
+    * `$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importprivkey", "params": ["**privateKeyInBtcFormat**"] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332`
 5. Send the funds you want to transfer from RSK to the Bridge contract. To do that 
 connect to the RSK command console of your node and run:
 > web3.eth.sendTransaction({from: **'sourceRSKAddress'**, to: '**bridgeContractAddress**', gasPrice: 1, gas: 100000, value:**amountToSendExpressedInWei**, data:'80af2871'});

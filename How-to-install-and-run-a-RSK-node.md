@@ -65,7 +65,7 @@ If everything is OK you should see the debug information like that
 
 Congratulations! you're running a local RSK node :)
 
-### Running your own *miner* local network
+## Running your own *mining* local network
 
 In the previous steps we configured a single node, this is great but not very useful, in order to mine and publish contracts we will need more than one single node, fortunately we can run 3 nodes very easy from IDEA.
 

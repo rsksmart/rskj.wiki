@@ -37,14 +37,14 @@ Primary key fingerprint: 1A92 D894 2171 AFA9 51A8  5736 5DEC F441 5E3B 8FA4
 
 ## Verify the `configure.sh` script
 
-Linux:
+Linux
 ```bash
 $ sha256sum --check SHA256SUMS.asc 
 configure.sh: OK
 sha256sum: WARNING: 19 lines are improperly formatted
 ```
  
-MacOs:
+MacOs
 ```bash   
 $ shasum --check SHA256SUMS.asc
 configure.sh: OK

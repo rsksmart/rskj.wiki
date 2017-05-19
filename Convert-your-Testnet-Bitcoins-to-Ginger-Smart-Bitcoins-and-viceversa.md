@@ -33,7 +33,7 @@ The process is popularly known as the 2-Way peg.
     * Open a web browser and go to: [https://www.blocktrail.com/tBTC](https://www.blocktrail.com/tBTC) or to any other Bitcoin Testnet block explorer. 
     * Search for the tx id obtained in the previous step.
     * The address that sent the BTC corresponds to the first input address in the tx. For instance, in [this transaction](https://www.blocktrail.com/tBTC/tx/01a3fb66c7b227e762b5ff429ed5936da0dd4efe9a70ea82337816974213e1da) the first input address is `mtZ81BSxSUr2BBhLhXGVwMQSVapgUEEuTn`.
-The first input should spend a P2PKH (pay to public key hash) output, i.e. the most common output in bitcoin (Addresses in Testnet start with "m" or “n”).
+    * The first input should spend a P2PKH (pay to public key hash) output, i.e. the most common output in bitcoin (Addresses in Testnet start with "m" or "n").
     * Copy the address.
 7. Get the private key of the address that sent the BTC executing the following command in a terminal:
 $ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "dumpprivkey", "params": ["**btcAddressThatSentTheBtc**"] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332

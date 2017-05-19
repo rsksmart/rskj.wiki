@@ -29,7 +29,7 @@ With the online editor you can write and verify the syntax, compile and see the 
 ## Installing RSK node locally
 
 In order to publish contracts you need a RSK Smart node running locally. You can create a local network (with 3 local nodes without any external connection) or connect to the RSK Ginger Testnet.
-You can find the details on how to do that [here](/runningnode.md).
+You can find the details on how to do that [here](How-to-install-and-run-a-RSK-node).
 
 
 After the node is running in your local machine (as a local network or connected to the Ginger Testnet) you are ready to create and publish your first contract.

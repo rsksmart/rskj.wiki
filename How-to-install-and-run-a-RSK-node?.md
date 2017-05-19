@@ -1,5 +1,3 @@
-# How to install and run a RSK node?
-
 Next step to create our own contracts is to run a RSK node and publish our contracts there.
 In order to do that we need to download RSKj from [here](https://github.com/rootstock/rootstockJ)
 Once we have the code we need to compile and run it, to do that we can do it manually (using the command line) or use IntelliJ IDEA.

@@ -84,12 +84,12 @@ wallet {
     * You should get something like `cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV`
 4. Import private key to bitcoind/bitcoin-qt rpc
     * `$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importprivkey", "params": ["**privateKeyInBtcFormat**"] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332`
-5. Send the funds you want to transfer from RSK to the Bridge contract. To do that 
-connect to the RSK command console of your node and run:
-> web3.eth.sendTransaction({from: **'sourceRSKAddress'**, to: '**bridgeContractAddress**', gasPrice: 1, gas: 100000, value:**amountToSendExpressedInWei**, data:'80af2871'});
-    * Source RSK address must start with "0x". 
-    * Bridge contract address is 0x0000000000000000000000000000000001000006 . Note: The bridge contract address will soon change to 0x0000000000000000000000000000000001000006 so please ask RSK support if the address has already changed.
-    * Minimum recommended value is: 100000000000000000 wei
+5. Send the funds you want to transfer from RSK to the Bridge contract. 
+    * Connect to the RSK command console of your node and run:
+    * `> web3.eth.sendTransaction({from: **'sourceRSKAccountAddress'**, to: '**bridgeContractAddress**', gasPrice: 1000, gas: 100000, value:**amountToSendExpressedInWei**});
+    * Source RSK account address must start with "0x". 
+    * Bridge contract address is `0x0000000000000000000000000000000001000006`. 
+    * Minimum value is: 5000000000000000 wei SBTC (0.005 SBTC)
     * The returned value is the RSK tx hash.
 6. Check you received the funds on bitcoind/bitcoin-qt
     * Wait 10 RSK confirmations and then wait for around 10 minutes until funds arrive in RSK. It may take longer if a lot of transfers from RSK to BTC are being done at the same time.

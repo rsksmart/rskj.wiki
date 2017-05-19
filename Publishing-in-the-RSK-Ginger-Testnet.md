@@ -1,5 +1,3 @@
-# Publishing in the RSK Testnet
-
 You can publish your contracts in the RSK Testnet using any of the different approaches we've seen before, you just need to change certain configuration parámeters.
 
 ## Connection your RSK Smart node to the Testnet

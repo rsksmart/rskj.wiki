@@ -39,7 +39,7 @@ Next step is to create a new configuration profile on IDEA, that can be done by 
 
 Then set the options as shown below:
 
-![img](img/AddNewConfig.png)
+![img](img/howToInstallAndRun/AddNewConfig.png)
 
 - Main Class: co.rsk.Start
 - VM Options: -Drsk.conf.file=/path/to/rsk-sample.conf

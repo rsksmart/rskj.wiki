@@ -92,7 +92,7 @@ Then it returns
 }
 ```
 
-From here we get the contract address, in this case *0x73ec81da0c72dd112e06c09a6ec03b5544d26f05*
+From here we get the contract address, in this case `0x73ec81da0c72dd112e06c09a6ec03b5544d26f05`
 
 Then we call the contract
 

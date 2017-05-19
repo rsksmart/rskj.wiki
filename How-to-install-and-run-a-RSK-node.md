@@ -6,7 +6,7 @@ In order to do that we need to:
 
 Once we have the code we need to compile and run it either from the [command line](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-from-command-line) or [using IntelliJ IDEA](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-using-intellij-idea).
 
-To finish this guide an explanation on how to run a mining local network and how to monitor it is provided.
+To finish this guide an explanation on [how to run a mining local network](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-your-own-mining-local-network) and how to monitor it is provided.
 
 ## Running RSK node from command line
 

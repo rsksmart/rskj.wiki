@@ -4,7 +4,7 @@ In order to do that we need to:
 - Download RskJ from [here](https://github.com/rsksmart/rskj) 
 - Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 
-Once we have the code we need to compile and run it either from the command line or using IntelliJ IDEA.
+Once we have the code we need to compile and run it either from the [command line](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-from-command-line) or using IntelliJ IDEA.
 
 To finish this guide an explanation on how to run a mining local network and how to monitor it is provided.
 

@@ -29,7 +29,7 @@ To do that follow the next steps:
 ![img](img/howToInstallAndRun/IdeaRskJWelcome.png)
 
 
-## IDEA Run/Build configuration
+## IDEA Build/Run configuration
 
 We need to create a new configuration profile to run the node from IDEA.
 Part of the configuration information that needs to be provided is related to the node itself, you can find a sample configuration file on: /classes/production/rskj-core/config/rsk-sample.conf. Some settings need to be initialized and you can learn to do that [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).

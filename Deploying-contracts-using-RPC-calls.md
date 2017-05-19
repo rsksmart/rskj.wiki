@@ -13,9 +13,9 @@ As we mentioned earlier RSK Smart is compatible with Ethereum protocol so, if yo
 Open Postman and type "http://localhost:4444" this is the default RSK Smart local node port and in the *body* tab write.
 Set the HTTP method to *POST*
 
-````javascript
+```javascript
 '{"jsonrpc":"2.0","method":"eth_coinbase","params":[],"id":64}'
-````
+```
 
 ![img](img/RPC_coinbase.PNG)
 

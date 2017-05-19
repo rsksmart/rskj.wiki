@@ -1,4 +1,3 @@
-# Testing RSK Smart contracts using Truffle
 This document is intented to provide an introduction about how to create, debug, test and publish RSK Smart Contracts.
 
 ## Downloading Truffle?

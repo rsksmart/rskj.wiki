@@ -1,5 +1,8 @@
-Next step to create our own contracts is to run a RSK node and publish our contracts there.
-In order to do that we need to download RskJ from [here](https://github.com/rsksmart/rskj) and ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
+To create our own contracts we need to compile them, run a RSK node and publish our contracts there.
+In order to do that we need to:
+- Install Solidity compiler as explained [here](https://github.com/rsksmart/rskj/wiki/Install-Solidity-compiler)
+- Download RskJ from [here](https://github.com/rsksmart/rskj) 
+- Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 
 Once we have the code we need to compile and run it, to do that we can use the command line or IntelliJ IDEA.
 
@@ -8,14 +11,6 @@ Once we have the code we need to compile and run it, to do that we can use the c
 Let's download [IntelliJ IDEA](https://www.jetbrains.com/idea/#chooseYourEdition)
 
 Once IDEA is installed in your system you can procede to compile and run the node.
-
-### Solidity compiler
-We will need to compile our contracts, this task is done by using the [Solidity compiler](https://solidity.readthedocs.io/en/develop/installing-solidity.html#binary-packages), so first download the corresponding version of Solc from the [download page](https://github.com/ethereum/solidity/releases).
-Download the compiler and remember the location, we need to configure this value in our node later.
-
-*Windows:*
-Check for JAVA_HOME environment variable to be set, JDK minimum required version is 8.
-
 
 ## Opening IDEA
 

@@ -19,7 +19,7 @@ The process is popularly known as the 2-Way peg.
 2. Wait for the Bitcoin blockchain to be up-to-date.
 3. Make sure you have some Testnet BTCs to spend.
 4. Send a tx from bitcoind/bitcoin-qt to the federation address
-    * Federation address is: 2NBPystfboREksK6hMCZesfH444zB3BkUUm
+    * Federation address is: `2NBPystfboREksK6hMCZesfH444zB3BkUUm`
     * Minimum value is: 0.01 BTC
     * If using bitcoin-qt press "Send" button and follow the instructions on screen
     * If using bitcoind, execute the following command: `$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "**sendtoaddress**", "params": ["**2NBPystfboREksK6hMCZesfH444zB3BkUUm**", <**valueToSend>** ] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332`

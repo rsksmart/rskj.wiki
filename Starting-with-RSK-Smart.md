@@ -43,7 +43,7 @@ We have a detailed reference on how to develop your contracts using Truffle [her
 
 ## Publishing your contracts using RSK Console
 
-If you don't want to use Truffle you can create your contracts with any text editor (or the online editor) compile and publish directly to the RSK Smart network using the [RSK Console](/console.md).
+If you don't want to use Truffle you can create your contracts with any text editor (or the online editor) compile and publish directly to the RSK Smart network using the [RSK Console](RSK-Console).
 
 ## Using RPC calls
 

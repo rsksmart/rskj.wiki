@@ -2,7 +2,7 @@ First of all, thanks for using RskJ!
 
 Please follow the links below to get started with RSK:
 
-- [How to compile and run an RSK node locally](/How-to-install-and-run-a-RSK-node) 
+- [How to compile and run an RSK node locally](/rsksmart/How-to-install-and-run-a-RSK-node) 
 - Getting started with Smart Contracts development
 - Convert your Testnet Bitcoins to Ginger Smart Bitcoins and viceversa
 

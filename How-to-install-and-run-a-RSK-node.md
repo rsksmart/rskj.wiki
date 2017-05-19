@@ -37,14 +37,13 @@ Next step is to create a new configuration profile on IDEA, that can be done by 
 
 ![img](img/howToInstallAndRun/EditConfigs.png)
 
-Then set the diferent options like that:
+Then set the options as shown below:
 
-![img](img/idea%20configuration.png)
+![img](img/AddNewConfig.png)
 
 - Main Class: co.rsk.Start
-- VM Options: -Drsk.conf.file=F:\Code\RSK\utilities-master\utilities-master\configs\node1.conf
-- Program arguments: -rpc
-- Working directory: F:\Code\RSK\rootstockJ
+- VM Options: -Drsk.conf.file=/path/to/rsk-sample.conf
+- Working directory: /path/to/code/rskJ
 - Use classpath of module: rskj-core_main
 
 ## Configuring node

@@ -53,10 +53,11 @@ We are ready to run the node using IDEA, just press the *Start* button at the ri
 
 ![img](img/howToInstallAndRun/Run.png)
 
-If everything is correct you should see the debug information like that
-![img](img/node%20running.png)
+If everything is OK you should see the debug information like that
 
-Congratulations! you're running a local RSK node!
+![img](img/howToInstallAndRun/Running.png)
+
+Congratulations! you're running a local RSK node :)
 
 ## Running your own *miner* local network
 

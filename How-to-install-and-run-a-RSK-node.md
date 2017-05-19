@@ -51,7 +51,7 @@ Then set the options as shown below:
 
 We are ready to run the node using IDEA, just press the *Start* button at the right of the configuration we've just created.
 
-![img](img/run%20node.png)
+![img](img/howToInstallAndRun/Run.png)
 
 If everything is correct you should see the debug information like that
 ![img](img/node%20running.png)

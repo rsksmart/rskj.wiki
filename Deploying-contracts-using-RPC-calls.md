@@ -1,4 +1,4 @@
-This document is intented to show how to publish RSK Smart contracts using RPC calls, if you'are looking for a more friendly way you may take a look at [Truffle framework](/truffle.md).
+This document is intented to show how to publish RSK Smart contracts using RPC calls, if you'are looking for a more friendly way you may take a look at [Truffle framework](Testing-RSK-Smart-Contracts-using-Truffle).
 
 ## RPC Client
 

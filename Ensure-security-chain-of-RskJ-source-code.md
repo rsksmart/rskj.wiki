@@ -1,6 +1,9 @@
 For Linux based OS (Ubuntu for example) it's recommended to install `gnupg-curl` in order to download the key through HTTPS.
 
-## Download RSK Release Signing Key public key. (use gpg v1 because gpg v2 has a bug with import throught https)
+## Download RSK Release Signing Key public key. 
+
+We recommend using GPG v1 because GPG v2 has a bug with import throught https
+
 ``` bash
 $ gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 5DECF4415E3B8FA4
 gpg: requesting key 5E3B8FA4 from https server secchannel.rsk.co

@@ -1,5 +1,5 @@
 This introduction is intented to guide you through the process needed to create, publish and verify your first contract in RSK Smart network.
-We will start with the basics on how to install tools and the different options you have to develop your contracts, if you already know that you can just jump directly to the [Smart Contracts part](/smartcontracts.md).
+We will start with the basics on how to install tools and the different options you have to develop your contracts, if you already know that you can just jump directly to the [Smart Contracts part](Creating-Smart-Contracts-in-RSK).
 
 ## Writing contracts
 

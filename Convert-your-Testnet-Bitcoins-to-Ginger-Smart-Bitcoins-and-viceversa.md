@@ -8,26 +8,25 @@ The process is popularly known as the 2-Way peg.
 
 * You will need [bitcoin-qt](https://bitcoin.org/en/download) or [bitcoind](https://bitcoin.org/en/full-node) installed.
 * You will need RPC access to an RSK node
-* You will need [web3 ](https://github.com/ethereum/wiki/wiki/JavaScript-API)to interact with the node.
+* You will need [web3](https://github.com/ethereum/wiki/wiki/JavaScript-API)to interact with the node.
 
 
 ## Sending money from BTC to RSK
 
 1. Start *bitcoin-qt* or *bitcoind* on Bitcoin Testnet, e.g.:
-    * $ **<path_to_bitcoin-qt>**/Bitcoin-Qt --testnet -server -rpcuser=**yourUser** -rpcpassword=**yourPassword**
-    * $ **<path_to_bitcoind>**/bitcoind --testnet -server -rpcuser=**yourUser** -rpcpassword=**yourPassword**
+    * `$ **<path_to_bitcoin-qt>**/Bitcoin-Qt --testnet -server -rpcuser=**yourUser** -rpcpassword=**yourPassword**`
+    * `$ **<path_to_bitcoind>**/bitcoind --testnet -server -rpcuser=**yourUser** -rpcpassword=**yourPassword**`
 2. Wait for the Bitcoin blockchain to be up-to-date.
 3. Make sure you have some Testnet BTCs to spend.
 4. Send a tx from bitcoind/bitcoin-qt to the federation address
     * Federation address is: 2NBPystfboREksK6hMCZesfH444zB3BkUUm
     * Minimum value is: 0.01 BTC
     * If using bitcoin-qt press "Send" button and follow the instructions on screen
-    * If using bitcoind, execute the following command: 
-$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "**sendtoaddress**", "params": ["**2N3QJcH1V5RoV4Jva1nhBVs7DPN9Ek5zF5x**", <**valueToSend>** ] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332
+    * If using bitcoind, execute the following command: `$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "**sendtoaddress**", "params": ["**2NBPystfboREksK6hMCZesfH444zB3BkUUm**", <**valueToSend>** ] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332`
 5. Get the tx hash
     * If using bitcoin-qt:
         * Go to the "Transactions" pane, right click on the tx and click the menu option “Copy transaction id”.
-        * You will get something similar to this: 01a3fb66c7b227e762b5ff429ed5936da0dd4efe9a70ea82337816974213e1da. Paste this id in a text document or similar, you will need this in the next step.
+        * You will get something similar to this: `01a3fb66c7b227e762b5ff429ed5936da0dd4efe9a70ea82337816974213e1da`. Paste this id in a text document or similar, you will need this in the next step.
         * In case the id ends with "-000", remove this trail and keep the rest of the id.
     * If using bitcoind you will get the tx hash when you execute the *"sendtoaddress"* method in the previous step.
 6. Get the BTC address that sent the BTC

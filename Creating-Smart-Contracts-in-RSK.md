@@ -1,5 +1,3 @@
-# Creating Smart Contracts in RSK Smart
-
 ## Structure of a smart contract
 
 As we mentioned before RSK Smart contracts are compatible with Ethereum contracts, in this part we will show the basics about some key concept, it is not intented to teach all the details about Solidity or Smart contracts, it's just and introduction.

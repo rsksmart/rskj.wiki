@@ -38,7 +38,7 @@ After the node is running in your local machine (as a local network or connected
 ### Truffle framework
 
 There is an open source tool called Truffle that that faciliates development a lot since it allows you to connect to your local RSK Smart node and call the compiler, run unit tests and publish your contracts in a very easy way.
-We have a detailed reference on how to develop your contracts using Truffle [here](/Testing-RSK-Smart-Contracts-using-Truffle).
+We have a detailed reference on how to develop your contracts using Truffle [here](Testing-RSK-Smart-Contracts-using-Truffle).
 
 
 ## Publishing your contracts using RSK Console

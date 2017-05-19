@@ -58,12 +58,12 @@ The process is popularly known as the 2-Way peg.
 ## Sending money from RSK to BTC
 
 1. Check if your bitcoind/bitcoin-qt already has your private key 
-Note: if you have transferred funds from BTC to RSK, and you are now using the same RSK address that received the funds to transfer back to BTC, then the BTC funds will be received at the original BTC address that sent the funds to RSK. If this is your case, and you have not deleted your bitcoind/bitcoin-qt database, you don’t need to obtain your private key nor add it to bitcoind/bitcoin-qt since it is already there, and you can skip steps until step #5. 
+Note: if you have transferred funds from BTC to RSK, and you are now using the same RSK account address that received the funds to transfer back to BTC, then the BTC funds will be received at the original BTC address that sent the funds to RSK. If this is your case, and you have not deleted your bitcoind/bitcoin-qt database, you don’t need to obtain your private key nor add it to bitcoind/bitcoin-qt since it is already there, and you can skip steps until step #5. 
 2. Obtain the private key of the RSK sender account:
-    * A sample private key is "1e1f57ca1bc380a6c79eb14668fe5756328583df91f524ee6a7a35ee11bd04f6"
+    * A sample private key is `1e1f57ca1bc380a6c79eb14668fe5756328583df91f524ee6a7a35ee11bd04f6`
     * Obtaining the key from the configuration file
-        1. If you put your private key in the RSK node configuration file, you can get it from there.
-        2. See the "wallet" section of the configuration file, here is an example
+        * If you put your private key in the RSK node configuration file, you can get it from there.
+        * See the "wallet" section of the configuration file, here is an example
 wallet {
    accounts = [
        {
@@ -74,11 +74,11 @@ wallet {
    ]
 }
     * Obtaining a private key added with personal_importRawKey or with web3.personal.newAccount()
-        3. $ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_dumpRawKey","params":["**RSKAddressStartingWith0x**"],"id":71}' http://**RSKNode**:**RSKNodePort**
-        4. If you get an "Address private key is locked or could not be found in this node" message:
-            1. Unlock the account:
+        * $ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_dumpRawKey","params":["**RSKAddressStartingWith0x**"],"id":71}' http://**RSKNode**:**RSKNodePort**
+        * If you get an "Address private key is locked or could not be found in this node" message:
+            * Unlock the account:
 $ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAddressStartingWith0x**", "**passPhraseUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**
-            2. Run the "personal_dumpRawKey" command again.
+            * Run the "personal_dumpRawKey" command again.
 3. Convert the private key to BTC format using [https://utils.rsk.co](https://utils.rsk.co)
     * Run RskToBitcoinKeyUtils org.bitcoin.test *rskPrivateKey*
     * You should get something like "cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV"

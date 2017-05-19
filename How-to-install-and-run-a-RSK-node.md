@@ -1,6 +1,6 @@
 Next step to create our own contracts is to run a RSK node and publish our contracts there.
-In order to do that we need to download RSKj from [here](https://github.com/rsksmrt/rskj).
-Once we have the code we need to compile and run it, to do that we can do it manually (using the command line) or use IntelliJ IDEA.
+In order to do that we need to download RskJ from [here](https://github.com/rsksmart/rskj).
+Once we have the code we need to compile and run it, to do that we can use the command line or IntelliJ IDEA.
 
 ## Running RSK node using IntelliJ IDEA
 
@@ -13,7 +13,7 @@ We will need to compile our contracts, this task is done by using the [Solidity 
 Download the compiler and remember the location, we need to configure this value in our node later.
 
 *Windows:*
-Check for JAVA_HOME environment variable to be set, JDK minimal version is 8.
+Check for JAVA_HOME environment variable to be set, JDK minimum required version is 8.
 
 
 ## Opening IDEA

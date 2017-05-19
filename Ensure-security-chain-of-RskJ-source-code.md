@@ -25,7 +25,10 @@ sub   4096R/9FC3E7C2 2017-05-16 [expires: 2022-05-15]
 
 ## Move to the root directory where the code was downloaded
 
-## Verify the `SHA256SUMS.asc` signature
+## Verify signature
+
+Located in `SHA256SUMS.asc` file.
+
 ```bash
 $ gpg2 --verify SHA256SUMS.asc 
 gpg: Signature made mar 16 may 2017 16:47:56 ART
@@ -35,7 +38,9 @@ Primary key fingerprint: 1A92 D894 2171 AFA9 51A8  5736 5DEC F441 5E3B 8FA4
      Subkey fingerprint: D135 DDC0 B54D 6EF3 5901  52DF 67D0 6695 A44D CC86
 ```
 
-## Verify the `configure.sh` script
+## Verify script
+
+Located in `./configure.sh` file.
 
 Linux
 ```bash

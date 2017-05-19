@@ -83,11 +83,10 @@ To setup more mining nodes two more configurations (miner2.conf and miner3.conf)
 
 ### Running miners
 
-We have now 3 different configurations for different miners, now the funny part, let's run our local RSK Smart network.
-Go to *Run configuration* button again and start all the miners configuration one after the other
+We have now three configurations for different miners, now the funny part, let's run our local RSK Smart network.
+Go to *Run configuration* button again and start all the miners configurations one after the other.
 
-![img](/img/runningminer1.png)
-
+Congratulations! you're running a local RSK mining party :)
 
 ## Checking the local network using the monitor
 

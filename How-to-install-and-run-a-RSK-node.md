@@ -1,5 +1,5 @@
 Next step to create our own contracts is to run a RSK node and publish our contracts there.
-In order to do that we need to download RskJ from [here](https://github.com/rsksmart/rskj) and ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj).
+In order to do that we need to download RskJ from [here](https://github.com/rsksmart/rskj) and ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 
 Once we have the code we need to compile and run it, to do that we can use the command line or IntelliJ IDEA.
 

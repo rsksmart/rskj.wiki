@@ -27,10 +27,11 @@ The process is popularly known as the 2-Way peg.
     * If using bitcoin-qt:
         * Go to the "Transactions" pane, right click on the tx and click the menu option “Copy transaction id”.
         * You will get something similar to this: `01a3fb66c7b227e762b5ff429ed5936da0dd4efe9a70ea82337816974213e1da`. Paste this id in a text document or similar, you will need this in the next step.
-        * In case the id ends with "-000", remove this trail and keep the rest of the id.
+        * In case the id ends with `-000`, remove this trail and keep the rest of the id.
     * If using bitcoind you will get the tx hash when you execute the *"sendtoaddress"* method in the previous step.
 6. Get the BTC address that sent the BTC
-    * Open a web browser and go to: [https://www.blocktrail.com/tBTC/tx/<txHashObtainedInThePreviousStep>](https://www.blocktrail.com/tBTC/tx/txHashObtainedInThePreviousStep)*.* Please note that you have to append the url with the tx id obtained in the previous step.
+    * Open a web browser and go to: [https://www.blocktrail.com/tBTC](https://www.blocktrail.com/tBTC) or to any other Bitcoin Testnet block explorer. 
+    * Search for the tx id obtained in the previous step.
     * The address that sent the BTC corresponds to the first input address in the tx. For instance, in [this transaction](https://www.blocktrail.com/tBTC/tx/01a3fb66c7b227e762b5ff429ed5936da0dd4efe9a70ea82337816974213e1da) the first input address is mtZ81BSxSUr2BBhLhXGVwMQSVapgUEEuTn.
 The first input should spend a P2PKH (pay to public key hash) output, ie the most common output in bitcoin (addresses in Testnet start with "m" or “n”).
     * Copy the address.

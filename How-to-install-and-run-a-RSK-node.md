@@ -67,20 +67,13 @@ Congratulations! you're running a local RSK node :)
 
 ## Running your own *mining* local network
 
-In the previous steps we configured a single node, this is great but not very useful, in order to mine and publish contracts we will need more than one single node, fortunately we can run 3 nodes very easy from IDEA.
+In the previous steps we configured a single node and it was great but not very useful since the configuration used was not set for mining. As we know, mining is needed in order to publish contracts so let's configure our node to mine.
 
-Like we did in the *RSK* configuration we created for IDEA we just follow the same process three times for that we will the the configuration files locates at utilities/config path from the *utilities* repo we downloaded before.
+A sample configuration for mining can be found in *\utilities\configs\miner1.conf* of [RSK utilities repo](https://github.com/rsksmart/utilities)
 
-- \utilities\configs\miner1.conf
-- \utilities\configs\miner2.conf
-- \utilities\configs\miner3.conf
+Like we did in the *RSK* configuration we created for IDEA we just fill the settings and that's all.
 
-just set the value of *VM options* param in IDEA configuration to target each file a new configuration, don't forget to check the configuration value for Solidity compiler like we did before
-````
-solc.path
-````
-
-Copy the existing *RSK* configuration
+In IDEA copy the existing *RSK* configuration
 
 ![img](/img/copyideaconfiguration.png)
 
@@ -88,7 +81,7 @@ Change the *VM options* for the first miner node
 
 ![img](/img/miner1config.png)
 
-change the configuration name, the repeat the process for the other two configurations, then your're done.
+To setup more mining nodes two more configurations (miner2.conf and miner3.conf) can be found on the Utilities repo. Repeat the same process used for miner1 and your local mining network is ready to go!
 
 ### Running miners
 

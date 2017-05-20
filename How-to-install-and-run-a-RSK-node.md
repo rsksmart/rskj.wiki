@@ -94,11 +94,17 @@ Congratulations! you're running a local RSK mining party :)
 
 ## Checking the local network using the monitor
 
-With the monitor [app running](monitorapp.md), go to the Internet browser and navigate to http://localhost:3000
+First step is to setup and run the monitor app as explained [here](https://github.com/rsksmart/utilities/tree/master/explorer)
 
-If everything is correct you will see 3 nodes running like this
+If everything is correct you will see the app running and synchronizing like this
 
-By default the *Monitor app* is connect to port 4444 this is the default port for miner 1, you can change this value to connect to any other of the miners
+![ExplorerStart](img/howToInstallAndRun/ExplorerStart.png)
+
+and the welcome page as shown below
+
+![ExplorerBrowser](img/howToInstallAndRun/ExplorerBrowser.png)
+
+Note. By default the *Monitor app* is connected to port 4444 this is the default port for miner 1, you can change this value to connect to any other of the miners
 
  - Miner 1: 4444
  - Miner 2: 4445

@@ -83,7 +83,7 @@ And change the *VM options* for the miner node
 
 ![img](img/howToInstallAndRun/Miner1Conf.png)
 
-To setup more mining nodes two more configurations (miner2.conf and miner3.conf) can be found on the utilities repo. Repeat the same process used for miner1 and your local mining network is ready to go!
+To setup more mining nodes two more configurations ([miner2.conf](configs/miner2.conf) and [miner3.conf](configs/miner3.conf)) can be found on the utilities repo. Repeat the same process used for miner1 and your local mining network is ready to go!
 
 ### Running miners
 

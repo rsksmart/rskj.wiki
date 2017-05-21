@@ -90,6 +90,7 @@ The process is popularly known as the 2-Way peg.
     * Source RSK account address must start with "0x". 
     * Bridge contract address is `0x0000000000000000000000000000000001000006`. 
     * Minimum value is: 5000000000000000 wei SBTC (0.005 SBTC)
+    * The gas price `1000` is just a recommended gas price to start with, if your transaction is not mined, try a higher gas price. 
     * The returned value is the RSK tx hash.
 6. Check you received the funds on bitcoind/bitcoin-qt
     * Wait 10 RSK confirmations and then wait for around 10 minutes until funds arrive in RSK. It may take longer if a lot of transfers from RSK to BTC are being done at the same time.

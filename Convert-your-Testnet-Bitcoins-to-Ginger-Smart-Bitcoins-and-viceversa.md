@@ -75,11 +75,10 @@ The process is popularly known as the 2-Way peg.
              ]
           }
       ```
-
     * Obtaining a private key added with personal_importRawKey or with web3.personal.newAccount()
         * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_dumpRawKey","params":["**RSKAccountAddressStartingWith0x**"],"id":71}' http://**RSKNode**:**RSKNodePort**`
         * If you get an "Address private key is locked or could not be found in this node" message:
-            * Unlock the account: `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAddressStartingWith0x**", "**passPhraseUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**`
+            * Unlock the account: `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAccountAddressStartingWith0x**", "**passPhraseUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**`
             * Run the `personal_dumpRawKey` command again.
 3. Convert the private key to BTC format using [https://utils.rsk.co](https://utils.rsk.co)
     * You should get something like `cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV`
@@ -87,7 +86,7 @@ The process is popularly known as the 2-Way peg.
     * `$ curl --user **yourUser**:**yourPassword**  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "importprivkey", "params": ["**privateKeyInBtcFormat**"] }' -H 'content-type: text/plain;' http://**bitcoinIpAddress**:18332`
 5. Send the funds you want to transfer from RSK to the Bridge contract. 
     * Connect to the RSK command console of your node and run:
-    * `> web3.eth.sendTransaction({from: **'sourceRSKAccountAddress'**, to: '**bridgeContractAddress**', gasPrice: 1000, gas: 100000, value:**amountToSendExpressedInWei**});
+    * `> web3.eth.sendTransaction({from: **'sourceRSKAccountAddress'**, to: '**bridgeContractAddress**', gasPrice: 1000, gas: 100000, value:**amountToSendExpressedInWei**});`
     * Source RSK account address must start with "0x". 
     * Bridge contract address is `0x0000000000000000000000000000000001000006`. 
     * Minimum value is: 5000000000000000 wei SBTC (0.005 SBTC)

@@ -45,7 +45,7 @@ The process is popularly known as the 2-Way peg.
     * Use the private key you got in the previous step
     * Execute the following two methods:
     * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_importRawKey","params":["**RSKConvertedPrivateKey**", "**passPhraseToEncryptPrivKey**"],"id":71}' http://**RSKNode**:**RSKNodePort**`
-    * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAddressAsReturnedByImportRawKey**", "**passPhraseJustUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**`
+    * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAddressAsReturnedByImportRawKey**", "**passPhraseJustUsedToEncryptPrivKey**", ""],"id":71}' http://**RSKNode**:**RSKNodePort**`
     * Note: rpc personal module should be enabled on the RSK node.
 10. Get your RSK account address.
     * Your RSK account address was shown to you when you used [https://utils.rsk.co](https://utils.rsk.co) and when you added the private key to the RSK node.
@@ -78,7 +78,7 @@ The process is popularly known as the 2-Way peg.
     * Obtaining a private key added with personal_importRawKey or with web3.personal.newAccount()
         * `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_dumpRawKey","params":["**RSKAccountAddressStartingWith0x**"],"id":71}' http://**RSKNode**:**RSKNodePort**`
         * If you get an "Address private key is locked or could not be found in this node" message:
-            * Unlock the account: `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAccountAddressStartingWith0x**", "**passPhraseUsedToEncryptPrivKey**", "0"],"id":71}' http://**RSKNode**:**RSKNodePort**`
+            * Unlock the account: `$ curl -X POST --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["**RSKAccountAddressStartingWith0x**", "**passPhraseUsedToEncryptPrivKey**", ""],"id":71}' http://**RSKNode**:**RSKNodePort**`
             * Run the `personal_dumpRawKey` command again.
 3. Convert the private key to BTC format using [https://utils.rsk.co](https://utils.rsk.co)
     * You should get something like `cNbFnUdfYFMzZRd2QtcmnErMuEJuraxk784fTbSPyd5xWzt1AxyV`

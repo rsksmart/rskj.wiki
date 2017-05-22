@@ -1,4 +1,4 @@
-# Connecting a an RSK node to the Testnet
+# Connecting a RSK node to the Testnet
 
 There are 2 ways to install and run the rsk node:
 

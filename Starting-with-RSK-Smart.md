@@ -26,15 +26,6 @@ There is an online editor/compiler for Solidity that can be very useful for begi
 With the online editor you can write and verify the syntax, compile and see the resulting code, it's a very good tool for learning Solidity.
 
 
-## Installing RSK node locally
-
-In order to publish contracts you need a RSK Smart node running locally. You can create a local network (with 3 local nodes without any external connection) or connect to the RSK Ginger Testnet.
-You can find the details on how to do that [here](How-to-install-and-run-a-RSK-node).
-
-
-After the node is running in your local machine (as a local network or connected to the Ginger Testnet) you are ready to create and publish your first contract.
-
-
 ### Truffle framework
 
 There is an open source tool called Truffle that facilitates development a lot since it allows you to connect to your local RSK Smart node and call the compiler, run unit tests and publish your contracts in a very easy way.

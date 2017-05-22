@@ -1,0 +1,72 @@
+Gradle building
+===============
+
+*Setup instructions for gradle build in docker container.*
+
+This is a deterministic build process used to build RSK node .jar file. It provides a way to be reasonable sure that the jar is built from GitHub rskJ repository. It also makes sure that the same tested dependencies are used and statically built into the executable.
+
+It's strongly suggested to follow the steps by yourself to avoid any kind of contamination in the process.
+
+Table of Contents
+-----------------
+- [Install Docker](#install-docker)
+- [Build the environment docker container](#build-container)
+- [Run Build](#run-build)
+- [Check Results](#check-results)
+
+Install Docker
+--------------
+Depending on your OS, you can install docker following the official docker guide:
+
+- [Mac](https://docs.docker.com/docker-for-mac/install/)
+- [Windows](https://docs.docker.com/docker-for-windows/install/)
+- [Ubuntu](https://docs.docker.com/engine/installation/linux/ubuntu/)
+- [CentOS](https://docs.docker.com/engine/installation/linux/centos/)
+- [Fedora](https://docs.docker.com/engine/installation/linux/fedora/)
+- [Debian](https://docs.docker.com/engine/installation/linux/debian/)
+- [Others](https://docs.docker.com/engine/installation/#platform-support-matrix)
+
+Build Container
+---------------
+Create a ```Dockerfile``` to setup the build environment
+
+```Dockerfile
+FROM ubuntu:16.04
+
+RUN apt-get update -y && \
+    apt-get install -y git openjdk-8-jdk=8u131-b11-0ubuntu1.16.04.2 && \
+    rm -rf /var/lib/apt/lists/* && \
+    apt-get autoremove -y && \
+    apt-get clean
+```
+
+If you are not familiar with Docker or the ```Dockerfile``` format: what this does is use the Ubuntu 16.04 base image and install git and openjdk-8, required for building RSK node. You will notice that ```openjdk-8-jdk``` has a fixed version numbers in order to avoid problems caused by newer packages upstream.
+
+The next step is to create an actual image from this ```Dockerfile``` running the following command:
+```bash
+sudo docker build -t buildmachine . 
+```
+
+Run build
+---------
+In order to run the reproducible build in our reproducible environment you must go to the rskJ repository root directory and then run:
+```bash
+sudo docker run -v $(pwd):/rskj -w /rskj buildmachine:latest ./gradlew shadow reproducible
+```
+
+This may take several minutes to complete. What is done is:
+- Place in the rskj repository root because we need Gradle and the project.
+- ```-v $(pwd):/rskj``` mount our current directory to the ```/rskj``` directory in the container.
+- ```-w /rskj``` sets ```/rskj``` as the working directory in the container.
+- ```buildmachine:latest``` means that we use the lastest version with the tag buildmachine.
+
+Check Results
+-------------
+After running the build process, a jar file will be created in ```./rskj-core/build/libs/```
+
+You can check the sha256 sum of the result file and compare it to the one published by RSK for that version.
+```bash
+$ sha256sum rskj-core/build/libs/rskj-core-0.2.0-GINGER-all.jar
+62a5a84e3422431da2be286dd562fbe1b2a1fc7d60e324fa6da1c97fd9e25304  rskj-core/build/libs/rskj-core-0.2.0-GINGER-all.jar
+```
+If you check inside the jar file, you will find that the dates of the files are the same as the version commit you are using.

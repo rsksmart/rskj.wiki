@@ -623,7 +623,7 @@ Now just migrate the current contract we've been working so far
 truffle migrate
 ````
 
-![img](img/trufflemigratersk.md)
+![img](img/trufflemigratersk.png)
 
 Congratulations, you've deployed your first contract into a RSK network!
 

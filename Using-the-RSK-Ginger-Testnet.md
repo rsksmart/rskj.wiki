@@ -7,7 +7,7 @@ There are 2 ways to install and run the rsk node:
 # Using rskj ubuntu package
 You can download the rskj ubuntu package for Ginger 0.2.0 from [here](https://github.com/rsksmart/rskj/releases). 
 
-Once the installer has been downloaded, you have to install the dependencies. In this version you can find:
+Once the installer has been downloaded, you should install the dependencies. The dependencies are:
 
 For ubuntu xenial:
  * openjdk-8-jdk
@@ -17,9 +17,9 @@ For ubuntu trusty:
  * oracle-java8-installer
  * solc (>=0.4.9)
 
-When the dependencies are installed, placed in the directory where you have the .deb file and run for example
+Once the dependencies are installed, move to the directory where you have the .deb file and run:
 ```base
-$ dpkg -i rskj_0.2.0.xenial_amd64.deb
+$ dpkg -i rskj_0.2.0.yourUbuntuVersionName_amd64.deb
 ```
 
 The installer will configure your node in the following paths:

@@ -19,7 +19,7 @@ You can find a more complete list [here](https://solidity.readthedocs.io/en/deve
 
 ## Online in-browser compiler
 
-There is an online editor/compiler for Solidity that can be very useful for beginners or if you don't want to install any additional tool, this can be found [here](https://remix.ethereum.org/)
+There is an online editor/compiler for Solidity that can be very useful for beginners. It does not requires to install any additional tool and it can be found [here](https://remix.ethereum.org/)
 
 ![img](img/soliditybrowser.png)
  

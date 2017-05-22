@@ -71,7 +71,7 @@ You can use the generated values to replace in the config file:
 
 Other values that should be configured are:
 * `<DATABASE_PATH>` should be replaced with the path to the directory where the database will be stored.
-* `<SOLC_PATH>` should be replaced with the path to the directory where the solidity compiler binary is installed.
+* `<SOLC_PATH>` should be replaced with the path to the solidity compiler binary.
 * `<COINBASE_SECRET>` should be replaced with any random string.
 
 When everything is configured, you can run the node by executing

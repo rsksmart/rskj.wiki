@@ -1,9 +1,9 @@
 In order to compile the code and run it, you will need to:
-- Install Solidity compiler as explained [here](https://github.com/rsksmart/rskj/wiki/Install-Solidity-compiler)
+- First of all it is need to install [Solidity compiler](https://solidity.readthedocs.io/en/develop/installing-solidity.html#binary-packages). Different version of Solc can be downloaded from the [download page](https://github.com/ethereum/solidity/releases). Please remember the location, it will needed later to configure the RskJ node. (if you are using Windows, remember to check for JAVA_HOME environment variable to be set. JDK minimum required version is 8.)
 - Clone RskJ source code from [here](https://github.com/rsksmart/rskj) 
 - Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 
-After following the previous steps you can compile and run the code either from the [command line](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-from-command-line) or [using IntelliJ IDEA](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-using-intellij-idea).
+After the previous steps you can compile and run the code either from the [command line](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-from-command-line) or [using IntelliJ IDEA](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-using-intellij-idea).
 
 Finally, you can start working on a [local RSK network](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-your-own-mining-local-network). See the [here] instructions on how to monitor it (https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-your-own-mining-local-network).
 

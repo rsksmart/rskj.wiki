@@ -10,7 +10,8 @@ There are 2 ways to install the rsk node:
 ## Installing rskj ubuntu package.
 You can download the rskj ubuntu package for Ginger 0.2.0 from [here](https://github.com/rsksmart/rskj/releases). 
 
-Once the installer has been downloaded, you have to install the dependencies. In this version are:
+Once the installer has been downloaded, you have to install the dependencies. In this version you can find:
+
 For ubuntu xenial:
  * openjdk-8-jdk
  * solc (>= 0.4.9)
@@ -27,7 +28,7 @@ $ dpkg -i rskj_0.2.0.xenial_amd64.deb
 The installer will configure your node in the following paths:
  * `/etc/rsk`: There directory where the config files will be placed.
  * `/usr/share/rsk`: The directory where the rskj jar will be placed.
- * `/var/lib/rsk/database`: The directory where the database will be stored
+ * `/var/lib/rsk/database`: The directory where the database will be stored.
  * `/var/log/rsk`: The directory where the logs will be stored.
 
  To start the node:
@@ -50,10 +51,10 @@ The installer will configure your node in the following paths:
 
 The fatjar could be downloaded from [here](https://github.com/rsksmart/rskj/releases) or compiling using a reproducible way from [[here|Reproducible-Build]]
 
-Once you have the jar, you must install solc and java 8 jdk and the download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf)
+Once you have the jar, you should install solc and java 8 jdk and download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf)
 
-When solc and java8 are installed, you have complete your configuration by generating your node keys and indentifiers.
-The following command create an unique identifier for the node and generates a valid key to be used.
+When solc and java8 are installed, you should complete your configuration by generating your node keys and indentifiers.
+The following command creates an unique identifier for the node and generates a valid key to be used:
 
 ```bash
 $ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
@@ -72,7 +73,7 @@ With the generated values you have to replace in the config file:
 Other values that have to be configured are:
 * `<DATABASE_PATH>` have to be replaced with the path to the directory where the database will be stored.
 * `<SOLC_PATH>` have to be replaced with the path to the directory where the solidity compiler binary is installed.
-* `<COINBASE_SECRET>` with some random string
+* `<COINBASE_SECRET>` with any random string.
 
 When everything is configured, you can run the node by excecuting
 ```bash

@@ -23,7 +23,7 @@ $ dpkg -i rskj_0.2.0.yourUbuntuVersionName_amd64.deb
 ```
 
 The installer will configure your node in the following paths:
- * `/etc/rsk`: There directory where the config files will be placed.
+ * `/etc/rsk`: The directory where the config files will be placed.
  * `/usr/share/rsk`: The directory where the rskj jar will be placed.
  * `/var/lib/rsk/database`: The directory where the database will be stored.
  * `/var/log/rsk`: The directory where the logs will be stored.

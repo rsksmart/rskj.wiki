@@ -11,17 +11,17 @@ This will run the monitor app that will allow you to be able to get different in
 
 Check the browser [http://localhost:3000/](http://localhost:3000/)
 
-![img](/img/monitorapp.png)
+![img](img/monitorapp.png)
 
 ## Checking accounts
  
  The monitor app shows a lot of useful information, like the accounts visible from the current node, go to the *Accounts* tab
  
- ![img](/img/monitoraccounts.png)
+ ![img](img/monitoraccounts.png)
  
  Click in any link to see the account details, like balance and address
  
- ![img](/img/monitoraccountdetail.png)
+ ![img](img/monitoraccountdetail.png)
  
  You can also perform operations like transfer Bitcoins between accounts from here, or see transactions.
  

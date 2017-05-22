@@ -1,4 +1,4 @@
-This page gives an introductions about how to create, debug, test and publish smart contacts on RSK.
+This page gives an introduction about how to create, debug, test and publish smart contacts on RSK.
 
 ## Truffle:
  Truffle is a framework that helps you write, test and deploy smart contracts. It is compatible with RSK Smart. It can be downloaded from [here](https://github.com/trufflesuite/truffle).

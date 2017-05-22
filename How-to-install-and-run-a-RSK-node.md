@@ -1,12 +1,11 @@
-To create our own contracts we need to compile them, run a RSK node and publish our contracts there.
-In order to do that we need to:
+In order to compile the code and run it, you will need to:
 - Install Solidity compiler as explained [here](https://github.com/rsksmart/rskj/wiki/Install-Solidity-compiler)
-- Download RskJ from [here](https://github.com/rsksmart/rskj) 
+- Clone RskJ source code from [here](https://github.com/rsksmart/rskj) 
 - Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 
-Once we have the code we need to compile and run it either from the [command line](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-from-command-line) or [using IntelliJ IDEA](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-using-intellij-idea).
+After following the previous steps you can compile and run the code either from the [command line](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-from-command-line) or [using IntelliJ IDEA](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-using-intellij-idea).
 
-To finish this guide an explanation on [how to run a mining local network](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-your-own-mining-local-network) and [how to monitor it](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-your-own-mining-local-network) is provided.
+Finally, you can start working on a [local RSK network](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-your-own-mining-local-network). See the [here] instructions on how to monitor it (https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-your-own-mining-local-network).
 
 ## Running RSK node from command line
 

@@ -8,7 +8,7 @@ There are 2 ways to install and run the rsk node:
  * [Using rskj fatjar](#Using-rskj-fatjar) (or compiling it yourself).
 
 
-## Using rskj ubuntu package
+# Using rskj ubuntu package
 You can download the rskj ubuntu package for Ginger 0.2.0 from [here](https://github.com/rsksmart/rskj/releases). 
 
 Once the installer has been downloaded, you have to install the dependencies. In this version you can find:

@@ -1,5 +1,3 @@
-# Conecting your node to Ginger TestNet
-
 There are 2 ways to install and run the rsk node:
 
  * [Using rskj ubuntu package](#using-rskj-ubuntu-package)

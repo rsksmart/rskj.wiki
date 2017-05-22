@@ -2,7 +2,7 @@ First of all, thanks for using RskJ!
 
 Please follow the links below to get started with RSK:
 
-- [Join the RSK Ginger Testnet](Join-the-RSK-Ginger-Testnet) 
+- [Install rskj and join the RSK Ginger Testnet](Join-the-RSK-Ginger-Testnet) 
 - [Compile and run a RSK node locally](Compile-and-run-a-RSK-node-locally) 
 - [Getting started with Smart Contracts development](Starting-with-RSK-Smart) 
 

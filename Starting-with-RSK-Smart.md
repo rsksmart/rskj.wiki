@@ -34,11 +34,11 @@ We have a detailed reference on how to develop your contracts using Truffle [her
 
 ## Publishing your contracts using RSK Console
 
-If you don't want to use Truffle you can create your contracts with any text editor (or the online editor) compile and publish directly to the RSK Smart network using the [RSK Console](RSK-Console).
+If you don't want to use Truffle you can create your contracts with any text editor (or the online editor), compile them and publish directly to the RSK Smart network using the [RSK Console](RSK-Console).
 
 ## Using RPC calls
 
-The last option to develop your contracts is using the standard RPC protocol (full compatible with Ethereum) with any tool you want like cURL, [Postman](https://www.getpostman.com/) or Fiddler (windows only).
+Another option to develop your contracts is using the standard RPC protocol (full compatible with Ethereum) with any tool you want like cURL, [Postman](https://www.getpostman.com/) or Fiddler (windows only).
 For a detailed introduction on how to deploy contracts using RPC calls [go here](Deploying-contracts-using-RPC-calls).
 
 

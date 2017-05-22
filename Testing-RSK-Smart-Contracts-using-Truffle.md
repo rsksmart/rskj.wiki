@@ -1,20 +1,12 @@
-This document is intented to provide an introduction about how to create, debug, test and publish RSK Smart Contracts.
-
-## Downloading Truffle?
-* [Truffle](https://github.com/trufflesuite/truffle)
-* [RSK Smart node](/runningnode.md)
-* [TestRPC](https://github.com/ethereumjs/testrpc)
-
+This page gives an introductions about how to create, debug, test and publish smart contacts on RSK.
 
 ## Truffle:
- Truffle is a framework intented to help you to write, test and deploy Smart Contracts and it's compatible with RSK Smart.
- 
+ Truffle is a framework that helps you write, test and deploy smart contracts. It is compatible with RSK Smart. It can be downloaded from [here](https://github.com/trufflesuite/truffle).
 
 ## TestRPC:
+TestRPC is an in-memory blockchain that provides a fast alternative to test your contracts, since you don't have to wait for mining or get Gas to publish your contracts in real network. Download it [here](https://github.com/ethereumjs/testrpc).
 
-TestRPC is an in-memory blockchain that provides a fast alternative to test your contracts, since you don't have to wait for mining or get Gas to publish your contracts in real network.
-
-It's a very good idea to develop our contracts against TestRPC then publish them to the Testnet and finally to the production network, keep in mind that you will spend (potentially) money while you publish and use your contracts in the production network.
+It is a normally a good idea to first develop your smart contracts against TestRPC, then deploy and test them againt a local RSK network and finally publish them to the Testnet.
 
 
 ### Running TestRPC
@@ -25,7 +17,7 @@ Once TestRPC is installed in your local environment you can call it just typing
 testrpc
 ```
 
-![img](/img/testrpcrunning.png)
+![img](img/testrpcrunning.png)
 
 As you can see as soon we run testrpc the can see a list of available account that are already created and ready to use, and also que port where TestRPC is running, the default port is 8545
 
@@ -202,7 +194,7 @@ The next command we will try is ````truffle test```` to run the unit tests that 
 
 ```` truffle test ````
 
-![](/img/truffle%20test.png)
+![](img/truffle%20test.png)
 
 As you can see Truffle shows us the results of all the ran tests and their espectations.
 
@@ -225,7 +217,7 @@ contract HelloWorld {
 }
 ````
 
-![img](/img/helloworld.png)
+![img](img/helloworld.png)
 
 Press the *Contract* tab, the in-browser editor automatically compiles the code you write and in this tab you can see the resulting bytecode, interface and Web3 deploy.
 
@@ -284,7 +276,7 @@ and
 
 ````truffle migrate````
 
-![img](/img/trufflemigrate.png)
+![img](img/trufflemigrate.png)
 
 Now our contract is in the blockchain (in this case it's inmediatly publish since TestRPC is slightly different) so, how can we do *something* with the contract?
 
@@ -296,7 +288,7 @@ In order to use or verify our contract we need to interact with the node itself,
 
 ```` truffle console ````
 
-![img](/img/truffleconsole.png)
+![img](img/truffleconsole.png)
 
 now we can send command, first let get the number of the last block
 
@@ -326,7 +318,7 @@ hello;
 ````
 now we get something like this
 
-![img](/img/helloworlddeployed.png)
+![img](img/helloworlddeployed.png)
 
 This is all the information of our contract including the address.
 We can also get the address doing that
@@ -557,11 +549,11 @@ There's a special URL intented to give you free Bitcoins to spend in the Testnet
 
 [http://faucet.rsk.co/](http://faucet.rsk.co/)
 
-![img](/img/faucet1.png)
+![img](img/faucet1.png)
 
 Enter your address and redeem free Bitcoins
 
-![img](/img/faucet2.png)
+![img](img/faucet2.png)
 
 
 After a moment you should have some free credit to start publishing contracts
@@ -584,7 +576,7 @@ then
 ```` javascript
 node sync3nodes.js
 ````
-![img](/img/3nodessync.png)
+![img](img/3nodessync.png)
 
 As you can see the three nodes have the same blocknumber, so there are synced correctly.
 
@@ -631,7 +623,7 @@ Now just migrate the current contract we've been working so far
 truffle migrate
 ````
 
-![img](/img/trufflemigratersk.md)
+![img](img/trufflemigratersk.md)
 
 Congratulations, you've deployed your first contract into a RSK network!
 
@@ -682,16 +674,12 @@ store.get();
 We can algo look the same details using the [Explorer tool](monitorapp.md)
 
 
-Now we know the basics on how to interact with RSK nodes using Truffle lest jump to the [Smart Contracts tutorial](/smartcontracts.md).
+Now we know the basics on how to interact with RSK nodes using Truffle lest jump to the [Smart Contracts tutorial](/Creating-Smart-Contracts-in-RSK).
 
 
 
-
-
-
-https://medium.com/zeppelin-blog/the-hitchhikers-guide-to-smart-contracts-in-ethereum-848f08001f05
-
-http://candidtim.github.io/ethereum/2016/03/24/ethereum-quick-start.html
-
-https://ethereum.gitbooks.io/frontier-guide/content/writing_contract.html
+The articles below give more information about Solidity and Smart Contracts:
+* https://medium.com/zeppelin-blog/the-hitchhikers-guide-to-smart-contracts-in-ethereum-848f08001f05
+* http://candidtim.github.io/ethereum/2016/03/24/ethereum-quick-start.html
+* https://ethereum.gitbooks.io/frontier-guide/content/writing_contract.html
 

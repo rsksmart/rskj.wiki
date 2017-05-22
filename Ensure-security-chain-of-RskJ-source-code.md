@@ -1,8 +1,11 @@
-For Linux based OS (Ubuntu for example) it's recommended to install `gnupg-curl` in order to download the key through HTTPS.
+# Verify authenticity of RskJ source code and its binary dependencies
+
+The authenticity of the source code must be verified by checking the signature of the release tags in the official Git repository. The authenticity of the binary dependencies is verified by Gradle after following the steps below to install the necessary plugins.
 
 ## Download RSK Release Signing Key public key. 
 
-We recommend using GPG v1 because GPG v2 has a bug with import throught https.
+For Linux based OS (Ubuntu for example) it's recommended to install `gnupg-curl` in order to download the key through HTTPS.
+We recommend using GPG v1 to download the public key because GPG v2 has problems to connect to HTTPS key servers. You can also download the key using curl, wget or a web browser but always check the fingerprint before importing it. 
 
 ``` bash
 $ gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 5DECF4415E3B8FA4
@@ -12,7 +15,7 @@ gpg: Total number processed: 1
 gpg:               imported: 1  (RSA: 1)
 ```
 
-## Verify the downloaded key fingerprint
+## Verify the fingerprint of the public key
 ``` bash
 $ gpg --finger 5DECF4415E3B8FA4
 pub   4096R/5E3B8FA4 2017-05-16 [expires: 2022-05-15]
@@ -23,11 +26,9 @@ sub   4096R/5E488E87 2017-05-16 [expires: 2022-05-15]
 sub   4096R/9FC3E7C2 2017-05-16 [expires: 2022-05-15]
 ```
 
-## Move to the root directory where the code was downloaded
+## Verify the signature of SHA256SUMS.asc
 
-## Verify signature
-
-Located in `SHA256SUMS.asc` file.
+The file`SHA256SUMS.asc` is signed with RSK public key and includes SHA256 hashes of the files necessary to start the build process.
 
 ```bash
 $ gpg2 --verify SHA256SUMS.asc 
@@ -38,9 +39,9 @@ Primary key fingerprint: 1A92 D894 2171 AFA9 51A8  5736 5DEC F441 5E3B 8FA4
      Subkey fingerprint: D135 DDC0 B54D 6EF3 5901  52DF 67D0 6695 A44D CC86
 ```
 
-## Verify script
+## Verification of binary dependencies
 
-Located in `./configure.sh` file.
+The authenticity of the script `configure.sh` is checked using the `sha256sum` command and the signed `SHA256SUM.asc` file. The script is used to download and check the authenticity of the Gradle Wrapper and Gradle Witness plugins. After these plugins are installed, the authenticity of the rest of the binary dependencies is checked by Gradle.
 
 Linux
 ```bash

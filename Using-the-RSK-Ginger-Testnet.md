@@ -48,9 +48,9 @@ The installer will configure your node in the following paths:
 
 The fatjar can be downloaded from [here](https://github.com/rsksmart/rskj/releases) or [[compiled in a reproducible way|Reproducible-Build]].
 
-Once you have the jar, you should install solc and java 8 jdk and download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf).
+Once you have the jar, you should install solc and the java 8 jdk and download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf).
 
-When solc and java8 are installed, you should complete your configuration by generating your node keys and indentifiers.
+Once solc and java8 are installed, you should complete your configuration by generating your node keys and indentifiers.
 The following command creates an unique identifier for the node and generates a valid key to be used:
 
 ```bash
@@ -62,15 +62,15 @@ $ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
    "nodeId": "77a96a97e274113fd4519b01fa968b5706f3d2b5e70fa7a4b6c2fa09a1c6cddeca837419ba4874767cb533601f3f601976f871bc1287c35aef24e10d47254481"
 }
 ```
-With the generated values you have to replace in the config file:
+You can use the generated values to replace in the config file:
 
-* `<NODE_ID>` with generated `nodeId`
-* `<PRIVATE_KEY>` with generated `privateKey`
+* `<NODE_ID>` with the generated `nodeId`
+* `<PRIVATE_KEY>` with the generated `privateKey`
 
-Other values that have to be configured are:
-* `<DATABASE_PATH>` have to be replaced with the path to the directory where the database will be stored.
-* `<SOLC_PATH>` have to be replaced with the path to the directory where the solidity compiler binary is installed.
-* `<COINBASE_SECRET>` with any random string.
+Other values that should be configured are:
+* `<DATABASE_PATH>` should be replaced with the path to the directory where the database will be stored.
+* `<SOLC_PATH>` should be replaced with the path to the directory where the solidity compiler binary is installed.
+* `<COINBASE_SECRET>` should be replaced with any random string.
 
 When everything is configured, you can run the node by excecuting
 ```bash

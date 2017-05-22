@@ -246,15 +246,4 @@ contract WinnerTakesAll {
 
 
 
-````
-
-
- 
-
-http://ether.fund/contract/58c0e/solidity-example
-https://github.com/fivedogit/solidity-baby-steps/blob/master/contracts/30_endowment_retriever.sol
-https://ethereumbuilders.gitbooks.io/guide/content/en/whitepaper.html
-http://solidity.readthedocs.io/en/develop/miscellaneous.html
-https://github.com/janx/nevermore
-
 

@@ -1,9 +1,9 @@
 This page gives an introduction about how to create, debug, test and publish smart contacts on RSK.
 
-## Truffle:
+## Truffle
  Truffle is a framework that helps you write, test and deploy smart contracts. It is compatible with RSK Smart. It can be downloaded from [here](https://github.com/trufflesuite/truffle).
 
-## TestRPC:
+## TestRPC
 TestRPC is an in-memory blockchain that provides a fast alternative to test your contracts, since you don't have to wait for mining or get Gas to publish your contracts in real network. Download it [here](https://github.com/ethereumjs/testrpc).
 
 It is a normally a good idea to first develop your smart contracts against TestRPC, then deploy and test them againt a local RSK network and finally publish them to the Testnet.
@@ -671,7 +671,7 @@ After some time (because a new block must be created and the confirmed) we can q
 ```` javascript 
 store.get();
 ````
-We can algo look the same details using the [Explorer tool](monitorapp.md)
+We can also look at the same details using the [Explorer tool](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#checking-the-local-network-using-the-monitor)
 
 
 Now we know the basics on how to interact with RSK nodes using Truffle lest jump to the [Smart Contracts tutorial](/Creating-Smart-Contracts-in-RSK).

@@ -1,10 +1,12 @@
+#Connecting a an RSK node to the Testnet
+
 There are 2 ways to install and run the rsk node:
 
  * [Using rskj ubuntu package](#using-rskj-ubuntu-package)
  * [Using rskj fatjar](#using-rskj-fatjar) (or compiling it yourself).
 
 
-# Using rskj ubuntu package
+## Using rskj ubuntu package
 You can download the rskj ubuntu package for Ginger 0.2.0 from [here](https://github.com/rsksmart/rskj/releases). 
 
 Once the installer has been downloaded, you should install the dependencies. The dependencies are:
@@ -44,7 +46,7 @@ The installer will configure your node in the following paths:
 ```
 
 
-# Using rskj fatjar
+## Using rskj fatjar
 
 The fatjar can be downloaded from [here](https://github.com/rsksmart/rskj/releases) or [[compiled in a reproducible way|Reproducible-Build]].
 
@@ -72,8 +74,12 @@ Other values that should be configured are:
 * `<SOLC_PATH>` should be replaced with the path to the directory where the solidity compiler binary is installed.
 * `<COINBASE_SECRET>` should be replaced with any random string.
 
-When everything is configured, you can run the node by excecuting
+When everything is configured, you can run the node by executing
 ```bash
 $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.Start 
 ```
 
+#Utilities for the Ginger Testnet
+* You can find the stats of the network in [https://stats.rsk.co](https://stats.rsk.co)
+* A blockchain explorer can be found in [https://explorer.rsk.co](https://explorer.rsk.co)
+* Smart BTC to use in the BTC can be easily asked in the faucet [https://faucet.rsk.co](https://faucet.rsk.co)

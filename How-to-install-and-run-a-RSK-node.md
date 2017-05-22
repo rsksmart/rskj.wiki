@@ -1,5 +1,5 @@
 In order to compile the code and run it, you will need to:
-- First of all it is need to install [Java 8 JDK](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html). (if you are using Windows, remember to check for JAVA_HOME environment variable to be set.)
+- Install [Java 8 JDK](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html). (if you are using Windows, remember to check for JAVA_HOME environment variable to be set.)
 - Clone RskJ source code from [here](https://github.com/rsksmart/rskj) 
 - Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 

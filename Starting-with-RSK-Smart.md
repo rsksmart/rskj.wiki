@@ -21,7 +21,7 @@ You can find a more complete list [here](https://solidity.readthedocs.io/en/deve
 
 There is an online editor/compiler for Solidity that can be very useful for beginners or if you don't want to install any additional tool, this can be found [here](https://remix.ethereum.org/)
 
-![img](/img/soliditybrowser.png)
+![img](img/soliditybrowser.png)
  
 With the online editor you can write and verify the syntax, compile and see the resulting code, it's a very good tool for learning Solidity.
 

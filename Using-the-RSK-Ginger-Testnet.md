@@ -48,7 +48,7 @@ The installer will configure your node in the following paths:
 
 The fatjar can be downloaded from [here](https://github.com/rsksmart/rskj/releases) or [[compiled in a reproducible way|Reproducible-Build]].
 
-Once you have the jar, you should install solc and java 8 jdk and download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf)
+Once you have the jar, you should install solc and java 8 jdk and download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf).
 
 When solc and java8 are installed, you should complete your configuration by generating your node keys and indentifiers.
 The following command creates an unique identifier for the node and generates a valid key to be used:

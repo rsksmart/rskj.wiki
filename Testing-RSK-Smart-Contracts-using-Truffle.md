@@ -590,7 +590,7 @@ And there's another tool to check mined blocks and miners.
 
 last two numbers (400-450) are the range of blocks to be scanned.
 
-![img](/img/verifyingminers.png)
+![img](img/verifyingminers.png)
 
 
 ## Publishing a contract

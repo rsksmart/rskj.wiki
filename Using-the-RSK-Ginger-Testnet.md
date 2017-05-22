@@ -82,4 +82,4 @@ $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> c
 # Utilities for the Ginger Testnet
 * You can find the stats of the network in [https://stats.rsk.co](https://stats.rsk.co)
 * A blockchain explorer can be found in [https://explorer.rsk.co](https://explorer.rsk.co)
-* Smart BTC to use in the BTC can be easily asked in the faucet [https://faucet.rsk.co](https://faucet.rsk.co)
+* Smart BTC to use in the testnet can be easily asked in the faucet [https://faucet.rsk.co](https://faucet.rsk.co)

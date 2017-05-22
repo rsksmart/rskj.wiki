@@ -1,11 +1,9 @@
-
-
-## Conecting your node to Ginger TestNet
+# Conecting your node to Ginger TestNet
 
 There are 2 ways to install and run the rsk node:
 
- * [Using rskj ubuntu package](#Using-rskj-ubuntu-package)
- * [Using rskj fatjar](#Using-rskj-fatjar) (or compiling it yourself).
+ * [Using rskj ubuntu package](#using-rskj-ubuntu-package)
+ * [Using rskj fatjar](#using-rskj-fatjar) (or compiling it yourself).
 
 
 # Using rskj ubuntu package
@@ -48,7 +46,7 @@ The installer will configure your node in the following paths:
 ```
 
 
-## Using rskj fatjar
+# Using rskj fatjar
 
 The fatjar could be downloaded from [here](https://github.com/rsksmart/rskj/releases) or compiled using a reproducible way from [[here|Reproducible-Build]]
 

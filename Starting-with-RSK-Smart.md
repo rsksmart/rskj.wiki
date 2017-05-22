@@ -3,7 +3,7 @@ We will start with the basics on how to install tools and the different options 
 
 ## Writing contracts
 
-Smart contracts for RSK are written using Solidity (a Javascript like programming language) and are full compatible with Ethereum Smart Contracts, so you can migrate your existing Ethereum Smart Contract to RSK Smart without changes.
+Smart contracts for RSK are written using Solidity (a Javascript like programming language) and are fully compatible with Ethereum Smart Contracts, so you can migrate your existing Ethereum Smart Contract to RSK Smart without doing any changes.
 If you are new to Solidity you can find a good introduction [here](https://solidity.readthedocs.io), we will play a little around with some code examples but it is not the intent of this document to teach Solidity in depth.
 
 ### Editor and compiler

@@ -1,3 +1,5 @@
+
+
 # Conecting your node to Ginger TestNet
 There are 2 ways to install the rsk node:
 
@@ -46,7 +48,7 @@ The installer will configure your node in the following paths:
 
 ## Runing the fatjar
 
-The fatjar could be downloaded from [here](https://github.com/rsksmart/rskj/releases) or compiling using a reproducible way from [here](FALTA EL ARTICULO EN LA WIKI)
+The fatjar could be downloaded from [here](https://github.com/rsksmart/rskj/releases) or compiling using a reproducible way from [[here|Reproducible-Build]]
 
 Once you have the jar, you must install solc and java 8 jdk and the download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf)
 

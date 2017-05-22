@@ -1,17 +1,79 @@
-You can publish your contracts in the RSK Testnet using any of the different approaches we've seen before, you just need to change certain configuration parámeters.
+# Conecting your node to Ginger TestNet
+There are 2 ways to install the rsk node:
 
-## Connection your RSK Smart node to the Testnet
-
-
-## Explore the Network status
-
-Just like when we were using the [monitor app](/monitorapp.md) you can query the current network status for the Testnet
-
-- [Testnet Explorer](http://explorer.rsk.co/home)
-- [Stats](http://stats.rsk.co/)
-
-## IPs, Ports and Faucets
+ * Installing rskj ubuntu package.
+ * Downloading Ginger 0.2.0  or compiling your own rskj fatjar and run it in your machine
 
 
+## Installing rskj ubuntu package.
+You can download the rskj ubuntu package for Ginger 0.2.0 from [here](https://github.com/rsksmart/rskj/releases). 
 
+Once the installer has been downloaded, you have to install the dependencies. In this version are:
+For ubuntu xenial:
+ * openjdk-8-jdk
+ * solc (>= 0.4.9)
+
+For ubuntu trusty:
+ * oracle-java8-installer
+ * solc (>=0.4.9)
+
+When the dependencies are installed, placed in the directory where you have the .deb file and run for example
+```base
+$ dpkg -i rskj_0.2.0.xenial_amd64.deb
+```
+
+The installer will configure your node in the following paths:
+ * `/etc/rsk`: There directory where the config files will be placed.
+ * `/usr/share/rsk`: The directory where the rskj jar will be placed.
+ * `/var/lib/rsk/database`: The directory where the database will be stored
+ * `/var/log/rsk`: The directory where the logs will be stored.
+
+ To start the node:
+ ```bash
+ $ sudo service rsk start
+```
+
+ To stop the node:
+```bash
+ $ sudo service rsk stop
+```
+
+ To restart the node:
+```bash
+ $ sudo service rsk restart
+```
+
+
+## Runing the fatjar
+
+The fatjar could be downloaded from [here](https://github.com/rsksmart/rskj/releases) or compiling using a reproducible way from [here](FALTA EL ARTICULO EN LA WIKI)
+
+Once you have the jar, you must install solc and java 8 jdk and the download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf)
+
+When solc and java8 are installed, you have complete your configuration by generating your node keys and indentifiers.
+The following command create an unique identifier for the node and generates a valid key to be used.
+
+```bash
+$ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
+{
+   "privateKey": "47e50ddc101094b1a078c52507fb65d5a30cf492a69d1520e2b2a7de40c6a3ad",
+   "publicKey": "0477a96a97e274113fd4519b01fa968b5706f3d2b5e70fa7a4b6c2fa09a1c6cddeca837419ba4874767cb533601f3f601976f871bc1287c35aef24e10d47254481",
+   "address": "6512be26a5f9bb9fc1badbf8274d9121b7a8c296",
+   "nodeId": "77a96a97e274113fd4519b01fa968b5706f3d2b5e70fa7a4b6c2fa09a1c6cddeca837419ba4874767cb533601f3f601976f871bc1287c35aef24e10d47254481"
+}
+```
+With the generated values you have to replace in the config file:
+
+* `<NODE_ID>` with generated `nodeId`
+* `<PRIVATE_KEY>` with generated `privateKey`
+
+Other values that have to be configured are:
+* `<DATABASE_PATH>` have to be replaced with the path to the directory where the database will be stored.
+* `<SOLC_PATH>` have to be replaced with the path to the directory where the solidity compiler binary is installed.
+* `<COINBASE_SECRET>` with some random string
+
+When everything is configured, you can run the node by excecuting
+```bash
+$ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.Start 
+```
 

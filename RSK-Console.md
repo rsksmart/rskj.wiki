@@ -1,4 +1,4 @@
-There's a interactive console that allows you to be able to send commands to RSK Smart node, it's just a *node.js* application that can be downloaded from [here](https://github.com/rootstock/utilities/tree/master/console)
+There's a interactive console that allows you to be able to send commands to RSK Smart node, it's just a *node.js* application that can be downloaded from [here](https://github.com/rsksmart/utilities/tree/master/console)
 
 ## Install NodeJS and NPM
 From the command line, execute ````npm install```` to install dependencies.

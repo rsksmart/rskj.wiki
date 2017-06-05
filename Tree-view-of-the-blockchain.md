@@ -1,7 +1,6 @@
 Starting on RSK Ginger v0.2.1, you can export the blockchain to a graph format file so you can view it using a graph viewer program.
 
 
-
 1. Generate the tgf file
     - Run `curl --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "ext_dumpBlockchain", "params": [50, false] }' -H 'content-type: text/plain;' http://rskjnodeUrl:4444`
     - The first parameter is the number of blocks to go back from the best block.
@@ -9,7 +8,7 @@ Starting on RSK Ginger v0.2.1, you can export the blockchain to a graph format f
     - A file will be generated in the computer where the rskj node is running: `user.dir/rskblockchain.tgf`.
 
 
-2. Transfer the file to your computer if the node is not running in your computer.
+2. Transfer the file to your computer if the RSK node is not running in your computer.
 
 3. Open `rskblockchain.tgf` with a graph viewer program.
     - The recommended program is graph viewer program is yEd.

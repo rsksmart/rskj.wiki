@@ -8,6 +8,7 @@ curl --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "ext_dumpBlock
 `
 
 The first parameter is the number of blocks to go back from the best block.
+
 The second parameter is whether to include links to uncle nodes (The recommended value for this parameter is false, because otherwise the graph may be too complicated).
 
 A file will be generated in the computer where the rskj node is running: `user.dir/rskblockchain.tgf`

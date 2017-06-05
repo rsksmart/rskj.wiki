@@ -3,15 +3,10 @@ Starting on RSK Ginger v0.2.1, you can export the blockchain to a graph format f
 
 
 1. Generate the tgf file
-`
-curl --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "ext_dumpBlockchain", "params": [50, false] }' -H 'content-type: text/plain;' http://rskjnodeUrl:4444
-`
-
-The first parameter is the number of blocks to go back from the best block.
-
-The second parameter is whether to include links to uncle nodes (The recommended value for this parameter is false, because otherwise the graph may be too complicated).
-
-A file will be generated in the computer where the rskj node is running: `user.dir/rskblockchain.tgf`
+    - Run `curl --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "ext_dumpBlockchain", "params": [50, false] }' -H 'content-type: text/plain;' http://rskjnodeUrl:4444`
+    - The first parameter is the number of blocks to go back from the best block.
+    - The second parameter is whether to include links to uncle nodes (The recommended value for this parameter is false, because otherwise the graph may be too complicated).
+    - A file will be generated in the computer where the rskj node is running: `user.dir/rskblockchain.tgf`.
 
 
 2. Transfer the file to your computer if the node is not running in your computer.

@@ -22,7 +22,7 @@ A file will be generated in the computer where the rskj node is running: `user.d
     - Open `rskblockchain.tgf`
     - In the `tgf import popup`, don't check any checkbox, just press ok.
     - Make the graph to be shown on a tree layout
-        - Go to Layout / Tree or control+command+T
+        - Go to Layout / Tree
         - In the directed tab select:
-            - minimal node distance: 100
-            - orientation: botton to top
+            - Minimal node distance: 100
+            - Orientation: Bottom to top

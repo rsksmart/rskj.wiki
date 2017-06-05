@@ -10,9 +10,9 @@ Follow these instructions:
 
 2. Transfer the file to your computer if the RSK node is not running in your computer.
 
-3. Open `rskblockchain.tgf` with a graph viewer program.The recommended graph viewer program is [yEd](http://www.yworks.com/downloads#yEd).
-
-To visualize the graph in yEd, follow these instructions:
+3. Open `rskblockchain.tgf` with a graph viewer program.
+    - The recommended graph viewer program is [yEd](http://www.yworks.com/downloads#yEd).
+    - To visualize the graph in yEd, follow these instructions:
     - Install and run yEd.
     - Open `rskblockchain.tgf`
     - In the `tgf import popup`, don't check any checkbox, just press ok.

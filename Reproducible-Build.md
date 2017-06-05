@@ -66,7 +66,7 @@ After running the build process, a jar file will be created in ```./rskj-core/bu
 
 You can check the sha256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-$ sha256sum rskj-core/build/libs/rskj-core-0.2.0-GINGER-all.jar
-62a5a84e3422431da2be286dd562fbe1b2a1fc7d60e324fa6da1c97fd9e25304  rskj-core/build/libs/rskj-core-0.2.0-GINGER-all.jar
+$ sha256sum rskj-core/build/libs/rskj-core-0.2.1-GINGER-all.jar
+c0320c6401bdda9e8ffb26d4e45560425c345b8b46e644e64f19e83df4538847  rskj-core/build/libs/rskj-core-0.2.1-GINGER-all.jar
 ```
 If you check inside the jar file, you will find that the dates of the files are the same as the version commit you are using.

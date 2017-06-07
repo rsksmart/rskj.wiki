@@ -4,6 +4,7 @@ There are 3 ways to install and run the rsk node:
 
  * [Using RskJ ubuntu package](#using-rskj-ubuntu-package)
  * [Using RskJ fatjar](#using-rskj-fatjar) (or compiling it yourself).
+ * [Using rsk docker container](#using-docker-container)
 
 
 ## Using RskJ ubuntu package
@@ -88,6 +89,20 @@ Other values that should be configured are:
 When everything is configured, you can run the node by executing
 ```bash
 $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.Start 
+```
+
+## Using docker container.
+This only can be done in a machine that is already [running Docker](https://docs.docker.com/engine/installation/).
+
+At first, download the rsk `Dockerfile` and `supervisord.conf` from [artifacts repo](https://github.com/rsksmart/artifacts/tree/master/Dockerfiles/RSK-Node).
+Once you have downloaded the necesary files, build the container by running:
+```bash
+docker build -t rsk-node .
+```
+
+Whe the build finish, you have a container ready to run rsk. To run the container, excecute:
+```bash
+docker run -d --name rsk-node-01  -p 4444:4444 -p 50505:50505 rsk_node
 ```
 
 # Utilities for the Ginger Testnet

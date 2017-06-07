@@ -1,28 +1,39 @@
 # Connecting a RSK node to the Testnet
 
-There are 2 ways to install and run the rsk node:
+There are 3 ways to install and run the rsk node:
 
- * [Using rskj ubuntu package](#using-rskj-ubuntu-package)
- * [Using rskj fatjar](#using-rskj-fatjar) (or compiling it yourself).
+ * [Using RskJ ubuntu package](#using-rskj-ubuntu-package)
+ * [Using RskJ fatjar](#using-rskj-fatjar) (or compiling it yourself).
 
 
-## Using rskj ubuntu package
-You can download the rskj ubuntu package for Ginger 0.2.0 from [here](https://github.com/rsksmart/rskj/releases). 
+## Using RskJ ubuntu package
 
-Once the installer has been downloaded, you should install the dependencies. The dependencies are:
-
-For ubuntu xenial:
- * openjdk-8-jdk
- * solc (>= 0.4.9)
-
-For ubuntu trusty:
- * oracle-java8-installer
- * solc (>=0.4.9)
-
-Once the dependencies are installed, move to the directory where you have the .deb file and run:
-```base
-$ dpkg -i rskj_0.2.0.yourUbuntuVersionName_amd64.deb
+### PPA
+You can install rskj on ubuntu using our PPAs for Ubuntu
+```bash
+$ sudo add-apt-repository ppa:rsksmart/rskj
+$ sudo apt-get update
+$ sudo apt-get install rskj
 ```
+
+The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10 691F 518C 7BEA  Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA)
+
+### Direct download
+The RskJ ubuntu package for [Ginger 0.2.1](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
+
+Once java is installed, move to the directory where you have the .deb file and run:
+```bash
+$ dpkg -i rskj_0.2.1~yourUbuntuVersionName_amd64.deb
+```
+
+The package SHA256 are:
+```bash
+9ca0b98822de25790251d92acefe2c92c8248647efb5446ad19649c7c453fe6f  rskj_0.2.1-trusty_amd64.deb
+6bff9f6b65359ad7afd6d633a7adccd5812114fea8f651e6a89c34fd2ca2aebf  rskj_0.2.1-trusty_i386.deb
+d13ee880f80bda576e3d1fce5fb25a56f7c894f42e8c51e497fa2b59c2515d87  rskj_0.2.1-xenial_amd64.deb
+2232ab5692a93e36dc9cc6ecc4beabd49aba7afc61e05f198e77e30ac3ec4e6d  rskj_0.2.1-xenial_i386.deb
+```
+
 
 The installer will configure your node in the following paths:
  * `/etc/rsk`: The directory where the config files will be placed.
@@ -44,9 +55,9 @@ The installer will configure your node in the following paths:
 ```bash
  $ sudo service rsk restart
 ```
+Note: This installer does not include the solidity compiler. If you want to install, please refer to [Solidity Docs](http://solidity.readthedocs.io/en/develop/installing-solidity.html).
 
-
-## Using rskj fatjar
+## Using RskJ fatjar
 
 The fatjar can be downloaded from [here](https://github.com/rsksmart/rskj/releases) or [[compiled in a reproducible way|Reproducible-Build]].
 
@@ -71,7 +82,7 @@ You can use the generated values to replace in the config file:
 
 Other values that should be configured are:
 * `<DATABASE_PATH>` should be replaced with the path to the directory where the database will be stored.
-* `<SOLC_PATH>` should be replaced with the path to the solidity compiler binary.
+* `<SOLC_PATH>` should be replaced with the path to the solidity compiler binary. If you don't have one compiler installed, you can point it to a dummy executable file (ex /bin/false)
 * `<COINBASE_SECRET>` should be replaced with any random string.
 
 When everything is configured, you can run the node by executing

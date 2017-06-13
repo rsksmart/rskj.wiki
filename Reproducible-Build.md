@@ -49,7 +49,7 @@ sudo docker build -t buildmachine .
 
 Run build
 ---------
-In order to run the reproducible build in our reproducible environment you must go to the rskJ repository root directory and then run:
+To run the reproducible build in our reproducible environment you need to [ensure the security chain](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code) of the downloaded [source code](https://github.com/rsksmart/rskj), then you must go to the rskJ repository root directory and run:
 ```bash
 sudo docker run -v $(pwd):/rskj -w /rskj buildmachine:latest ./gradlew shadow reproducible
 ```

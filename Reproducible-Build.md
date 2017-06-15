@@ -34,13 +34,13 @@ Create a ```Dockerfile``` to setup the build environment
 FROM ubuntu:16.04
 
 RUN apt-get update -y && \
-    apt-get install -y git openjdk-8-jdk=8u131-b11-0ubuntu1.16.04.2 && \
+    apt-get install -y git curl gnupg-curl openjdk-8-jdk=8u131-b11-0ubuntu1.16.04.2 && \
     rm -rf /var/lib/apt/lists/* && \
     apt-get autoremove -y && \
     apt-get clean
 ```
 
-If you are not familiar with Docker or the ```Dockerfile``` format: what this does is use the Ubuntu 16.04 base image and install git and openjdk-8, required for building RSK node. You will notice that ```openjdk-8-jdk``` has a fixed version numbers in order to avoid problems caused by newer packages upstream.
+If you are not familiar with Docker or the ```Dockerfile``` format: what this does is use the Ubuntu 16.04 base image and install ```git```, ```curl```, ```gnupg-curl``` and ```openjdk-8-jdk```, required for building RSK node. You will notice that ```openjdk-8-jdk``` has a fixed version numbers in order to avoid problems caused by newer packages upstream.
 
 The next step is to create an actual image from this ```Dockerfile``` running the following command:
 ```bash
@@ -49,9 +49,9 @@ sudo docker build -t buildmachine .
 
 Run build
 ---------
-To run the reproducible build in our reproducible environment you need to [ensure the security chain](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code) of the downloaded [source code](https://github.com/rsksmart/rskj), then you must go to the rskJ repository root directory and run:
+To run the reproducible build in our reproducible environment you need a fresh cloned [rskj repository](https://github.com/rsksmart/rskj) placed in the [rskj wanted version](https://github.com/rsksmart/rskj/releases). Then place on the rskJ repository root directory run:
 ```bash
-sudo docker run -v $(pwd):/rskj -w /rskj buildmachine:latest ./gradlew shadow reproducible
+sudo docker run -v $(pwd):/rskj -w /rskj buildmachine:latest sh -c 'gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 5DECF4415E3B8FA4 && gpg --finger 5DECF4415E3B8FA4 && gpg --verify SHA256SUMS.asc && sha256sum --check SHA256SUMS.asc && ./configure.sh && ./gradlew shadow reproducible'
 ```
 
 This may take several minutes to complete. What is done is:
@@ -59,6 +59,8 @@ This may take several minutes to complete. What is done is:
 - ```-v $(pwd):/rskj``` mount our current directory to the ```/rskj``` directory in the container.
 - ```-w /rskj``` sets ```/rskj``` as the working directory in the container.
 - ```buildmachine:latest``` means that we use the lastest version with the tag buildmachine.
+- Runs the [secure chain verification process](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
+- Compile a reproducible rskj node.
 
 Check Results
 -------------

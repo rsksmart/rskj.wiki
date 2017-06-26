@@ -3,9 +3,9 @@ In order to compile the code and run it, you will need to:
 - Clone RskJ source code from [here](https://github.com/rsksmart/rskj) 
 - Ensure the security chain of the downloaded source code as explained [here](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 
-After the previous steps you can compile and run the code either from the [command line](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-from-command-line) or [using IntelliJ IDEA](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-rsk-node-using-intellij-idea).
+After the previous steps you can compile and run the code either from the [command line](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally#running-rsk-node-from-command-line) or [using IntelliJ IDEA](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally#running-rsk-node-using-intellij-idea).
 
-Finally, you can start working on a [local RSK network](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-your-own-mining-local-network). See the [here](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#running-your-own-mining-local-network) instructions on how to monitor it .
+Finally, you can start working on a [local RSK network](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally#running-your-own-mining-local-network). 
 
 ## Running RSK node from command line
 

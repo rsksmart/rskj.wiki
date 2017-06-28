@@ -20,19 +20,19 @@ $ sudo apt-get install rskj
 The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10 691F 518C 7BEA  Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA)
 
 ### Direct download
-The RskJ ubuntu package for [Ginger 0.2.1](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
+The RskJ ubuntu package for [Ginger 0.2.2](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
 
 Once java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.2.1~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.2.2~yourUbuntuVersionName_amd64.deb
 ```
 
 The package SHA256 are:
 ```bash
-9ca0b98822de25790251d92acefe2c92c8248647efb5446ad19649c7c453fe6f  rskj_0.2.1-trusty_amd64.deb
-6bff9f6b65359ad7afd6d633a7adccd5812114fea8f651e6a89c34fd2ca2aebf  rskj_0.2.1-trusty_i386.deb
-d13ee880f80bda576e3d1fce5fb25a56f7c894f42e8c51e497fa2b59c2515d87  rskj_0.2.1-xenial_amd64.deb
-2232ab5692a93e36dc9cc6ecc4beabd49aba7afc61e05f198e77e30ac3ec4e6d  rskj_0.2.1-xenial_i386.deb
+b6d63f17592efa9e8e20e1261a37f87df68a2a908ed71d6aaf7cb6c285de2b36  rskj_0.2.2-trusty_amd64.deb
+43e8e54b58a54219f0feb92e93d8e14c6fbc39865c7df52741543bfe12e3e494  rskj_0.2.2-trusty_i386.deb
+86050f29e5bc11cfb046374761857d39a6c792cbbf97ba92e5e2aef6d65b32be  rskj_0.2.2-xenial_amd64.deb
+2330f7430b8d5976e4dcd344e28f40a691a82b7f6f9de358d92f0c1f77fd1df0  rskj_0.2.2-xenial_i386.deb
 ```
 
 

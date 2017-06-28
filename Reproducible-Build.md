@@ -71,5 +71,6 @@ You can check the sha256 sum of the result file and compare it to the one publis
 $ sha256sum rskj-core/build/libs/rskj-core-0.2.2-GINGER-all.jar
 f280434b4d3e6a87f51e843623caf2669a0551863bbd3018354e43bc40a647c1  rskj-core/build/libs/rskj-core-0.2.2-GINGER-all.jar
 ```
-For sha256sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases)
+For sha256sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).
+
 If you check inside the jar file, you will find that the dates of the files are the same as the version commit you are using.

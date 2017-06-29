@@ -102,7 +102,7 @@ docker build -t rsk-node .
 
 Whe the build finish, you have a container ready to run rsk. To run the container, excecute:
 ```bash
-docker run -d --name rsk-node-01  -p 4444:4444 -p 50505:50505 rsk_node
+docker run -d --name rsk-node-01  -p 4444:4444 -p 50505:50505 rsk-node
 ```
 
 # Utilities for the Ginger Testnet

@@ -21,7 +21,7 @@ Set the HTTP method to *POST*
 
 We've created our first JSON RPC call, in this case we retrieved the *coinbase*, as you can see in the value of the "method" property. And that's it. This is how you can get the *coinbase* information from your RSK Smart local node.
 
-## Publishing a contract using RCP
+## Publishing a contract using RPC
 
 We will need to have the code already compiled, there are many ways to do that:
 

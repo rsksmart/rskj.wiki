@@ -138,7 +138,7 @@ The process is popularly known as the 2-Way peg.
 5. Send the funds you want to transfer from RSK to the Bridge contract. Connect to the RSK command console of your node and run:
     - Source RSK account address must start with "0x". 
     - Bridge contract address is `0x0000000000000000000000000000000001000006`. 
-    - Minimum value is: 5000000000000000 wei SBTC (0.005 SBTC)
+    - More than 5000000000000000 wei SBTC (0.005 SBTC)
     - The gas price `1000` is just a recommended gas price to start with, if your transaction is not mined, try a higher gas price. 
     - The returned value is the RSK tx hash.
 

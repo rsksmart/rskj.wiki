@@ -146,4 +146,4 @@ The process is popularly known as the 2-Way peg.
     > web3.eth.sendTransaction({from: '<sourceRSKAccountAddress>', to: '<bridgeContractAddress>', gasPrice: 1000, gas: 100000, value:<amountToSendExpressedInWei>});
     ```
 
-6. Check you received the funds on bitcoind/bitcoin-qt. Wait 10 RSK confirmations and then wait for around 10 minutes until funds arrive in RSK. It may take longer if a lot of transfers from RSK to BTC are being done at the same time.
+6. Check you received the funds on bitcoind/bitcoin-qt. Wait 10 RSK confirmations and then wait for around 10 minutes until funds arrive in BTC. It may take longer if lot of transfers from RSK to BTC are being done at the same time.

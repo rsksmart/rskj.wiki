@@ -4,7 +4,7 @@ The authenticity of the source code must be verified by checking the signature o
 
 ## Download RSK Release Signing Key public key. 
 
-For Linux based OS (Ubuntu for example) it's recommended to install `gnupg-curl` in order to download the key through HTTPS.
+For Linux based OS (Ubuntu for example) it's recommended to install `curl` and `gnupg-curl` in order to download the key through HTTPS.
 We recommend using GPG v1 to download the public key because GPG v2 has problems to connect to HTTPS key servers. You can also download the key using curl, wget or a web browser but always check the fingerprint before importing it. 
 
 ``` bash

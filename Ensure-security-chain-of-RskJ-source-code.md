@@ -31,7 +31,7 @@ sub   4096R/9FC3E7C2 2017-05-16 [expires: 2022-05-15]
 The file`SHA256SUMS.asc` is signed with RSK public key and includes SHA256 hashes of the files necessary to start the build process.
 
 ```bash
-$ gpg2 --verify SHA256SUMS.asc 
+$ gpg --verify SHA256SUMS.asc 
 gpg: Signature made mar 16 may 2017 16:47:56 ART
 gpg:                using RSA key 0x67D06695A44DCC86
 gpg: Good signature from "RSK Release Signing Key <support@rsk.co>" [ultimate]

@@ -3,8 +3,12 @@
 There are 3 ways to install and run the rsk node:
 
  * [Using RskJ ubuntu package](#using-rskj-ubuntu-package)
+ 
  * [Using RskJ fatjar](#using-rskj-fatjar) (or compiling it yourself).
+ 
  * [Using rsk docker container](#using-docker-container)
+ 
+ * [Using AWS Marketplace AMI](#using-aws-marketplace-ami)
 
 
 ## Using RskJ ubuntu package
@@ -37,9 +41,13 @@ c7925efb2f9b782718ba63244edee310c1e5d685fa1a05b7252eb0f3a9a20aed  rskj_0.2.3-xen
 
 
 The installer will configure your node in the following paths:
+
  * `/etc/rsk`: The directory where the config files will be placed.
+ 
  * `/usr/share/rsk`: The directory where the rskj jar will be placed.
+ 
  * `/var/lib/rsk/database`: The directory where the database will be stored.
+ 
  * `/var/log/rsk`: The directory where the logs will be stored.
 
  To start the node:
@@ -64,7 +72,7 @@ The fatjar can be [downloaded](https://github.com/rsksmart/rskj/releases) or com
 
 Once you have the jar, you should install solc and the java 8 jdk and download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf).
 
-Once solc and java 8 jdk are installed, you should complete your configuration by generating your node keys and indentifiers.
+Once solc and java 8 jdk are installed, you should complete your configuration by generating your node keys and identifiers.
 The following command creates an unique identifier for the node and generates a valid key to be used:
 
 ```bash
@@ -79,11 +87,14 @@ $ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
 You can use the generated values to replace in the config file:
 
 * `<NODE_ID>` with the generated `nodeId`
+
 * `<PRIVATE_KEY>` with the generated `privateKey`
 
 Other values that should be configured are:
 * `<DATABASE_PATH>` should be replaced with the path to the directory where the database will be stored.
+
 * `<SOLC_PATH>` should be replaced with the path to the solidity compiler binary. If you don't have one compiler installed, you can point it to a dummy executable file (ex /bin/false)
+
 * `<COINBASE_SECRET>` should be replaced with any random string.
 
 When everything is configured, you can run the node by executing
@@ -95,17 +106,86 @@ $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> c
 This only can be done in a machine that is already [running Docker](https://docs.docker.com/engine/installation/).
 
 At first, download the rsk `Dockerfile` and `supervisord.conf` from [artifacts repo](https://github.com/rsksmart/artifacts/tree/master/Dockerfiles/RSK-Node).
-Once you have downloaded the necesary files, build the container by running:
+Once you have downloaded the necessary files, build the container by running:
 ```bash
 docker build -t rsk-node .
 ```
 
-Whe the build finish, you have a container ready to run rsk. To run the container, excecute:
+When the build finish, you have a container ready to run rsk. To run the container, execute:
 ```bash
 docker run -d --name rsk-node-01  -p 4444:4444 -p 50505:50505 rsk-node
 ```
 
+## Launching the [AWS Marketplace AMI](https://aws.amazon.com/marketplace/pp/B074KSBHCG?qid=1503605606214&sr=0-1&ref_=srh_res_product_title)
+1. On the Launch with EC2 page, choose the RSK Ginger TestNet Node.
+
+2. Select the Region from the drop-down list.
+
+  The hourly usage charges for your region are shown under Pricing Details.
+
+3. Click the **Launch with EC2 Console** button for your region.
+
+  The window to select the instance type displays.
+
+  Select the General purpose tab for the supported instance types. Select the instance type.
+
+  Click the **Next: Configure Instance Details** button.
+
+4. Configure the instance details.
+
+  * Using the Network drop-down list, select the network option.
+
+    * Select a VPC subnet from the drop-down menu. 
+
+      Keep in mind that this determines the availability zone of your instance.
+
+  * Select the availability zone from the drop-down menu.
+
+  * Select additional options available from AWS.
+
+5. Click the **Next: Add Storage** button.
+
+6. Keep the default hard drive settings.
+
+  (Optional) Add another EBS for additional storage.
+
+7. (Optional) Enter the tag information as needed.
+
+  Click the **Next: Configure Security Groups** button.
+
+8. (Optional) Choose one of the following:
+
+  * Create a new Security Group.
+
+  * Select an existing Security Group.
+
+  Click the **Review and Launch** button.
+
+9. Review the RSK Ginger TestNet Node configuration.
+
+  Click **Launch**.
+
+10. When prompted, enter the key pair information. The key pair consists of a public key stored in AWS and your private key used to authenticate access to the instance. Do one of the following:
+
+  a. Choose an existing key pair, or
+
+  b. Create a new key by doing the following steps:
+
+    * Click on **Create Key Pair**. 
+
+    * Enter the key pair name and click **Create**. 
+
+    * After the key pair is created, ensure that you have downloaded the private key from Amazon before continuing. 
+
+    * A newly created private key can only be accessed once. 
+
+    * After the key pair is downloaded, click **Close**.
+
+
 # Utilities for the Ginger Testnet
-* You can find the stats of the network in [https://stats.rsk.co](https://stats.rsk.co)
-* A blockchain explorer can be found in [https://explorer.rsk.co](https://explorer.rsk.co)
-* Smart BTC to use in the testnet can be easily asked in the faucet [https://faucet.rsk.co](https://faucet.rsk.co)
+
+* You can find the stats of the network in [TestNet RSK Stats](https://stats.rsk.co)
+
+* A blockchain explorer can be found in [TestNet Explorer](https://explorer.rsk.co)
+
+* Smart BTC to use in the testnet can be easily asked in the faucet [TestNet Faucet](https://faucet.rsk.co)

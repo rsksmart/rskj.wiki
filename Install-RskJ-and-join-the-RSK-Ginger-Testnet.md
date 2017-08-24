@@ -169,18 +169,14 @@ docker run -d --name rsk-node-01  -p 4444:4444 -p 50505:50505 rsk-node
 
   a. Choose an existing key pair, or
 
-  b. Create a new key by doing the following steps:
+  b. Create a new key
 
-    * Click on **Create Key Pair**. 
+11. Click **Launch Instance**
 
-    * Enter the key pair name and click **Create**. 
+  It takes approximately ten minutes to deploy the AMI instance. You can view the status by clicking on
+the Instances link on the menu.
 
-    * After the key pair is created, ensure that you have downloaded the private key from Amazon before continuing. 
-
-    * A newly created private key can only be accessed once. 
-
-    * After the key pair is downloaded, click **Close**.
-
+  Wait for the State to show Running and the Status Checks to show passed.
 
 # Utilities for the Ginger Testnet
 

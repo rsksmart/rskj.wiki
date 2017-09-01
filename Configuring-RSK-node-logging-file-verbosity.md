@@ -1,21 +1,21 @@
 You can configure the desired log verbosity for your RSK node installation according to your needs.
 More information can be found at: [Logback Project](https://logback.qos.ch/index.html)
 
-#### Requirements
+## Requirements
 
 *  RSK Node Installed
 *  SSH Access 
 *  SuperUser Access (sudo)
 
 
-#### Log Levels
+## Log levels
 
 This image describes the log table for your reference.
 
 ![Log Levels](https://i.stack.imgur.com/7o9Kk.png)
 
 
-#### Editing your logback.xml
+## Editing your logback.xml file
 
 ```bash
 sudo vi /etc/rsk/logback.xml

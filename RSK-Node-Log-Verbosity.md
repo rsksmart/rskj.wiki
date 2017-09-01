@@ -1,6 +1,3 @@
-# RSK Node Log Config & Verbosity (Logback)
-
-
 You can manage the desired log verbosity for your RSK Node installation.
 More information can be found at: [Logback Project](https://logback.qos.ch/index.html)
 

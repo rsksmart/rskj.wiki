@@ -1,4 +1,4 @@
-You can manage the desired log verbosity for your RSK Node installation.
+You can configure the desired log verbosity for your RSK node installation according to your needs.
 More information can be found at: [Logback Project](https://logback.qos.ch/index.html)
 
 #### Requirements

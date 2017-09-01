@@ -8,14 +8,16 @@ More information can be found at: [Logback Project](https://logback.qos.ch/index
 *  SuperUser Access (sudo)
 
 
-## Log levels
+## Log level options
 
 This image describes the log table for your reference.
 
 ![Log Levels](https://i.stack.imgur.com/7o9Kk.png)
 
 
-## Editing your logback.xml file
+## Setting your desired verbosity configuration
+
+You need to edit logback.xml file to set your desired level of verbosity. 
 
 ```bash
 sudo vi /etc/rsk/logback.xml
@@ -79,9 +81,9 @@ sudo vi /etc/rsk/logback.xml
 * RSK logs with default installation will rotate on daily basis and/or when the log file reach 100MB
 
 
-Using this configuration the application will be ONLY write ERROR events
+Using this configuration the application will be ONLY log ERROR events
 
-###### RSK Logs can be found in:
+###### RSK log files can be found in:
 
 Real time log:
 

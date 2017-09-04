@@ -28,15 +28,17 @@ The RskJ ubuntu package for [Ginger 0.2.3](https://github.com/rsksmart/rskj/rele
 
 Once java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.2.3~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.2.4~yourUbuntuVersionName_amd64.deb
 ```
 
 The package SHA256 are:
 ```bash
-8164a0f1d1c57570b0c3a063171a5b0ef94097dd369c7b25e963fe72d561eb95  rskj_0.2.3-trusty_amd64.deb
-ab369896dedd43218df944107350988aa92393db9ee4e0ef4524024064f7b3e4  rskj_0.2.3-trusty_i386.deb
-c7925efb2f9b782718ba63244edee310c1e5d685fa1a05b7252eb0f3a9a20aed  rskj_0.2.3-xenial_amd64.deb
-391d419eb1f7c2717c4750ffe6d7a3c06bd1cd481fc4006d3c1da2791ef35c80  rskj_0.2.3-xenial_i386.deb
+361e5f38772eeca6b91a0fccadbec0b688a33a7fba73334d4418a3b6c4ca85ec  rskj_0.2.4-trusty_amd64.deb
+26422e48437948ff548f823c6610e9bd0e5368671ec7455ab1a99420787b2108  rskj_0.2.4-trusty_i386.deb
+7a4b19e8a7efe0170e3d9ddac23712b2454d8bbdf02ebbaf2ef9c6ea090f2e52  rskj_0.2.4-xenial_amd64.deb
+19fb50af99bb4cd8d3dd7a4f65c1c0f2a34e04eeef67ace3299bb8ee574a3003  rskj_0.2.4-xenial_i386.deb
+63630606db696fc22a6b9aec9901430d6e283f0fa4e4734a904e34508822e96e  rskj_0.2.4-zesty_amd64.deb
+9afbe4d2078e54384881d7db0d990a138888d93ef7ef0c74e496d710dc87a32a  rskj_0.2.4-zesty_i386.deb
 ```
 
 

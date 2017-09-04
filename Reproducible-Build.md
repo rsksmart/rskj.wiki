@@ -68,8 +68,8 @@ After running the build process, a jar file will be created in ```./rskj-core/bu
 
 You can check the sha256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-$ sha256sum rskj-core/build/libs/rskj-core-0.2.3-GINGER-all.jar
-1bb2c3dfbed66800a256ca7f65e48a0a9a3fe613048ac14bc05ce3d2851f0154  rskj-core/build/libs/rskj-core-0.2.3-GINGER-all.jar
+$ sha256sum rskj-core/build/libs/rskj-core-0.2.4-GINGER-all.jar
+a1037e5a32832bc6ebe1349af60ff4673271adc3e38e3c102756602acab0eb0b rskj-core/build/libs/rskj-core-0.2.4-GINGER-all.jar
 ```
 For sha256sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).
 

@@ -38,32 +38,38 @@ Unique identifiers: privateKey, publicKey, address, nodeId, coinbase.
 
 Replace the following constants in "/etc/rsk/node.conf":
 
-````
+```
 blockchain.config.name = "regtest"
-````
-````
+```
+
+```
 # Peer for server to listen for incoming connections
 # 50505 for testnet
 listen.port = 30305
-````
-````
+```
+
+```
 # Network id
 networkId = 34567
-````
-````
+```
+
+```
 # the folder resources/genesis contains several versions of genesis configuration according to the network the peer will run on
 genesis = rsk-dev.json
-````
-````
+```
+
+```
 # hello phrase will be included in the hello message of the peer
 hello.phrase = Dev
-````
-````
+```
+
+```
 # miner options
 miner {
     server.enabled = true
     client.enabled = false
-````
+}
+```
 
 
 Your configuration file should be now ready with your unique information for the RSK Node:
@@ -86,3 +92,46 @@ If you installed using fatjar method:
 ````bash
 java -Drsk.conf.file=/etc/rsk/node.conf -cp /usr/share/rsk/rsk.jar co.rsk.Start
 ````
+
+## Example configurations
+
+These can be added to the `rsk-sample.conf` sample configuration to turn your node into a miner instance.
+
+### Miner with specific coinbase reward address
+
+```hocon
+# miner options
+miner {
+    server.enabled = true
+    client.enabled = true
+    minGasPrice = 0
+
+    # these are values used by MinerServer to set the notify flag on/off
+    gasUnitInDollars = 0.001
+    minFeesNotifyInDollars = 30
+
+    # this is a hex-encoded, 32-byte length address where the miner gets the reward
+    coinbase.address = <ENCODED ADDRESS>
+}
+```
+
+### Miner with coinbase secret
+
+This configuration is usually used for testing, along with a local wallet hosted in the node. This is not recommended to be enabled in production since maintaining a wallet backed up and secure is a hard task.
+
+```hocon
+# miner options
+miner {
+    server.enabled = true
+    client.enabled = true
+    minGasPrice = 0
+
+    # these are values used by MinerServer to set the notify flag on/off
+    gasUnitInDollars = 0.001
+    minFeesNotifyInDollars = 30
+}
+
+# this is a secret passphrase that is used to derive the address where the miner gets the reward.
+# please note this is stored in a local wallet and not recommended for production.
+coinbase.secret = <COINBASE_SECRET>
+```

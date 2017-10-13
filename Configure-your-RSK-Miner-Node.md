@@ -117,7 +117,7 @@ miner {
 
 ### Miner with coinbase secret
 
-This configuration is usually used for testing, along with a local wallet hosted in the node. This is not recommended to be enabled in production since maintaining a wallet backed up and secure is a hard task.
+This configuration is usually used for testing, along with a local wallet hosted in the node. This is not recommended to be enabled in production.
 
 ```hocon
 # miner options

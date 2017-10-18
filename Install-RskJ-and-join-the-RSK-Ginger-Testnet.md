@@ -24,21 +24,21 @@ $ sudo apt-get install rskj
 The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10 691F 518C 7BEA  Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA)
 
 ### Direct download
-The RskJ ubuntu package for [Ginger 0.2.4](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
+The RskJ ubuntu package for [Ginger 0.2.5](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
 
 Once java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.2.4~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.2.5~yourUbuntuVersionName_amd64.deb
 ```
 
 The package SHA256 are:
 ```bash
-361e5f38772eeca6b91a0fccadbec0b688a33a7fba73334d4418a3b6c4ca85ec  rskj_0.2.4-trusty_amd64.deb
-26422e48437948ff548f823c6610e9bd0e5368671ec7455ab1a99420787b2108  rskj_0.2.4-trusty_i386.deb
-7a4b19e8a7efe0170e3d9ddac23712b2454d8bbdf02ebbaf2ef9c6ea090f2e52  rskj_0.2.4-xenial_amd64.deb
-19fb50af99bb4cd8d3dd7a4f65c1c0f2a34e04eeef67ace3299bb8ee574a3003  rskj_0.2.4-xenial_i386.deb
-63630606db696fc22a6b9aec9901430d6e283f0fa4e4734a904e34508822e96e  rskj_0.2.4-zesty_amd64.deb
-9afbe4d2078e54384881d7db0d990a138888d93ef7ef0c74e496d710dc87a32a  rskj_0.2.4-zesty_i386.deb
+3a1d615196e66083b890c73c08b3d5b16ee1af5ff7466dba95a9f8774650e0bc  rskj_0.2.5-trusty_amd64.deb
+a4c8a056e7e8916c97608f39713cd450c38f9d243c20d46f1ddb8bb0b3411bbc  rskj_0.2.5-trusty_i386.deb
+dc9442921dd65e8ff243b50034ba393ba4e883df67def2e5a292edc26db7cbf7  rskj_0.2.5-xenial_amd64.deb
+f80626ad9d7a9050514f4426a6faf4ee2c5f26905d7f04b005b1386605d2b5ba  rskj_0.2.5-xenial_i386.deb
+1af4d636a327bd36733d30c9d08cd4b23ad927e9f239de643d2cf0599a9c748d  rskj_0.2.5-zesty_amd64.deb
+a674ba78a9a9a9e4448efb79865b7b217919ddf25ed4240d4a6323b1577eb107  rskj_0.2.5-zesty_i386.deb
 ```
 
 

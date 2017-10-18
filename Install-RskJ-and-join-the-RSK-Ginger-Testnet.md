@@ -1,6 +1,6 @@
 # Connecting a RSK node to the Testnet
 
-There are 3 ways to install and run the rsk node:
+There are many ways to install and run the rsk node:
 
  * [Using RskJ ubuntu package](#using-rskj-ubuntu-package)
  

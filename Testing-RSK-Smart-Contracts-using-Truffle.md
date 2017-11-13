@@ -1,17 +1,19 @@
-This page gives an introduction about how to create, debug, test and publish smart contacts on RSK.
+This page gives an introduction about how to create, debug, test and publish smart contacts on RSK using Truffle and TestRPC.
 
-## Truffle
- Truffle is a framework that helps you write, test and deploy smart contracts. It is compatible with RSK Smart. It can be downloaded from [here](https://github.com/trufflesuite/truffle).
+## Pre-requisites
+You need to install:
 
-## TestRPC
-TestRPC is an in-memory blockchain that provides a fast alternative to test your contracts, since you don't have to wait for mining or get Gas to publish your contracts in real network. Download it [here](https://github.com/ethereumjs/testrpc).
+ Tool           | Details|
+:-------------:|-------------|
+|[Truffle](https://github.com/trufflesuite/truffle)| Truffle is a framework that helps you write, test and deploy smart contracts. It is compatible with RSK Smart.|
+|[TestRPC](https://github.com/ethereumjs/testrpc) |TestRPC is an in-memory blockchain that provides a fast alternative to test your contracts, since you don't have to wait for mining or get *Gas* to publish your contracts in real network.|
 
-It is a normally a good idea to first develop your smart contracts against TestRPC, then deploy and test them againt a local RSK network and finally publish them to the Testnet.
+It is a good idea to first develop your smart contracts against TestRPC, then deploy and test them againt a local RSK network and finally publish them to the Testnet.
 
 
 ### Running TestRPC
 
-Once TestRPC is installed in your local environment you can call it just typing
+Once TestRPC is installed in your local environment you can call it just typing:
 
 ```
 testrpc
@@ -19,15 +21,16 @@ testrpc
 
 ![img](img/testrpcrunning.png)
 
-As you can see as soon we run testrpc the can see a list of available account that are already created and ready to use, and also que port where TestRPC is running, the default port is 8545
+As soon as you run testrpc you can see a list of available accounts that are already created and ready to use, and also the port where TestRPC is running. The default port is *8545*.
 
-We can interact with TestRPC using the RPC protocol or Web3, a list of the implemented methods can be found [here](https://github.com/ethereumjs/testrpc#implemented-methods)
+We can interact with TestRPC using the RPC protocol or Web3 (this is the Ethereum compatible JavaScript API which implements the Generic JSON RPC spec, a list of the implemented methods can be found [here](https://github.com/ethereumjs/testrpc#implemented-methods)).
 
-We will connect Truffle to TestRPC in the next steps.
+You can read step by step here how to connect Truffle to TestRPC, or see the explanation in this [video](https://www.youtube.com/watch?v=c2G1aXxN3fg).
+
 
 ## Starting Truffle
 
-We will use some basic truffle command during this introduction
+We will use some basic truffle commands:
 
 ```javascript
 truffle init
@@ -38,6 +41,7 @@ truffle migrate
 
 ## Init a new Truffle project
 
+Open a console an run:
 ```javascript
 truffle init
 ```
@@ -46,7 +50,7 @@ This command will create a new Truffle project, basically a set of sample files 
 
 ### Verifying Truffle configuration
 
-We've mentioned early that Truffle can interact with any software that implements the RPC protocol, now we want to connect it to TestRPC, the only thing we have to configure is the port (since we are running both in our local environment) there's a file in the project root directory called *truffle.js* that look like this
+We've mentioned early that Truffle can interact with any software that implements the RPC protocol, now we want to connect it to TestRPC, the only thing we have to configure is the port (since we are running both in our local environment) there's a file in the project root directory called *truffle.js* that look like this:
 
 ````javascript
 module.exports = {
@@ -61,148 +65,51 @@ module.exports = {
 ````
 
 check the *port* property this must match TestRPC port, in most cases it is 8545.
-Now we are ready to test out project.
 
-## Testing Truffle project
+Now we are ready to test our project.
 
-As we've mentioned when we ran ```` truffle init````  a new Truffle project was created, taking a look to the directory we see the *truffle.js* file that we've seen before and also 3 additional folders.
+## Truffle project
 
-* contracts
-* migrations
-* test
+As we've mentioned when we ran `truffle init`  a new Truffle project was created, taking a look to the directory we see the *truffle.js* file that we've seen before and also 3 additional folders:
+
+* contracts: inside this folder there are sample contracts created by the `truffle init` commad, we will add our own contracts here.
+* migrations: inside this folder there's a special contract that publish the contracts.
+* test: here, there are the unit tests for the contracts
+
 and the *truffle.js* file.
 
-Inside the *contracts* directory are the sample contracts created by the ```` truffle init ```` commad, we will add our own contracts there.
-Inside the *migrations* folder there's a special contract that publish the contracts inside the *contracts* folder.
-And last but not least inside the *test* directoy are the unit tests for the contracts.
 
 
 ### Playing around
 A good start point is analyze the sample code, so first let's compile it.
 
-```` truffle compile ````
+`truffle compile` 
 
 When we run this command Truffle calls Solc compiler and compiles all the *.sol* files inside the *contracts* directory.
 
-After compiling our *Solidity* code becomes *bytecode* and a .json file is created for each contract inside a new directory called *build*
+After compiling our *Solidity* code becomes *bytecode* and a .json file is created for each contract inside a new directory called *build*.
+
 There's a *migrations* contract that in charge of publishing our contracts in the blockchain.
-The most important contract in the default proyect created by Truffle is called *MetaCoin*, so let's examine the *build* directory and open the *MetaCoin* file
-
-```` javascript 
-{
-  "contract_name": "MetaCoin",
-  "abi": [
-    {
-      "constant": false,
-      "inputs": [
-        {
-          "name": "addr",
-          "type": "address"
-        }
-      ],
-      "name": "getBalanceInEth",
-      "outputs": [
-        {
-          "name": "",
-          "type": "uint256"
-        }
-      ],
-      "payable": false,
-      "type": "function"
-    },
-    {
-      "constant": false,
-      "inputs": [
-        {
-          "name": "receiver",
-          "type": "address"
-        },
-        {
-          "name": "amount",
-          "type": "uint256"
-        }
-      ],
-      "name": "sendCoin",
-      "outputs": [
-        {
-          "name": "sufficient",
-          "type": "bool"
-        }
-      ],
-      "payable": false,
-      "type": "function"
-    },
-    {
-      "constant": false,
-      "inputs": [
-        {
-          "name": "addr",
-          "type": "address"
-        }
-      ],
-      "name": "getBalance",
-      "outputs": [
-        {
-          "name": "",
-          "type": "uint256"
-        }
-      ],
-      "payable": false,
-      "type": "function"
-    },
-    {
-      "inputs": [],
-      "payable": false,
-      "type": "constructor"
-    },
-    {
-      "anonymous": false,
-      "inputs": [
-        {
-          "indexed": true,
-          "name": "_from",
-          "type": "address"
-        },
-        {
-          "indexed": true,
-          "name": "_to",
-          "type": "address"
-        },
-        {
-          "indexed": false,
-          "name": "_value",
-          "type": "uint256"
-        }
-      ],
-      "name": "Transfer",
-      "type": "event"
-    }
-  ],
-  "unlinked_binary": "0x606060405234610000575b600160a060020a033216600090815260208190526040902061271090555b5b610223806100386000396000f300606060405263ffffffff60e060020a6000350416637bd703e8811461003a57806390b98a1114610065578063f8b2cb4f14610095575b610000565b3461000057610053600160a060020a03600435166100c0565b60408051918252519081900360200190f35b3461000057610081600160a060020a0360043516602435610140565b604080519115158252519081900360200190f35b3461000057610053600160a060020a03600435166101d8565b60408051918252519081900360200190f35b600073__ConvertLib____________________________6396e4ee3d6100e5846101d8565b60026000604051602001526040518363ffffffff1660e060020a028152600401808381526020018281526020019250505060206040518083038186803b156100005760325a03f415610000575050604051519150505b919050565b600160a060020a03331660009081526020819052604081205482901015610169575060006101d2565b600160a060020a0333811660008181526020818152604080832080548890039055938716808352918490208054870190558351868152935191937fddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef929081900390910190a35060015b92915050565b600160a060020a0381166000908152602081905260409020545b9190505600a165627a7a723058205f27604f4cf288d67dcee412680f76a51a923a8df72173fdb8f852513238252a0029",
-  "networks": {},
-  "schema_version": "0.0.5",
-  "updated_at": 1491249228649
-}
-````
-
+The most important contract in the default proyect created by Truffle is called *MetaCoin*, so examine the *build* directory and open the *MetaCoin* file.
 This is just a .json file with the interface of our contract (the complete set of operations and properties of our contract) and the bytecodes that is 'runnable' part.
 
 ### Running tests
 
-The next command we will try is ````truffle test```` to run the unit tests that we already have, at this part Truffle will call our blockchain client, in this case TestRPC, so keep this in mind, unit tests call a lot of methods in different ways in our contracts never run tests agains a "real" blockchain or it can take hours a costs you money.
+The next command we will try is ````truffle test```` to run the unit tests that we already have, at this part Truffle will call our blockchain client, in this case TestRPC, so keep this in mind, unit tests call a lot of methods in different ways in our contracts. 
+Never run tests agains a "real" blockchain or it can take hours and costs you money.
 
 
-```` truffle test ````
+`truffle test`
 
-![](img/truffle%20test.png)
+![img](img/truffle%20test.png)
 
-As you can see Truffle shows us the results of all the ran tests and their espectations.
+As you can see Truffle shows us the results of all the ran tests and their expectations.
 
-We've seen the basics of Truffle using the code provided in the sample project, but lest get a step further and create our own contract.
+We've seen the basics of Truffle using the code provided in the sample project, but let's get a step further and create our own contract.
 
 ## Creating our first Smart Contract
 
-We going to create our first Smart contract, a very simple one but that will give us the basic undestanding of the develpment flow using Truffle against TestRPC.
+We're going to create our first smart contract, a very simple one but that will give us the basic undestanding of the development flow using Truffle against TestRPC.
 
 First go to [https://remix.ethereum.org/](https://remix.ethereum.org/) and write the next code
 
@@ -219,26 +126,13 @@ contract HelloWorld {
 
 ![img](img/helloworld.png)
 
-Press the *Contract* tab, the in-browser editor automatically compiles the code you write and in this tab you can see the resulting bytecode, interface and Web3 deploy.
+Press the *Compile* tab, the in-browser editor automatically compiles the code you write and in this tab, pressing the *Details* button you can see the resulting bytecode, interface and Web3 deploy.
 
 Ok, that is good, now let try to use Truffle, so create a new file inside the *contracts* folder created in previous steps, call it *HelloWorld.sol* and copy the code.
 
-As we mentioned early there's a special contract in Truffle that publishes your contracts, and we need to instruct this contract to include our new contract in the deploy process this is done by modifying *2_deploy_contracts.js* file located in the *migrations* directory, this is the default content of the file:
+As we've mentioned early there's a special contract in Truffle that publishes your contracts, and we need to instruct this contract to include our new contract in the deploy process. This is done by modifying *2_deploy_contracts.js* file located in the *migrations* directory.
 
-```` javascript
-var ConvertLib = artifacts.require("./ConvertLib.sol");
-var MetaCoin = artifacts.require("./MetaCoin.sol");
-
-module.exports = function(deployer) {
-  deployer.deploy(ConvertLib);
-  deployer.link(ConvertLib, MetaCoin);
-  deployer.deploy(MetaCoin);
-};
-````
-
-This isn't more than a node.js module, in the first lines we load the contracts into variables and then we add it to the internal deployer list of contracts to be deployed ```` deployer.deploy(MyContract)```` for instance.
-
-*2_deploy_contracts.js* should look like this after the modifications (for more details about Truffle migrations take a look [here](https://truffle.readthedocs.io/en/latest/getting_started/migrations/)
+*2_deploy_contracts.js* should look like this after the modifications (for more details about Truffle migrations take a look [here](https://truffle.readthedocs.io/en/latest/getting_started/migrations/):
 
 ```` javascript
 var ConvertLib = artifacts.require("./ConvertLib.sol");
@@ -253,7 +147,8 @@ module.exports = function(deployer) {
 };
 ````
 
-Ok, now we have a new contract, and also Truffle connected to TestRPC, we are ready to deploy the HelloWorld contract, but first we don't need the old contracts to be deployed since this can get more time and can be confusing, so let's comment some code out in the *2_deploy_contracts.js* file, the final contest would be this
+Now we have a new contract, and also Truffle connected to TestRPC, we are ready to deploy the HelloWorld contract.
+We don't need the old contracts to be deployed since this can get more time and can be confusing, so let's comment some code out in the *2_deploy_contracts.js* file, until it looks like this:
 
 ```` javascript
 //var ConvertLib = artifacts.require("./ConvertLib.sol");
@@ -284,13 +179,13 @@ Ok, first at all, our contract is in a transaction within a block in the blockch
 
 ## Truffle console
 
-In order to use or verify our contract we need to interact with the node itself, Truffle give us the posiblity of sending Web3 commands to the node, just type
+In order to use or verify our contract we need to interact with the node itself, Truffle give us the posiblity of sending Web3 commands to the node, just type:
 
-```` truffle console ````
+` truffle console `
 
 ![img](img/truffleconsole.png)
 
-now we can send command, first let get the number of the last block
+now we can send commands, first let's get the number of the last block:
 
 ```` web.eth.blockNumber ````
 
@@ -298,17 +193,17 @@ A number is returned, that's ok.
 
 As you may notice the command has the word *eth* that's because by design RSK Smart is compatible with all the Ethereum commands.
 
-Now we will verify how our contract looks in the blockchain, we can retrieve a reference to our contract using its name, try this in the Truffle console.
+Now we will verify how our contract looks in the blockchain, we can retrieve a reference to our contract using its name, try this in the Truffle console:
 
 ```` javascript
 var hello = HelloWorld.deployed();
 hello;
 ````
 
-You should get a *undefined* value, that's because every action in the blockchain takes time, so *almost* all the command return a promise not a value, so let's change the code like this
+You should get a *undefined* value, that's because every action in the blockchain takes time, so *almost* all the command return a promise not a value, so let's change the code like this:
 
 ```` javascript
-`HelloWorld.deployed().then(
+HelloWorld.deployed().then(
   function(instance){
     hello = instance;
  }
@@ -316,17 +211,17 @@ You should get a *undefined* value, that's because every action in the blockchai
 
 hello;
 ````
-now we get something like this
+now we get something like this:
 
 ![img](img/helloworlddeployed.png)
 
 This is all the information of our contract including the address.
-We can also get the address doing that
+We can also get the address doing that:
 ```` javascript
 hello.address
 ````
 
-ok, this is basic, let's create a new contract a little more funny
+ok, this is basic, let's create a new contract a little more funny:
 
 
 ````
@@ -365,17 +260,17 @@ module.exports = function(deployer) {
 
 Note that the migration command also compiles the code, so we don't need to compile in this case.
 
-This contract is quite simple but allows anybody (without preventing anything) to set the state of the contract o get the it, an important concept: every time we change the state of the contract it is stored forever in the blockchain, with any change a new "copy" of the contract is created as a new transaction, don't get confused with the unique address of the contract itself (the code) and the state.
+This contract is quite simple but allows anybody (without preventing anything) to set the state of the contract or get it, an important concept: every time we change the state of the contract it is stored forever in the blockchain, with any change a new "copy" of the contract is created as a new transaction, don't get confused with the unique address of the contract itself (the code) and the state.
 In this case the *unit* variable that represents the state is private (if we don't specify the *public* access modifier the default is private) so the only way to get its value is calling the *get* method.
 
 #### Getting the contract address
-We've seen that we can get the contract address calling it's deployed reference, there's an alternative, if we go to the *build/contracts* folder and open the *StoreSomeData.json* in the property address inside the networks array (the first element in this case) we can find the address for this contract in this particular blockchain we've just deployed.
+We've seen that we can get the contract address calling its deployed reference, there's an alternative, if we go to the *build/contracts* folder and open the *StoreSomeData.json* in the property address inside the networks array (the first element in this case) we can find the address for this contract in this particular blockchain we've just deployed.
 
-Now we have our contract deployed, let's interact with it a little.
+Now we have our contract deployed, let's interact with it.
 
 ### Calling our contract
 
-Like we did before, the first step to interact with our contract is getting a reference, in the Truffle console type
+Like we did before, the first step to interact with our contract is getting a reference, in the Truffle console write:
 
 ```` javascript
 var store = null;
@@ -386,19 +281,19 @@ And if we type ```` store; ```` we get the contract information.
 
 ### Querying the contract state
 
-We have a reference to our contract in the *store* variable, if we want know the current value just type
+We have a reference to our contract in the *store* variable, if we want know the current value just type:
 
 ```` javascript 
 store.get();
 ````
 
-you should see something like 
+you should get something like:
 
 ````
 { [String: '0'] s: 1, e: 0, c: [ 0 ] }
 ````
 
-Now we will try change this value.
+Now we will try changing this value:
 
 ```` javascript
 store.set(123).then(console.log);
@@ -421,18 +316,18 @@ store.set(123).then(console.log);
 }
 ````
 
-Ok, let examine what we see here, first we call the *set* operation of our contract, and as we mentioned before this is a asyncronous operation so we get a promise and the we pass the *console.log* as a parameter, and the result is dumped in the console when the promise is resolved.
+Ok, let examine what we see here, first we call the *set* operation of our contract, and this is a asynchronous operation so we get a promise and we pass *console.log* as a parameter, and the result is dumped in the console when the promise is solved.
 
-Remeber that dispite the fact that the result is almost instantly we've just sent a transaction then this transaction became part of a new block in the blockchain (that was fast because we are in TestRPC).
+Remember that despite the fact that the result is almost instantly, we've just sent a transaction. Then, this transaction became part of a new block in the blockchain (that was fast because we are in TestRPC).
 But let's get some time to analyze the result.
 
 - tx: the number of the transaction create to store our operation
-- transactionHash: the unique SHA256 has of the transaction
+- transactionHash: the unique SHA256 hash of the transaction
 - blockHash: the block hash calculated by the miner
 - blockNumber: the number of the block of our transaction is part
 - gasUsed: the cost in gas of our transaction
 
-We can verify again the block number
+We can verify again the block number:
 
 ```` web3.eth.blockNumber ````
 
@@ -446,14 +341,14 @@ store.get();
 { [String: '123'] s: 1, e: 2, c: [ 123 ] }
 ````
 
-The new contract state is *123*
+The new contract state is *123*.
 
 ### Going forward
 
-Ok, now it's time to do something more interesting, let create a new contract with some more advanced features.
+We're going to create a new contract with some more advanced features.
 First close and open TestRPC so we can start over again with an empty blockchain and avoid potential confusion.
 
-Before continue we going to try some new commands in the Truffle console to improve the understanting of what is happening.
+Before continue we're going to try some new commands in the Truffle console to improve the understanting of what is happening:
 
 ```` javascript
 web.eth.accounts
@@ -470,23 +365,23 @@ web.eth.accounts
   '0xb795fd617a22d3c563183c4739a1f55674210b04' ]
 ````
 
-This command show us the current list of account since all the information in the blockchain is public, we will execute some other commands
+This command show us the current list of account since all the information in the blockchain is public, we will execute some other commands:
 
 ```` javascript
  web3.eth.getBalance(web3.eth.accounts[0])
 { [String: '100000000000000000000'] s: 1, e: 20, c: [ 1000000 ] }
 ````
 
-```` web3.eth.getBalance ```` allows us to get the current balance of the given account, note that in this case with get the ID querying the complete list of accounts and getting the first element since the return value is an array and we are in a javascript console.
+```` web3.eth.getBalance ```` allows us to get the current balance of the given account.
 
 
-# Connecting Truffle to RSK node
+## Connecting Truffle to RSK node
 
-If you don't have a RSK node running you can read [this section to know how.](/runningnode.md)
+If you don't have a RSK node running you can read [this section to know how](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally).
 
-## Configure Truffle to conect to RSK Node
+### Configure Truffle to conect to RSK Node
 
-We've talked before about Truffle configuration and *truffle.js*, it's time to modify this configuration file so Truffle to interact with our RSK node. Open the file and change the default port to 4444 (this is the RSK node default port)
+We've talked before about Truffle configuration and *truffle.js*, it's time to modify this configuration file to interact with our RSK node. Open the file and change the default port to 4444 (this is the RSK node default port)
 
 ```` javascript
 module.exports = {
@@ -500,7 +395,7 @@ module.exports = {
 };
 ````
 
-Go to the command line and call Truffle console by typing ```` truffle console ````, we first will verify some things before publishing contracts in the RSK node.
+Go to the command line and call Truffle console by typing ` truffle console `.
 
 We are now connected to RSK node, let's try something easy, get the last block number
 
@@ -509,11 +404,11 @@ web3.eth.blockNumber
 
 70
 ````
-If everything is ok, you will get a number as response (70 in my case) this is the real last block number in the RSK Smart testnet. We know the number but more important we know that Truffle is configured correctly and is interacting with our local node through RPC.
+If everything is ok, you will get a number as response (70 in my case) this is the real last block number in the RSK Smart Testnet. We know the number but more important: we know that Truffle is configured correctly and is interacting with our local node through RPC.
 
 ## Check our account
 
-So far we didn't care too much about Gas or Bitcoins or anything like that, because in TestRPC we alway had a new account with a big balance, now we are a new client in the RSK Network depending if you we are working in a local network or over the Testnet we may not have a positve balacen, but let's find this out.
+So far we didn't care too much about Gas or Bitcoins or anything like that, because in TestRPC we always had a new account with a big balance. Now we are a new client in the RSK Network depending if you we are working in a local network or over the Testnet we may not have a positive balance, but let's find this out.
 
 
 ```` javascript
@@ -522,50 +417,50 @@ myAccount;
 '0x28fdc38c327f4a3bbdf9501fd3a01ac7228c7af7'
 ````
 
-The command ````web3.eth.coinbase```` gives us the address of our current account, now let's get the balance
+The command `web3.eth.coinbase` gives us the address of our current account, now let's get the balance:
 
 ```` javascript
 web3.eth.getBalance(myAccount);
 { [String: '0'] s: 1, e: 0, c: [ 0 ] }
 ````
 
-you can also get the balance in Ether
+you can also get the balance in Ether:
 
 ````javascript
 web3.eth.toWei(web3.eth.getBalance(myAccount), 'ether');
 000000000.0
 ````
 
-If you don't have funds (you're in the Testnet for instance) you can get Bitconins in two ways
+If you don't have funds (you're in the Testnet for instance) you can get Bitcoins in two ways:
 
-- Mine some blocks
-- Get from a faucet
+- Mining some blocks
+- Getting from a faucet
 
-Of course we could mine some blocks but it may take some time, so let's go to the easy path.
+Of course we could mine some blocks but it may take some time, so let's go to the easy way.
 
-## Using a faucet to get some Bitcoins
+### Using a faucet to get some Bitcoins
 
-There's a special URL intented to give you free Bitcoins to spend in the Testnet. Copy your account address and go to:
+There's a special URL intended to give you free Bitcoins to spend in the Testnet. Copy your account address and go to:
 
 [http://faucet.rsk.co/](http://faucet.rsk.co/)
 
 ![img](img/faucet1.png)
 
-Enter your address and redeem free Bitcoins
+Enter your address and redeem free Bitcoins:
 
 ![img](img/faucet2.png)
 
 
-After a moment you should have some free credit to start publishing contracts
+After a moment you should have some free credit to start publishing contracts.
 
 ````javascript
 web3.eth.toWei(web3.eth.getBalance(myAccount), 'ether');
 web3.eth.toWei(web3.eth.getBalance(web3.eth.coinbase), 'ether');
 ````
 
-## Checking node for running correctly
+### Checking node for running correctly
 
-We have another tool to verify if the miners are running property, it's located at utilities/rpc-test , go to the directory and type
+We have another tool to verify if the miners are running properly, it's located at utilities/rpc-test , go to the directory and type:
 
 ```` javascript
 npm install
@@ -578,9 +473,9 @@ node sync3nodes.js
 ````
 ![img](img/3nodessync.png)
 
-As you can see the three nodes have the same blocknumber, so there are synced correctly.
+As you can see the three nodes have the same blockNumber, so there are synced correctly.
 
-## Cheking whose mined blocks
+## Checking whose mined blocks
 
 And there's another tool to check mined blocks and miners.
 
@@ -595,13 +490,13 @@ last two numbers (400-450) are the range of blocks to be scanned.
 
 ## Publishing a contract
 
-We going to repeat the same steps we did when we deployed in TestRPC but now in a real network, at this point Truffle is connected to one of the nodes.
-We can also use [Explorer app](/monitorapp.md) to check the status of our network.
+We're going to repeat the same steps we did when we deployed in TestRPC but now in a real network, at this point Truffle is connected to one of the nodes.
+We can also use the [Explorer app](https://github.com/rsksmart/utilities/tree/master/explorer) to check the status of our network.
 
-If everything looks fine so far we can try to publish a simple contract right now, go to truffle console and type again, but we first need to check Truffle configuration.
+If everything looks fine, we can try to publish a simple contract right now.
 
 ## Checking Truffle configuration
-By default the miner1 default account does not have funds, we need to specify the account to be used by Truffle when deploying contracts, open the *truffle.js* and set *gas* and *from* values, for gas you just need to set the value to something meanful, like 2500000 in *from* you need to specify your account address, the easier way to get this value is using the [Explorer app](/monitorapp.md)
+By default the miner1 account does not have funds, we need to specify the account to be used by Truffle when deploying contracts, open the *truffle.js* and set *gas* and *from* values. For gas you just need to set the value to something meanful, like 2500000. In *from* you need to specify your account address, the easier way to get this value is using the [Explorer app](https://github.com/rsksmart/utilities/tree/master/explorer).
 
 ````javascript
 module.exports = {
@@ -617,7 +512,7 @@ module.exports = {
 };
 ````
 
-Now just migrate the current contract we've been working so far
+Now just migrate the current contract we've been working so far:
 
 ````javascript
 truffle migrate
@@ -631,18 +526,18 @@ Congratulations, you've deployed your first contract into a RSK network!
 
 The most important information about the contract is the address, you can see the address in the *youContractName.json* within the *build/contracts* directory
 
-And of course, we can interact with our contract and change it's state just like we did before
+And of course, we can interact with our contract and change it's state just like we did before.
 
 ````javascript
 var store = null;
 StoreSomeData.deployed().then(function(instance){store = instance;});
 ````
-with the instance referece just call it
+with the instance referece just call it:
 
 ```` javascript 
 store.get();
 ````
-and change the state
+and change the state:
 
 ```` javascript
 store.set(123).then(console.log);
@@ -666,15 +561,15 @@ store.set(123).then(console.log);
 ````
   
 
-After some time (because a new block must be created and the confirmed) we can query again
+After some time (because a new block must be created and the confirmed) we can query again:
 
 ```` javascript 
 store.get();
 ````
-We can also look at the same details using the [Explorer tool](https://github.com/rsksmart/rskj/wiki/How-to-install-and-run-a-RSK-node#checking-the-local-network-using-the-monitor)
+We can also look at the same details using the [Montor tool](https://github.com/rsksmart/rskj/wiki/RSK-Smart-monitor-app).
 
 
-Now we know the basics on how to interact with RSK nodes using Truffle lest jump to the [Smart Contracts tutorial](/Creating-Smart-Contracts-in-RSK).
+Now we know the basics on how to interact with RSK nodes using Truffle let's jump to the [Smart Contracts tutorial](/Creating-Smart-Contracts-in-RSK).
 
 
 

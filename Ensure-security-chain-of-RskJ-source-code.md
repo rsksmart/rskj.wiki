@@ -2,7 +2,7 @@
 
 The authenticity of the source code must be verified by checking the signature of the release tags in the official Git repository. The authenticity of the binary dependencies is verified by Gradle after following the steps below to install the necessary plugins.
 
-## Download RSK Release Signing Key public key. 
+## Download RSK Release Signing Key public key
 
 For Linux based OS (Ubuntu for example) it's recommended to install `curl` and `gnupg-curl` in order to download the key through HTTPS.
 We recommend using GPG v1 to download the public key because GPG v2 has problems to connect to HTTPS key servers. You can also download the key using curl, wget or a web browser but always check the fingerprint before importing it. 
@@ -38,12 +38,13 @@ gpg: Good signature from "RSK Release Signing Key <support@rsk.co>" [ultimate]
 Primary key fingerprint: 1A92 D894 2171 AFA9 51A8  5736 5DEC F441 5E3B 8FA4
      Subkey fingerprint: D135 DDC0 B54D 6EF3 5901  52DF 67D0 6695 A44D CC86
 ```
+*Note:* you can read [this page](https://www.gnupg.org/gph/en/manual/x334.html) to know more about key management.
 
 ## Verification of binary dependencies
 
 The authenticity of the script `configure.sh` is checked using the `sha256sum` command and the signed `SHA256SUM.asc` file. The script is used to download and check the authenticity of the Gradle Wrapper and Gradle Witness plugins. After these plugins are installed, the authenticity of the rest of the binary dependencies is checked by Gradle.
 
-Linux
+Linux - Windows (bash console)
 ```bash
 $ sha256sum --check SHA256SUMS.asc 
 configure.sh: OK
@@ -57,7 +58,9 @@ configure.sh: OK
 sha256sum: WARNING: 19 lines are improperly formatted
 ```
 
-## Run configure script to configure secure environment.
+*Note:* if you are collaborating on this project with Git, it might produce unexpected results beacuse the way it's configured to handle line endings. See [here](https://help.github.com/articles/dealing-with-line-endings/#platform-windows) how to solve the problem.
+
+## Run configure script to configure secure environment
 ```bash
 $ ./configure.sh
  ```

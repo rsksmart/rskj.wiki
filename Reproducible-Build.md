@@ -3,7 +3,7 @@ Gradle building
 
 *Setup instructions for gradle build in docker container.*
 
-This is a deterministic build process used to build RSK node .jar file. It provides a way to be reasonable sure that the jar is built from GitHub rskJ repository. It also makes sure that the same tested dependencies are used and statically built into the executable.
+This is a deterministic build process used to build RSK node JAR file. It provides a way to be reasonable sure that the JAR is built from GitHub RskJ repository. It also makes sure that the same tested dependencies are used and statically built into the executable.
 
 It's strongly suggested to follow the steps by yourself to avoid any kind of contamination in the process.
 
@@ -16,7 +16,7 @@ Table of Contents
 
 Install Docker
 --------------
-Depending on your OS, you can install docker following the official docker guide:
+Depending on your OS, you can install Docker following the official Docker guide:
 
 - [Mac](https://docs.docker.com/docker-for-mac/install/)
 - [Windows](https://docs.docker.com/docker-for-windows/install/)
@@ -49,28 +49,28 @@ sudo docker build -t buildmachine .
 
 Run build
 ---------
-To run the reproducible build in our reproducible environment you need a fresh cloned [rskj repository](https://github.com/rsksmart/rskj) placed in the [rskj wanted version](https://github.com/rsksmart/rskj/releases). Then place on the rskJ repository root directory run:
+To run the reproducible build in our reproducible environment you need a fresh cloned [RskJ repository](https://github.com/rsksmart/rskj) placed in the [RskJ wanted version](https://github.com/rsksmart/rskj/releases). Then place on the RskJ repository root directory run:
 ```bash
 sudo docker run -v $(pwd):/rskj -w /rskj buildmachine:latest sh -c 'gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 5DECF4415E3B8FA4 && gpg --finger 5DECF4415E3B8FA4 && gpg --verify SHA256SUMS.asc && sha256sum --check SHA256SUMS.asc && ./configure.sh && ./gradlew shadow reproducible'
 ```
 
 This may take several minutes to complete. What is done is:
-- Place in the rskj repository root because we need Gradle and the project.
+- Place in the RskJ repository root because we need Gradle and the project.
 - ```-v $(pwd):/rskj``` mount our current directory to the ```/rskj``` directory in the container.
 - ```-w /rskj``` sets ```/rskj``` as the working directory in the container.
 - ```buildmachine:latest``` means that we use the lastest version with the tag buildmachine.
 - Runs the [secure chain verification process](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
-- Compile a reproducible rskj node.
+- Compile a reproducible RskJ node.
 
 Check Results
 -------------
-After running the build process, a jar file will be created in ```./rskj-core/build/libs/```
+After running the build process, a JAR file will be created in ```./rskj-core/build/libs/```
 
-You can check the sha256 sum of the result file and compare it to the one published by RSK for that version.
+You can check the SHA256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-$ sha256sum rskj-core/build/libs/rskj-core-0.2.5-GINGER-all.jar
-def8d8dfc22b04033db6511831d110e7db10dba6b24f41c10d22b5021070e751 rskj-core-0.2.5-GINGER-all.jar
+$ sha256sum rskj-core/build/libs/rskj-core-0.2.4-GINGER-all.jar
+a1037e5a32832bc6ebe1349af60ff4673271adc3e38e3c102756602acab0eb0b rskj-core/build/libs/rskj-core-0.2.4-GINGER-all.jar
 ```
-For sha256sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).
+For SHA256 sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).
 
-If you check inside the jar file, you will find that the dates of the files are the same as the version commit you are using.
+If you check inside the JAR file, you will find that the dates of the files are the same as the version commit you are using.

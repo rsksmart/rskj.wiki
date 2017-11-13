@@ -8,18 +8,18 @@ If you are new to Solidity you can find a good introduction [here](https://solid
 
 ### Editor and compiler
 
-You can create your contracts using any text editor but it is a good idea to use some more advanced tool, here's a list of some of them
+You can create your contracts using any text editor but it is a good idea to use some more advanced tool, the following is a list of some of them:
 
 - Atom
 - IntelliJ IDEA
 - Visual Studio Code
 - Vim 
 
-You can find a more complete list [here](https://solidity.readthedocs.io/en/develop/)
+You can find a more complete list [here](https://solidity.readthedocs.io/en/develop/).
 
-## Online in-browser compiler
+### Online in-browser compiler
 
-There is an online editor/compiler for Solidity that can be very useful for beginners. It does not requires to install any additional tool and it can be found [here](https://remix.ethereum.org/)
+There is an online editor/compiler for Solidity that can be very useful for beginners. It does not requires to install any additional tool and it can be found [here](https://remix.ethereum.org/).
 
 ![img](img/soliditybrowser.png)
  
@@ -38,7 +38,7 @@ If you don't want to use Truffle you can create your contracts with any text edi
 
 ## Using RPC calls
 
-Another option to develop your contracts is using the standard RPC protocol (full compatible with Ethereum) with any tool you want like cURL, [Postman](https://www.getpostman.com/) or Fiddler (windows only).
+Another option to develop your contracts is using the standard RPC protocol (full compatible with Ethereum) with any tool you want like cURL, [Postman](https://www.getpostman.com/) or Fiddler (Windows only).
 For a detailed introduction on how to deploy contracts using RPC calls [go here](Deploying-contracts-using-RPC-calls).
 
 

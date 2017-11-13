@@ -1,12 +1,12 @@
 # Connecting a RSK node to the Testnet
 
-There are many ways to install and run the rsk node:
+There are 4 ways to install and run the RSK node:
 
- * [Using RskJ ubuntu package](#using-rskj-ubuntu-package)
+ * [Using RskJ Ubuntu Package](#using-rskj-ubuntu-package)
  
- * [Using RskJ fatjar](#using-rskj-fatjar) (or compiling it yourself).
+ * [Using RskJ Fat (or Uber) JAR](#using-rskj-fatjar) (or compiling it yourself).
  
- * [Using rsk docker container](#using-docker-container)
+ * [Using RSK Docker Container](#using-docker-container)
  
  * [Using AWS Marketplace AMI](#using-aws-marketplace-ami)
 
@@ -14,31 +14,31 @@ There are many ways to install and run the rsk node:
 ## Using RskJ ubuntu package
 
 ### PPA
-You can install rskj on ubuntu using our PPAs for Ubuntu
+You can install RskJ on Ubuntu using our PPAs for Ubuntu:
 ```bash
 $ sudo add-apt-repository ppa:rsksmart/rskj
 $ sudo apt-get update
 $ sudo apt-get install rskj
 ```
 
-The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10 691F 518C 7BEA  Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA)
+The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10 691F 518C 7BEA  Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA).
 
 ### Direct download
-The RskJ ubuntu package for [Ginger 0.2.5](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
+The RskJ Ubuntu Package for [Ginger 0.2.4](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
 
-Once java is installed, move to the directory where you have the .deb file and run:
+Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.2.5~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.2.4~yourUbuntuVersionName_amd64.deb
 ```
 
-The package SHA256 are:
+The packages SHA256 are:
 ```bash
-3a1d615196e66083b890c73c08b3d5b16ee1af5ff7466dba95a9f8774650e0bc  rskj_0.2.5-trusty_amd64.deb
-a4c8a056e7e8916c97608f39713cd450c38f9d243c20d46f1ddb8bb0b3411bbc  rskj_0.2.5-trusty_i386.deb
-dc9442921dd65e8ff243b50034ba393ba4e883df67def2e5a292edc26db7cbf7  rskj_0.2.5-xenial_amd64.deb
-f80626ad9d7a9050514f4426a6faf4ee2c5f26905d7f04b005b1386605d2b5ba  rskj_0.2.5-xenial_i386.deb
-1af4d636a327bd36733d30c9d08cd4b23ad927e9f239de643d2cf0599a9c748d  rskj_0.2.5-zesty_amd64.deb
-a674ba78a9a9a9e4448efb79865b7b217919ddf25ed4240d4a6323b1577eb107  rskj_0.2.5-zesty_i386.deb
+361e5f38772eeca6b91a0fccadbec0b688a33a7fba73334d4418a3b6c4ca85ec  rskj_0.2.4-trusty_amd64.deb
+26422e48437948ff548f823c6610e9bd0e5368671ec7455ab1a99420787b2108  rskj_0.2.4-trusty_i386.deb
+7a4b19e8a7efe0170e3d9ddac23712b2454d8bbdf02ebbaf2ef9c6ea090f2e52  rskj_0.2.4-xenial_amd64.deb
+19fb50af99bb4cd8d3dd7a4f65c1c0f2a34e04eeef67ace3299bb8ee574a3003  rskj_0.2.4-xenial_i386.deb
+63630606db696fc22a6b9aec9901430d6e283f0fa4e4734a904e34508822e96e  rskj_0.2.4-zesty_amd64.deb
+9afbe4d2078e54384881d7db0d990a138888d93ef7ef0c74e496d710dc87a32a  rskj_0.2.4-zesty_i386.deb
 ```
 
 
@@ -46,7 +46,7 @@ The installer will configure your node in the following paths:
 
  * `/etc/rsk`: The directory where the config files will be placed.
  
- * `/usr/share/rsk`: The directory where the rskj jar will be placed.
+ * `/usr/share/rsk`: The directory where the RskJ JAR will be placed.
  
  * `/var/lib/rsk/database`: The directory where the database will be stored.
  
@@ -66,15 +66,16 @@ The installer will configure your node in the following paths:
 ```bash
  $ sudo service rsk restart
 ```
-Note: This installer does not include the solidity compiler. If you want to install, please refer to [Solidity Docs](http://solidity.readthedocs.io/en/develop/installing-solidity.html).
+Note: This installer does not include the Solidity Compiler. If you want to install it, please refer to [Solidity Docs](http://solidity.readthedocs.io/en/develop/installing-solidity.html).
 
-## Using RskJ fatjar
+## Using RskJ Fat (or Uber) JAR
 
-The fatjar can be [downloaded](https://github.com/rsksmart/rskj/releases) or compiled. Compilation can be done in a [reproducible way](https://github.com/rsksmart/rskj/wiki/Reproducible-Build) or [not](https://github.com/rsksmart/rskj/wiki/Compile-the-node).
+The Fat JAR or Uber JAR can be [downloaded](https://github.com/rsksmart/rskj/releases) or compiled. Compilation can be done in a [reproducible way](https://github.com/rsksmart/rskj/wiki/Reproducible-Build) or [not](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally).
 
-Once you have the jar, you should install solc and the java 8 jdk and download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf).
+Once you have the JAR, you should install the [Solidity Compiler](https://github.com/rsksmart/rskj/wiki/Install-Solidity-compiler) and the Java 8 JDK.
+Also you should download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf).
 
-Once solc and java 8 jdk are installed, you should complete your configuration by generating your node keys and identifiers.
+Next step is to complete your configuration by generating your node keys and identifiers.
 The following command creates an unique identifier for the node and generates a valid key to be used:
 
 ```bash
@@ -104,16 +105,20 @@ When everything is configured, you can run the node by executing
 $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.Start 
 ```
 
-## Using docker container.
+- Replace `<PATH-TO-THE-CONFIG-FILE>` with your path to the config file. As an example: `C:/RskjCode/rsk-sample.conf`
+- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.2.1-GINGER-all.jar`
+
+
+## Using Docker Container
 This only can be done in a machine that is already [running Docker](https://docs.docker.com/engine/installation/).
 
-At first, download the rsk `Dockerfile` and `supervisord.conf` from [artifacts repo](https://github.com/rsksmart/artifacts/tree/master/Dockerfiles/RSK-Node).
-Once you have downloaded the necessary files, build the container by running:
+First of all, download the RSK `Dockerfile` and `supervisord.conf` from [artifacts repo](https://github.com/rsksmart/artifacts/tree/master/Dockerfiles/RSK-Node).
+Then build the container by running:
 ```bash
 docker build -t rsk-node .
 ```
 
-When the build finish, you have a container ready to run rsk. To run the container, execute:
+When the build finish, you have a container ready to run RSK. To run the container, execute:
 ```bash
 docker run -d --name rsk-node-01  -p 4444:4444 -p 50505:50505 rsk-node
 ```
@@ -182,8 +187,8 @@ the Instances link on the menu.
 
 # Utilities for the Ginger Testnet
 
-* You can find the stats of the network in [TestNet RSK Stats](https://stats.rsk.co)
+* You can find the stats of the network in [Testnet RSK Stats](https://stats.rsk.co)
 
-* A blockchain explorer can be found in [TestNet Explorer](https://explorer.rsk.co)
+* A blockchain explorer can be found in [Testnet Explorer](https://explorer.rsk.co)
 
-* Smart BTC to use in the testnet can be easily asked in the faucet [TestNet Faucet](https://faucet.rsk.co)
+* Smart BTC to use in the testnet can be easily asked in the faucet [Testnet Faucet](https://faucet.rsk.co)

@@ -83,7 +83,7 @@ sudo vi /etc/rsk/logback.xml
 
 Using this configuration the application will be ONLY log ERROR events
 
-###### RSK log files can be found in:
+#### RSK log files can be found in:
 
 Real time log:
 

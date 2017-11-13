@@ -15,15 +15,17 @@ Check the browser [http://localhost:3000/](http://localhost:3000/)
 
 ## Checking accounts
  
- The monitor app shows a lot of useful information, like the accounts visible from the current node, go to the *Accounts* tab
+The monitor app shows a lot of useful information.
+
+For example you can see the accounts visible from the current node by clicking on *Accounts* tab.
  
  ![img](img/monitoraccounts.png)
  
- Click in any link to see the account details, like balance and address
+You can click in any link to see the account details, like balance or address.
  
  ![img](img/monitoraccountdetail.png)
- 
- You can also perform operations like transfer Bitcoins between accounts from here, or see transactions.
+
+You can also perform operations like transfer Bitcoins between accounts from here, or see transactions.
  
  
  

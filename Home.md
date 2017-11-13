@@ -8,5 +8,8 @@ Please follow the links below to get started with RSK:
 
 - [Convert your Testnet Bitcoins to Ginger Smart Bitcoins and viceversa](Convert-your-Testnet-Bitcoins-to-Ginger-Smart-Bitcoins-and-viceversa)
 
+
+<img src="https://github.com/rsksmart/rskj/wiki/img/RSK.png" width="480">
+
  
 

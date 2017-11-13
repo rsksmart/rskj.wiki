@@ -22,8 +22,6 @@ First of all, you will need to install:
 |------------- |-------------|
 |[Git for Linux](https://git-scm.com/download/linux)| Download this Git command line tool|
 |[Java 8 JDK](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html) | Follow the steps to install Java. To check if installation went correctly, check the version with command: `java-version`. Then, as admin, modify `/etc/enviroment` adding `JAVA_HOME="/usr/lib/jvm/java-8-oracle"`|
-|SDKMAN | To install, run: `curl -s "https://get.sdkman.io" \| bash` and `source "$HOME/.sdkman/bin/sdkman-init.sh"`. Of course, you need `curl package` to do this. Then, to check if installation went correctly, check version with command: `sdk version`|
-|GRADLE| Run command `sdk install gradle 4.1` |
 |[IntelliJ IDEA Community](https://www.jetbrains.com/idea/download/#section=linux)| Install this Java IDE |
 
 ## Get the source code 

@@ -2,7 +2,8 @@ There's a interactive console that allows you to send commands to a RSK Smart no
 
 ## Pre-requisite
 You should install:
-| Dependency        | Link           | Details|
+
+| Dependency| Link           | Details|
 | ------------- |:-------------:|:-------------:|
 |Node JS|[Node JS](https://nodejs.org/es/download/)| Runtime enviroment for JS|
 

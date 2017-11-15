@@ -1,15 +1,18 @@
 # Connecting a RSK node to the Testnet
 
-There are 4 ways to install and run the RSK node:
+There are some ways to install and run the RSK node:
 
  * [Using RskJ Ubuntu Package](#using-rskj-ubuntu-package)
  
- * [Using RskJ Fat (or Uber) JAR](#using-rskj-fatjar) (or compiling it yourself).
+ * [Using RskJ Fat (or Uber) JAR](#using-rskj-fat-or-uber-jar) (or compiling it yourself).
  
  * [Using RSK Docker Container](#using-docker-container)
  
- * [Using AWS Marketplace AMI](#using-aws-marketplace-ami)
+ * [Using AWS Marketplace AMI](#launching-the-aws-marketplace-ami)
 
+ * [Using Azure](#launching-azure)
+
+See the [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements).
 
 ## Using RskJ ubuntu package
 
@@ -168,7 +171,7 @@ docker run -d --name rsk-node-01  -p 4444:4444 -p 50505:50505 rsk-node
 
   Click the **Review and Launch** button.
 
-9. Review the RSK Ginger TestNet Node configuration.
+9. Review the RSK Ginger TestNet Node configuration. Don't forget our [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements).
 
   Click **Launch**.
 
@@ -185,6 +188,27 @@ the Instances link on the menu.
 
   Wait for the State to show Running and the Status Checks to show passed.
 
+## Using Azure
+On Azure, create a resource. Search for *RSK Ginger Testnet Node* and click *Create*.
+![RSK-Azure](img/howToInstallAndRun/Azure-RSK-Node.png)
+
+You will see 4 steps:
+
+1) Basics: complete this step with your information. Choose a name for the node, user name, password, subscription and resource group.
+
+![Step1](img/howToInstallAndRun/Azure-Step1.png)
+
+2) Size: select your VM options. Don't forget our [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements).
+
+![Step2](img/howToInstallAndRun/Azure-Step2.png)
+
+3) Settings: configure optional features.
+
+4) Summary: review the summary of what you have set and press *Create*.
+
+Wait for Azure to finish the deployment of the node and that's all!
+
+
 # Utilities for the Ginger Testnet
 
 * You can find the stats of the network in [Testnet RSK Stats](https://stats.rsk.co)
@@ -192,3 +216,4 @@ the Instances link on the menu.
 * A blockchain explorer can be found in [Testnet Explorer](https://explorer.rsk.co)
 
 * Smart BTC to use in the testnet can be easily asked in the faucet [Testnet Faucet](https://faucet.rsk.co)
+

@@ -10,7 +10,7 @@ There are some ways to install and run the RSK node:
  
  * [Using AWS Marketplace AMI](#launching-the-aws-marketplace-ami)
 
- * [Using Azure](#launching-azure)
+ * [Using Azure](#using-azure)
 
 See the [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements).
 
@@ -189,6 +189,7 @@ the Instances link on the menu.
   Wait for the State to show Running and the Status Checks to show passed.
 
 ## Using Azure
+
 On Azure, create a resource. Search for *RSK Ginger Testnet Node* and click *Create*.
 ![RSK-Azure](img/howToInstallAndRun/Azure-RSK-Node.png)
 

@@ -60,7 +60,7 @@ miner {
     minFeesNotifyInDollars = 30
 
     # this is a hex-encoded, 32-byte length address where the miner gets the reward
-    coinbase.address = <ENCODED_ADDRESS>
+    reward.address = <ENCODED_ADDRESS>
 }
 ```
 

@@ -34,7 +34,7 @@ Create a ```Dockerfile``` to setup the build environment
 FROM ubuntu:16.04
 
 RUN apt-get update -y && \
-    apt-get install -y git curl gnupg-curl openjdk-8-jdk=8u131-b11-2ubuntu1.16.04.3 && \
+    apt-get install -y git curl gnupg-curl openjdk-8-jdk=8u151-b12-0ubuntu0.16.04.2 && \
     rm -rf /var/lib/apt/lists/* && \
     apt-get autoremove -y && \
     apt-get clean
@@ -68,8 +68,8 @@ After running the build process, a JAR file will be created in ```./rskj-core/bu
 
 You can check the SHA256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-$ sha256sum rskj-core/build/libs/rskj-core-0.2.5-GINGER-all.jar
-a1037e5a32832bc6ebe1349af60ff4673271adc3e38e3c102756602acab0eb0b rskj-core/build/libs/rskj-core-0.2.5-GINGER-all.jar
+$ sha256sum rskj-core/build/libs/rskj-core-0.3.0-BAMBOO-all.jar
+8c5f0db32ed0ea093c01284ad184de02594b002ff9722fb2158260295105f33e rskj-core/build/libs/rskj-core-0.3.0-BAMBOO-all.jar
 ```
 For SHA256 sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).
 

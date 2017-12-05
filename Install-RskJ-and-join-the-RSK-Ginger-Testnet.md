@@ -27,11 +27,11 @@ $ sudo apt-get install rskj
 The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10 691F 518C 7BEA  Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA).
 
 ### Direct download
-The RskJ Ubuntu Package for [Ginger 0.2.5](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
+The RskJ Ubuntu Package for [Bamboo 0.3.0](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
 
 Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.2.5~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.3.0~yourUbuntuVersionName_amd64.deb
 ```
 
 The packages SHA256 are:
@@ -109,7 +109,7 @@ $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> c
 ```
 
 - Replace `<PATH-TO-THE-CONFIG-FILE>` with your path to the config file. As an example: `C:/RskjCode/rsk-sample.conf`
-- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.2.1-GINGER-all.jar`
+- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.3.0-BAMBOO-all.jar`
 
 
 ## Using Docker Container
@@ -210,11 +210,11 @@ You will see 4 steps:
 Wait for Azure to finish the deployment of the node and that's all!
 
 
-# Utilities for the Ginger Testnet
+# Utilities for the Bamboo TestNet
 
-* You can find the stats of the network in [Testnet RSK Stats](https://stats.rsk.co)
+* You can find the stats of the network in [Testnet RSK Stats](https://stats.testnet.rsk.co)
 
-* A blockchain explorer can be found in [Testnet Explorer](https://explorer.rsk.co)
+* A blockchain explorer can be found in [Testnet Explorer](https://explorer.testnet.rsk.co)
 
-* Smart BTC to use in the testnet can be easily asked in the faucet [Testnet Faucet](https://faucet.rsk.co)
+* Smart BTC to use in the testnet can be easily asked in the faucet [Testnet Faucet](https://faucet.testnet.rsk.co)
 

@@ -101,8 +101,6 @@ Other values that should be configured are:
 
 * `<SOLC_PATH>` should be replaced with the path to the solidity compiler binary. If you don't have one compiler installed, you can point it to a dummy executable file (ex /bin/false)
 
-* `<COINBASE_SECRET>` should be replaced with any random string.
-
 When everything is configured, you can run the node by executing
 ```bash
 $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.Start 
@@ -127,7 +125,7 @@ docker run -d --name rsk-node-01  -p 4444:4444 -p 50505:50505 rsk-node
 ```
 
 ## Launching the [AWS Marketplace AMI](https://aws.amazon.com/marketplace/pp/B074KSBHCG?qid=1503605606214&sr=0-1&ref_=srh_res_product_title)
-1. On the Launch with EC2 page, choose the RSK Ginger TestNet Node.
+1. On the Launch with EC2 page, choose the RSK Bamboo TestNet Node.
 
 2. Select the Region from the drop-down list.
 
@@ -171,7 +169,7 @@ docker run -d --name rsk-node-01  -p 4444:4444 -p 50505:50505 rsk-node
 
   Click the **Review and Launch** button.
 
-9. Review the RSK Ginger TestNet Node configuration. Don't forget our [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements).
+9. Review the RSK Bamboo TestNet Node configuration. Don't forget our [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements).
 
   Click **Launch**.
 
@@ -190,7 +188,7 @@ the Instances link on the menu.
 
 ## Using Azure
 
-On Azure, create a resource. Search for *RSK Ginger Testnet Node* and click *Create*.
+On Azure, create a resource. Search for *RSK Bamboo Testnet Node* and click *Create*.
 ![RSK-Azure](img/howToInstallAndRun/Azure-RSK-Node.png)
 
 You will see 4 steps:

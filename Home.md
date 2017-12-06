@@ -6,10 +6,13 @@ Please follow the links below to get started with RSK:
 - [Compile and run a RSK node locally](Compile-and-run-a-RSK-node-locally) 
 - [Getting started with Smart Contracts development](Starting-with-RSK-Smart) 
 
-- [Convert your Testnet Bitcoins to Ginger Smart Bitcoins and viceversa](Convert-your-Testnet-Bitcoins-to-Ginger-Smart-Bitcoins-and-viceversa)
+- [Convert your Testnet Bitcoins to Bamboo Smart Bitcoins and viceversa](Convert-your-Testnet-Bitcoins-to-Bamboo-Smart-Bitcoins-and-viceversa)
 
 
 <img src="https://github.com/rsksmart/rskj/wiki/img/RSK.png" width="480">
+
+ 
+
 
  
 

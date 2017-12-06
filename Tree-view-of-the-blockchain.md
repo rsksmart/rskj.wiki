@@ -1,8 +1,8 @@
-Starting on [RSK Ginger v0.2.1](https://github.com/rsksmart/rskj/releases/tag/GINGER-0.2.1), you can export the blockchain to a graph format file so you can view it using a graph viewer program.
+Starting on [RSK Bamboo v0.3.0](https://github.com/rsksmart/rskj/releases/tag/BAMBOO-0.3.0), you can export the blockchain to a graph format file so you can view it using a graph viewer program.
 
 Follow these instructions:
 1. Generate the .tgf file
-    - Run `curl --data-binary '{"jsonrpc": "1.0", "id":"curldump", "method": "ext_dumpBlockchain", "params": [50, false] }' -H 'content-type: text/plain;' http://rskjnodeUrl:4444`
+    - Run `curl -s -X POST -H "Content-Type: text/plain" -d '{"jsonrpc":"2.0","method":"ext_dumpBlockchain", "params": [50, false],  "id":"curldump"}' http://rskjnodeUrl:4444`
     - The first parameter is the number of blocks to go back from the best block.
     - The second parameter is whether to include links to uncle nodes (The recommended value for this parameter is false, because otherwise the graph may be too complicated to understand).
     - A file will be generated in the computer where rskj node is running: `user.dir/rskblockchain.tgf`.

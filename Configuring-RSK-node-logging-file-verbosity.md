@@ -24,55 +24,56 @@ sudo vi /etc/rsk/logback.xml
 ```
 
 ```bash
-</appender>
-<logger name="newcontractdetails" level="ERROR"/>
-<logger name="execute" level="ERROR"/>
-<logger name="blockvalidator" level="ERROR"/>
-<logger name="blockexecutor" level="ERROR"/>
-<logger name="general" level="ERROR"/>
-<logger name="gaspricetracker" level="ERROR"/>
-<logger name="web3" level="ERROR"/>
-<logger name="repository" level="ERROR"/>
-<logger name="VM" level="ERROR"/>
-<logger name="blockqueue" level="ERROR"/>
-<logger name="io.netty" level="ERROR"/>
-<logger name="block" level="ERROR"/>
-<logger name="minerserver" level="ERROR"/>
-<logger name="txbuilderex" level="ERROR"/>
-<logger name="pendingstate" level="ERROR"/>
-<logger name="hsqldb.db" level="ERROR"/>
-<logger name="TCK-Test" level="ERROR"/>
-<logger name="db" level="ERROR"/>
-<logger name="net" level="ERROR"/>
-<logger name="start" level="ERROR"/>
-<logger name="cli" level="ERROR"/>
-<logger name="txs" level="ERROR"/>
-<logger name="gas" level="ERROR"/>
-<logger name="main" level="ERROR"/>
-<logger name="trie" level="ERROR"/>
-<logger name="org.hibernate" level="ERROR"/>
-<logger name="peermonitor" level="ERROR"/>
-<logger name="bridge" level="ERROR"/>
-<logger name="org.springframework" level="ERROR"/>
-<logger name="rlp" level="ERRORRequierements"/>
-<logger name="messagehandler" level="ERROR"/>
-<logger name="sync" level="ERROR"/>
-<logger name="BtcToRskClient" level="ERROR"/>
-<logger name="ui" level="ERROR"/>
-<logger name="java.nio" level="ERROR"/>
-<logger name="org.eclipse.jetty" level="ERROR"/>
-<logger name="wire" level="ERROR"/>
-<logger name="BridgeSupport" level="ERROR"/>
-<logger name="jsonrpc" level="ERROR"/>
-<logger name="wallet" level="ERROR"/>
-<logger name="blockchain" level="ERROR"/>
-<logger name="blockprocessor" level="ERROR"/>
-<logger name="state" level="ERROR"/>
+    </appender>
+    <logger name="execute" level="INFO"/>
+    <logger name="blockvalidator" level="INFO"/>
+    <logger name="blocksyncservice" level="TRACE"/>
+    <logger name="blockexecutor" level="INFO"/>
+    <logger name="general" level="DEBUG"/>
+    <logger name="gaspricetracker" level="ERROR"/>
+    <logger name="web3" level="INFO"/>
+    <logger name="repository" level="ERROR"/>
+    <logger name="VM" level="ERROR"/>
+    <logger name="blockqueue" level="ERROR"/>
+    <logger name="io.netty" level="ERROR"/>
+    <logger name="block" level="ERROR"/>
+    <logger name="minerserver" level="INFO"/>
+    <logger name="txbuilderex" level="ERROR"/>
+    <logger name="pendingstate" level="INFO"/>
+    <logger name="hsqldb.db" level="ERROR"/>
+    <logger name="TCK-Test" level="ERROR"/>
+    <logger name="db" level="ERROR"/>
+    <logger name="net" level="ERROR"/>
+    <logger name="start" level="ERROR"/>
+    <logger name="cli" level="ERROR"/>
+    <logger name="txs" level="ERROR"/>
+    <logger name="gas" level="ERROR"/>
+    <logger name="main" level="ERROR"/>
+    <logger name="trie" level="ERROR"/>
+    <logger name="org.hibernate" level="ERROR"/>
+    <logger name="peermonitor" level="ERROR"/>
+    <logger name="bridge" level="ERROR"/>
+    <logger name="org.springframework" level="ERROR"/>
+    <logger name="rlp" level="ERROR"/>
+    <logger name="messagehandler" level="ERROR"/>
+    <logger name="syncprocessor" level="TRACE"/>
+    <logger name="sync" level="ERROR"/>
+    <logger name="BtcToRskClient" level="ERROR"/>
+    <logger name="ui" level="ERROR"/>
+    <logger name="java.nio" level="ERROR"/>
+    <logger name="org.eclipse.jetty" level="ERROR"/>
+    <logger name="wire" level="ERROR"/>
+    <logger name="BridgeSupport" level="ERROR"/>
+    <logger name="jsonrpc" level="ERROR"/>
+    <logger name="wallet" level="ERROR"/>
+    <logger name="blockchain" level="INFO"/>
+    <logger name="blockprocessor" level="ERROR"/>
+    <logger name="state" level="INFO"/>
 
-<root level="ERROR">
-    <appender-ref ref="stdout"/>
-    <appender-ref ref="FILE-AUDIT"/>
-</root>
+    <root level="DEBUG">
+        <appender-ref ref="stdout"/>
+        <appender-ref ref="FILE-AUDIT"/>
+    </root>
 ```
 
 * Save your changes

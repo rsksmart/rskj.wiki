@@ -36,12 +36,12 @@ $ dpkg -i rskj_0.3.0~yourUbuntuVersionName_amd64.deb
 
 The packages SHA256 are:
 ```bash
-361e5f38772eeca6b91a0fccadbec0b688a33a7fba73334d4418a3b6c4ca85ec  rskj_0.2.5-trusty_amd64.deb
-26422e48437948ff548f823c6610e9bd0e5368671ec7455ab1a99420787b2108  rskj_0.2.5-trusty_i386.deb
-7a4b19e8a7efe0170e3d9ddac23712b2454d8bbdf02ebbaf2ef9c6ea090f2e52  rskj_0.2.5-xenial_amd64.deb
-19fb50af99bb4cd8d3dd7a4f65c1c0f2a34e04eeef67ace3299bb8ee574a3003  rskj_0.2.5-xenial_i386.deb
-63630606db696fc22a6b9aec9901430d6e283f0fa4e4734a904e34508822e96e  rskj_0.2.5-zesty_amd64.deb
-9afbe4d2078e54384881d7db0d990a138888d93ef7ef0c74e496d710dc87a32a  rskj_0.2.5-zesty_i386.deb
+e8ca493cf2dffd8a2655f2f4b4b7eaa8ccf1e748977af1b554a80b8e10462784  rskj_0.3.0_trusty_amd64.deb
+da68147d9d754f2836879af38917ddc2e76a47d4d655867c043b331887edfc2d  rskj_0.3.0_trusty_i386.deb
+c807aa9b1715d7182b1c6079254409498afcd767a255cb206bbacf129b120f27  rskj_0.3.0_xenial_amd64.deb
+d847ebe501382f7e8ff17369b031a308a3126a689d424e15c00515d1a76ed3b5  rskj_0.3.0_xenial_i386.deb
+49f49d4b3a79ab3ee80de271b07fcccb79e71a56d1f65943ccb81ef6f2a73fa2  rskj_0.3.0_zesty_amd64.deb
+df5e863df3185d2e00f181dca4af44d34e7825b0cb2275499c6462e1d41610d3  rskj_0.3.0_zesty_i386.deb
 ```
 
 

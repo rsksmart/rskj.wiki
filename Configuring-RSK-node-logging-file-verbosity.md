@@ -69,6 +69,7 @@ sudo vi /etc/rsk/logback.xml
     <logger name="blockchain" level="INFO"/>
     <logger name="blockprocessor" level="ERROR"/>
     <logger name="state" level="INFO"/>
+    <logger name="messageProcessor" level="INFO"/>
 
     <root level="DEBUG">
         <appender-ref ref="stdout"/>

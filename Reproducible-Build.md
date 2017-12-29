@@ -53,6 +53,7 @@ To run the reproducible build in our reproducible environment you need a fresh c
 ```bash
 sudo docker run -v $(pwd):/rskj -w /rskj buildmachine:latest sh -c 'gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 5DECF4415E3B8FA4 && gpg --finger 5DECF4415E3B8FA4 && gpg --verify SHA256SUMS.asc && sha256sum --check SHA256SUMS.asc && ./configure.sh && ./gradlew shadow reproducible'
 ```
+> Note: if you are using Windows, replace `$(pwd) ` with ``/`pwd` ``.  
 
 This may take several minutes to complete. What is done is:
 - Place in the RskJ repository root because we need Gradle and the project.

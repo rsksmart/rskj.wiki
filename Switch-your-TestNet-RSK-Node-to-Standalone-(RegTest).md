@@ -1,4 +1,4 @@
-## Switch your GINGER TestNet RSK Node to Standalone (RegTest)
+## Switch your TestNet RSK Node to Standalone (RegTest)
 *** Preserve DATABASE content.
 
 ## Update node.conf file settings

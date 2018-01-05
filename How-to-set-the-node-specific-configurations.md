@@ -1,10 +1,8 @@
-# How to set the node specific configurations:
-
 First thing is to get the privateKey and the nodeId using one of the following methods:
 * [If you are using a FATJAR installation](#from-the-fatjar)
 * [If you are using the source code directly](#from-the-source-code)
 
-Next configure your remaining values (other-values-to-configure)[here].
+Next configure your remaining values [here](#other-values-to-configure).
 
 # From the FATJAR
 

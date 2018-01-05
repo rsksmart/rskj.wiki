@@ -1,5 +1,3 @@
-# Connecting a RSK node to the Testnet
-
 There are some ways to install and run the RSK node:
 
  * [Using RskJ Ubuntu Package](#using-rskj-ubuntu-package)
@@ -27,21 +25,21 @@ $ sudo apt-get install rskj
 The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10 691F 518C 7BEA  Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA).
 
 ### Direct download
-The RskJ Ubuntu Package for [Bamboo 0.3.0](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
+The RskJ Ubuntu Package for [Bamboo 0.4.0](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). If so, you should first install openjdk-8-jre for Ubuntu Xenial and oracle-java8-installer for Ubuntu Trusty.
 
 Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.3.0~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.4.0~yourUbuntuVersionName_amd64.deb
 ```
 
 The packages SHA256 are:
 ```bash
-e8ca493cf2dffd8a2655f2f4b4b7eaa8ccf1e748977af1b554a80b8e10462784  rskj_0.3.0_trusty_amd64.deb
-da68147d9d754f2836879af38917ddc2e76a47d4d655867c043b331887edfc2d  rskj_0.3.0_trusty_i386.deb
-c807aa9b1715d7182b1c6079254409498afcd767a255cb206bbacf129b120f27  rskj_0.3.0_xenial_amd64.deb
-d847ebe501382f7e8ff17369b031a308a3126a689d424e15c00515d1a76ed3b5  rskj_0.3.0_xenial_i386.deb
-49f49d4b3a79ab3ee80de271b07fcccb79e71a56d1f65943ccb81ef6f2a73fa2  rskj_0.3.0_zesty_amd64.deb
-df5e863df3185d2e00f181dca4af44d34e7825b0cb2275499c6462e1d41610d3  rskj_0.3.0_zesty_i386.deb
+e8ca493cf2dffd8a2655f2f4b4b7eaa8ccf1e748977af1b554a80b8e10462784  rskj_0.4.0_trusty_amd64.deb
+da68147d9d754f2836879af38917ddc2e76a47d4d655867c043b331887edfc2d  rskj_0.4.0_trusty_i386.deb
+c807aa9b1715d7182b1c6079254409498afcd767a255cb206bbacf129b120f27  rskj_0.4.0_xenial_amd64.deb
+d847ebe501382f7e8ff17369b031a308a3126a689d424e15c00515d1a76ed3b5  rskj_0.4.0_xenial_i386.deb
+49f49d4b3a79ab3ee80de271b07fcccb79e71a56d1f65943ccb81ef6f2a73fa2  rskj_0.4.0_zesty_amd64.deb
+df5e863df3185d2e00f181dca4af44d34e7825b0cb2275499c6462e1d41610d3  rskj_0.4.0_zesty_i386.deb
 ```
 
 
@@ -76,7 +74,7 @@ Note: This installer does not include the Solidity Compiler. If you want to inst
 The Fat JAR or Uber JAR can be [downloaded](https://github.com/rsksmart/rskj/releases) or compiled. Compilation can be done in a [reproducible way](https://github.com/rsksmart/rskj/wiki/Reproducible-Build) or [not](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally).
 
 Once you have the JAR, you should install the [Solidity Compiler](https://github.com/rsksmart/rskj/wiki/Install-Solidity-compiler) and the Java 8 JDK.
-Also you should download the [node sample config file](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf).
+Also you should download the node sample config file [for mainnet](https://github.com/rsksmart/rskj/blob/master/rskj-core/src/main/resources/config/rsk-sample.conf) or [for testnet](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/testnet.conf).
 
 Next step is to complete your configuration by generating your node keys and identifiers.
 The following command creates an unique identifier for the node and generates a valid key to be used:
@@ -107,10 +105,10 @@ $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> c
 ```
 
 - Replace `<PATH-TO-THE-CONFIG-FILE>` with your path to the config file. As an example: `C:/RskjCode/rsk-sample.conf`
-- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.3.0-BAMBOO-all.jar`
+- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.0-BAMBOO-all.jar`
 
 
-## Using Docker Container
+## Using Docker Container 
 This only can be done in a machine that is already [running Docker](https://docs.docker.com/engine/installation/).
 
 First of all, download the RSK `Dockerfile` and `supervisord.conf` from [artifacts repo](https://github.com/rsksmart/artifacts/tree/master/Dockerfiles/RSK-Node).
@@ -208,11 +206,19 @@ You will see 4 steps:
 Wait for Azure to finish the deployment of the node and that's all!
 
 
-# Utilities for the Bamboo TestNet
+# Utilities
+
+## Bamboo Testnet
 
 * You can find the stats of the network in [Testnet RSK Stats](https://stats.testnet.rsk.co)
 
 * A blockchain explorer can be found in [Testnet Explorer](https://explorer.testnet.rsk.co)
 
 * Smart BTC to use in the testnet can be easily asked in the faucet [Testnet Faucet](https://faucet.testnet.rsk.co)
+
+## Bamboo Mainnet
+
+* You can find the stats of the network in [Mainnet RSK Stats](https://stats.rsk.co)
+
+* A blockchain explorer can be found in [Mainnet Explorer](https://explorer.rsk.co)
 

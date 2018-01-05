@@ -12,7 +12,7 @@ sudo wget -O /etc/rsk/node.conf https://raw.githubusercontent.com/rsksmart/rskj/
 
 Note: Regtest configuration for mining will be explained below. Instructions for testnet and mainnet will be coming soon.
 
-Detailed information about how to create your own unique identifiers can be found [here](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Bamboo-Testnet#using-rskj-fatjar).
+Detailed information about how to create your own unique identifiers can be found [here](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta#using-rskj-fatjar).
 Once created, replace them (`privateKey`, `publicKey`, `address`, `nodeId`, `coinbase`) in `/etc/rsk/node.conf` file.
 
 Replace the following constants in `/etc/rsk/node.conf`:

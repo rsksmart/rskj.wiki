@@ -12,6 +12,8 @@ This page is organized in this way:
 
 - [Compiling and running the node](#compiling-and-running-the-node)
 
+- [UDP port configuration](#udp-port-configuration)
+
 ## Pre-requisites
 First of all, you will need to install:
 
@@ -88,3 +90,17 @@ If everything is OK you should see the debug information like that:
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Running.png)
 
 And yes! Congratulations! Now you're running a local RSK node :)
+
+### UDP port configuration
+
+If you start the node and it doesn't do anything, there is a high chance you have a problem with the UDP port of the node.
+
+The UDP port is configured with the conf file you have to provide to the app, specifically with the value `listen.port`. By default this port is configured to `5050`.
+To check if that port is already taken by other application you can follow these steps:
+* Open a cmd console and run `netstat -ano -p UDP | findstr :5050` (or replace 5050 with the port of your preference). 
+You'll get a result with the process (if any) already using that port for UDP.
+* with the process id you got (the value at the far right) run this command `tasklist /FI "PID eq processId-you-got"`.
+This will let you know which application/service is using this port.
+
+Please make sure the port of you preference is not taken by other application. If so, change the port in the config file.
+

@@ -31,7 +31,7 @@ The process is popularly known as the 2-Way peg.
 
 
 4. Send a tx from bitcoind/bitcoin-qt to the federation address.
-    - Federation address is: `2NBPystfboREksK6hMCZesfH444zB3BkUUm`
+    - Federation address is: `2MyqxrSnE3GbPM6KweFnMUqtnrzkGkhT836`
     - Minimum value is: 0.01 BTC
     - If using bitcoin-qt press "Send" button and follow the instructions on screen
     - If using bitcoind, execute the following command: 

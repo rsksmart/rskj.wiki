@@ -1,4 +1,4 @@
-Welcome and thanks for using Rskj.
+Welcome to the Rskj Wiki.
 
 Please follow the links below to get started with RSK:
 

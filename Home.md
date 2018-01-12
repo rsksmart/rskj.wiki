@@ -7,6 +7,7 @@ Please follow the links below to get started with RSK:
 - [Getting started with Smart Contracts development](Starting-with-RSK-Smart) 
 - [Convert your Testnet Bitcoins to Bamboo Smart Bitcoins and viceversa](Convert-your-Testnet-Bitcoins-to-Bamboo-Smart-Bitcoins-and-viceversa)
 - [Switch your MainNet RSK node to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
+- [Configure your RSK node to be used from a merge-mining pool](Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool)
 
  
 

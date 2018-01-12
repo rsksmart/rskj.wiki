@@ -97,11 +97,7 @@ miner {
     client.enabled = true
     minGasPrice = 0
 
-    # these are values used by MinerServer to set the notify flag on/off
-    gasUnitInDollars = 0.001
-    minFeesNotifyInDollars = 30
-
-    # this is a hex-encoded, 32-byte length address where the miner gets the reward
+    # this is a hex-encoded, 20-byte length address where the miner gets the reward
     reward.address = <ENCODED_ADDRESS>
 }
 ```
@@ -116,10 +112,6 @@ miner {
     server.enabled = true
     client.enabled = true
     minGasPrice = 0
-
-    # these are values used by MinerServer to set the notify flag on/off
-    gasUnitInDollars = 0.001
-    minFeesNotifyInDollars = 30
 
     # this is a secret passphrase that is used to derive the address where the miner gets the reward.
     # please note this is stored in a local wallet and not recommended for production.

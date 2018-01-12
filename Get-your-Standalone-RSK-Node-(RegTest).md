@@ -102,6 +102,11 @@ miner {
 }
 ```
 
+* Your `<ENCODED_ADDRESS>` should be a 20-bytes value, for example:
+```hocon
+reward.address = "83e5356c8Bb19109f5dg19900EC6c130049F8034"
+```
+
 #### Miner with coinbase secret
 
 This configuration is usually used for testing, along with a local wallet hosted in the node. This is not recommended to be enabled in production.

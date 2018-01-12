@@ -92,3 +92,6 @@ If everything is OK you should see the debug information like that:
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Running.png)
 
 And yes! Congratulations! Now you're running a local RSK node :)
+
+### Any problems?
+We hope our [Troubleshooting section](Troubleshooting) can help you!

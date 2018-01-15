@@ -5,7 +5,7 @@ To run your node against TestNet instead of MainNet you just need to update your
 
 Replace your local `/etc/rsk/node.conf` with the contents of [this config for the TestNet](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/testnet.conf).
 
-Once you have your new content, recall to define your user-defined values. [see here for more information about it](https://github.com/rsksmart/rskj/wiki/How-to-set-the-node-specific-configurations).
+Once you have your new content, recall to define your user-defined values [see here for more information about it](https://github.com/rsksmart/rskj/wiki/How-to-initialize-RSK-node-configuration-file-settings).
 
 The provided testnet.conf changes the following aspects of the config file:
 

@@ -1,7 +1,7 @@
-Following the instructions below you will install and run the RSK node and it will work connected to **RSK MaiNnet** (by default).
+Following the instructions below you will install and run the RSK node and it will work connected to **RSK MainNet** (by default).
 
 Then, you can:
-- [Switch from MaiNnet to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
+- [Switch from MainNet to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
 - [Get your Standalone (RegTest) node](Get-your-Standalone-RSK-Node-(RegTest))
 
 
@@ -10,6 +10,7 @@ Then, you can:
 The Fat JAR or Uber JAR can be [downloaded](https://github.com/rsksmart/rskj/releases) or compiled (in a [reproducible way](https://github.com/rsksmart/rskj/wiki/Reproducible-Build) or [not](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally).
 
 Once you have the JAR, you should install the [Solidity Compiler](https://github.com/rsksmart/rskj/wiki/Install-Solidity-compiler) and the [Java 8 JDK](https://www.java.com/es/download/).
+
 Also you should download the node [config file](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/mainnet.conf).
 
 Next step is to complete your configuration by generating your node keys and identifiers.

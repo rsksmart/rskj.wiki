@@ -91,5 +91,5 @@ If everything is OK you should see the debug information like that:
 
 And yes! Congratulations! Now you're running a local RSK node :)
 
-### Any problems?
+## Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!

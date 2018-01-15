@@ -12,7 +12,6 @@ This page is organized in this way:
 
 - [Compiling and running the node](#compiling-and-running-the-node)
 
-- [UDP port configuration](#udp-port-configuration)
 
 ## Pre-requisites
 First of all, you will need to install:
@@ -91,5 +90,5 @@ If everything is OK you should see the debug information like that:
 
 And yes! Congratulations! Now you're running a local RSK node :)
 
-### Any problems?
+## Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!

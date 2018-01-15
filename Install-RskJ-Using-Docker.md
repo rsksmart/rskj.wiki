@@ -1,5 +1,4 @@
-First of all, download the RSK a `Dockerfile` and `supervisord.conf` from [artifacts repo]
-(https://github.com/rsksmart/artifacts/tree/master/Dockerfiles/RSK-Node).
+First of all, download the RSK a `Dockerfile` and `supervisord.conf` from [artifacts repo](https://github.com/rsksmart/artifacts/tree/master/Dockerfiles/RSK-Node).
 
 Inside the artifacts repo, you can choose which **type of node** you are going to install:
 - A node connected to RSK MainNet: `Dockerfile.MainNet`

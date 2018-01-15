@@ -1,7 +1,7 @@
-Following the instructions below you will install and run the RSK node and it will work connected to **RSK MaiNnet** (by default).
+Following the instructions below you will install and run the RSK node and it will work connected to **RSK MainNet** (by default).
 
 Then, you can:
-- [Switch from MaiNnet to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
+- [Switch from MainNet to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
 - [Get your Standalone (RegTest) node](Get-your-Standalone-RSK-Node-(RegTest))
 
 
@@ -24,7 +24,7 @@ If so, you should first install `openjdk-8-jre` or `oracle-java8-installer`.
 
 Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ sudo dpkg -i rskj_0.4.0~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.4.0~yourUbuntuVersionName_amd64.deb
 ```
 
 The packages SHA256 are:

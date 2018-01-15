@@ -18,7 +18,7 @@ The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10
 Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA).
 
 ## Direct download
-The RskJ Ubuntu Package for [Bamboo 0.4.0](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
+The RskJ Ubuntu Package for [Bamboo 0.4.0](https://github.com/rsksmart/rskj/releases) can also be [download](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
 
 If so, you should first install `openjdk-8-jre` or `oracle-java8-installer`.
 

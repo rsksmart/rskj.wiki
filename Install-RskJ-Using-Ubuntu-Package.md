@@ -24,7 +24,7 @@ If so, you should first install `openjdk-8-jre` or `oracle-java8-installer`.
 
 Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.4.0~yourUbuntuVersionName_amd64.deb
+$ sudo dpkg -i rskj_0.4.0~yourUbuntuVersionName_amd64.deb
 ```
 
 The packages SHA256 are:

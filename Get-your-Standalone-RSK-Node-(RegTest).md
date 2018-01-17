@@ -61,12 +61,12 @@ Change Listen Port:
 ```
     # Peer for server to listen for incoming connections
     # 50505 for testnet
-    listen.port = 50501
+    listen.port = 30305
 ```
 Change Network ID:
 ```
     # Network id
-    networkId = 7771
+    networkId = 34567
 ```
 Reset Database FALSE (if you want to preserve it):
 

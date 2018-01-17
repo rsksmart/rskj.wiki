@@ -1,5 +1,10 @@
-We have our **Bamboo Testnet Node** in [AWS Marketplace AMI](https://aws.amazon.com/marketplace/pp/B074KSBHCG?qid=1503605606214&sr=0-1&ref_=srh_res_product_title).
+We have our Bamboo Node in [AWS Marketplace AMI](https://aws.amazon.com/marketplace/pp/B074KSBHCG).
 
+Following the instructions below you will install and run the RSK node and it will work connected to **RSK MainNet** (by default).
+
+Then you can [switch to TestNet or RegTest](#switch-from-mainnet-to-testnet-or-regtest-mode).
+
+## Install the node using AWS
 These are the steps to run the node:
 
 1. On the Launch with EC2 page, choose the **RSK Bamboo TestNet Node**.
@@ -32,6 +37,36 @@ These are the steps to run the node:
 
 11. Click **Launch Instance**. It takes approximately 10 minutes to deploy the AMI instance. You can view the status by clicking on the Instances link on the menu. Wait for the State to show **Running** and the Status Checks to show passed.
 
+## Switch from MainNet to TestNet or RegTest Mode
+If you want to switch your node from MainNet to TestNet/RegTest mode, you should connect a bash to the node and run:
+
+- For TestNet:
+```
+sudo service rsk stop
+cd /etc/rsk
+sudo rm -f node.conf
+sudo ln -s testnet.conf node.conf
+sudo service rsk start
+```
+
+- For RegTest:
+```
+sudo service rsk stop
+cd /etc/rsk
+sudo rm -f node.conf
+sudo ln -s regtest.conf node.conf
+sudo service rsk start
+```
+
+Also, if you want to return to MainNet mode:
+- For MainNet
+```
+sudo service rsk stop
+cd /etc/rsk
+sudo rm -f node.conf
+sudo ln -s mainnet.conf node.conf
+sudo service rsk start
+```
 
 # Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!

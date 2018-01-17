@@ -2,7 +2,7 @@ In this section you will learn how to get your own Standalone (RegTest) RSK Node
 
 You have 2 options to start:
 - Option 1: [Create your Standalone RSK Node](#option-1---create-your-standalone-rsk-node)
-- Option 2: [Switch your TestNet RSK Node to Standalone](#option-2---switch-your-testnet-rsk-node-to-standalone)
+- Option 2: [Switch your TestNet/Mainnet RSK Node to Standalone](#option-2---switch-your-testnet-mainnet-rsk-node-to-standalone)
 
 Besides you have information about:
 - [The genesis block](#the-genesis-block)
@@ -16,11 +16,11 @@ Besides you have information about:
 You need [this](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/regtest.conf) config file for Regtest mode.
 
 ## Set the node specific configuration
-The second step is to replace some properties in the config file. You can get it following [this explanation](How-to-set-the-node-specific-configurations). It allows you to fill the necessary fields to run the node. 
+The second step is to replace some properties in the config file. You can get it following [this explanation](How-to-initialize-RSK-node-configuration-file-settings). It allows you to fill the necessary fields to run the node. 
 
 --- 
 
-# Option 2 - Switch your TestNet RSK Node to Standalone
+# Option 2 - Switch your TestNet/Mainnet RSK Node to Standalone
 ## Update config file settings
 ### Replace constants
 Replace the following constants in `/etc/rsk/node.conf`:

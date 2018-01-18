@@ -2,7 +2,7 @@ In this section you will learn how to get your own Standalone (RegTest) RSK Node
 
 You have 2 options to start:
 - Option 1: [Create your Standalone RSK Node](#option-1---create-your-standalone-rsk-node)
-- Option 2: [Switch your TestNet/Mainnet RSK Node to Standalone](#option-2---switch-your-testnet-mainnet-rsk-node-to-standalone)
+- Option 2: [Switch your TestNet/Mainnet RSK Node to Standalone](#option-2---switch-your-testnetmainnet-rsk-node-to-standalone)
 
 Besides you have information about:
 - [The genesis block](#the-genesis-block)

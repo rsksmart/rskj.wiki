@@ -29,7 +29,7 @@ With the online editor you can write and verify the syntax, compile and see the 
 ### Truffle framework
 
 There is an open source tool called Truffle that facilitates development a lot since it allows you to connect to your local RSK Smart node and call the compiler, run unit tests and publish your contracts in a very easy way.
-We have a detailed reference on how to develop your contracts using Truffle [here](Testing-RSK-Smart-Contracts-using-Truffle).
+We have a nice tutorial [here](https://github.com/rsksmart/tutorials/wiki).
 
 
 ## Publishing your contracts using RSK Console

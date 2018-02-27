@@ -11,4 +11,4 @@ After the previous steps have been completed, you can try these tutorials:
 
 - [From one node to a mining local network](https://github.com/rsksmart/rskj/wiki/Running-your-own-mining-local-network)
 - [Monitor the blockchain](https://github.com/rsksmart/rskj/wiki/Monitor-the-blockchain)
-- [Smart contracts and queries over the blockchain](https://github.com/rsksmart/rskj/wiki/Testing-RSK-Smart-Contracts-using-Truffle)
+- [Smart contracts and queries over the blockchain](https://github.com/rsksmart/tutorials/wiki)

@@ -27,9 +27,11 @@ First of all, you will need to install:
 ## Get the source code 
 Using the installed command-line tool Git, you need to retrieve (or clone) the RskJ Github source code from [here](https://github.com/rsksmart/rskj).
 
-Run this command on Git command line:
+Run these commands on Git command line:
 ```
 git clone --recursive https://github.com/rsksmart/rskj.git
+cd rskj
+git checkout tags/BAMBOO-0.4.0
 ```
 *Note:* it is better to download the code into a short path, like `C:/RskjCode`. 
 

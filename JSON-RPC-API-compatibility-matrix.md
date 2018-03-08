@@ -36,10 +36,10 @@ RSK is currently supporting the following JSON RPC methods
 | eth_getTransactionReceipt | YES | |
 | eth_getUncleByBlockHashAndIndex | YES | |
 | eth_getUncleByBlockNumberAndIndex | PARTIALLY | Option "pending" not yet supported |
-| eth_getCompilers | YES | For security reasons, we've decided not to include compilers in node |
-| eth_compileLLL | NO | For security reasons, we've decided not to include compilers in node |
-| eth_compileSolidity | NO | For security reasons, we've decided not to include compilers in node |
-| eth_compileSerpent | NO | For security reasons, we've decided not to include compilers in node |
+| eth_getCompilers | - | For security reasons, we've decided not to include compilers in node |
+| eth_compileLLL | - | For security reasons, we've decided not to include compilers in node |
+| eth_compileSolidity | - | For security reasons, we've decided not to include compilers in node |
+| eth_compileSerpent | - | For security reasons, we've decided not to include compilers in node |
 | eth_newFilter | YES | |
 | eth_newBlockFilter | YES | |
 | eth_newPendingTransactionFilter | YES | |
@@ -47,13 +47,13 @@ RSK is currently supporting the following JSON RPC methods
 | eth_getFilterChanges | YES | |
 | eth_getFilterLogs | YES | |
 | eth_getLogs | YES | |
-| eth_getWork | NO | Replaced by mnr_getWork |
-| eth_submitWork | NO | Replaced by mnr_submitBitcoinBlock and related methods |
-| eth_submitHashrate | NO | |
-| db_putString | NO | Deprecated |	
-| db_getString | NO | Deprecated |
-| db_putHex | NO | Deprecated |
-| db_getHex | NO | Deprecated |
+| eth_getWork | - | Replaced by mnr_getWork |
+| eth_submitWork | - | Replaced by mnr_submitBitcoinBlock and related methods |
+| eth_submitHashrate | - | |
+| db_putString | - | Deprecated |	
+| db_getString | - | Deprecated |
+| db_putHex | - | Deprecated |
+| db_getHex | - | Deprecated |
 | shh_post | NO | |
 | shh_version | NO | |
 | shh_newIdentity | NO | |

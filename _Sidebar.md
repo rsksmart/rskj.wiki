@@ -25,6 +25,7 @@
 - [Solidity](Install-Solidity-compiler)
 - [tBTC to tSBTC and viceversa](Convert-your-Testnet-Bitcoins-to-Bamboo-Smart-Bitcoins-and-viceversa)
 - [Nginx proxy server](Nginx-Proxy-Server-for-JSONRPC-Calls)
+- [JSON-RPC Supported methods](JSON-RPC-API-compatibility-matrix)
 
 ### Issues
 - [Troubleshooting](Troubleshooting)

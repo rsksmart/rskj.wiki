@@ -15,6 +15,8 @@ Besides you have information about:
 ## Download the config file
 You need [this](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/regtest.conf) config file for Regtest mode.
 
+> Note that this configuration is suitable for the latest release and might not work with the latest changes in the `master` branch.
+
 ## Set the node specific configuration
 The second step is to replace some properties in the config file. You can get it following [this explanation](How-to-initialize-RSK-node-configuration-file-settings). It allows you to fill the necessary fields to run the node. 
 

@@ -106,7 +106,7 @@ RSK is currently supporting the following Management APIs methods
 | miner_start | NO | |
 | miner_stop | NO | |
 | miner_setEtherBase | NO | |
-| personal_importRawKey | NO | |
+| personal_importRawKey | YES | |
 | personal_listAccounts | YES | |
 | personal_lockAccount | YES | |
 | personal_newAccount | YES | |

@@ -19,7 +19,7 @@ Type this command on terminal:
 $ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
 ```
 
-- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.0-BAMBOO-all.jar`
+- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.1-BAMBOO-all.jar`
 
 It creates an unique identifier for the node and generates a valid key to be used:
 
@@ -46,9 +46,8 @@ $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> c
 ```
 
 - Replace `<PATH-TO-THE-CONFIG-FILE>` with your path to the config file. As an example: `C:/RskjCode/rsk-sample.conf`
-- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.0-BAMBOO-all.jar`
+- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.1-BAMBOO-all.jar`
 
 
 # Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!
-

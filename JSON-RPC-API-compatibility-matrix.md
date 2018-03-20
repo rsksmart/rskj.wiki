@@ -114,8 +114,8 @@ RSK is currently supporting the following Management APIs methods
 | personal_sendTransaction | YES | |
 | personal_sign | NO | |
 | personal_ecRecover | NO | |
-| txpool_content | NO | |
-| txpool_inspect | NO | |
-| txpool_status | NO | |
+| txpool_content | YES | |
+| txpool_inspect | YES | |
+| txpool_status | YES | |
 
 > Note: request headers must contain the specification of ``` "Content-Type:application/json" ```

@@ -12,6 +12,7 @@
 - [Merge mining pool](Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool)
 - [Mining local network](Running-your-own-mining-local-network)
 - [Logging verbosity](Configuring-RSK-node-logging-file-verbosity)
+- [Configuration file migration tool](Configuration-file-migration-tool)
 
 ### Smart contracts
 - [Starting with RSK Smart](Starting-with-RSK-Smart)

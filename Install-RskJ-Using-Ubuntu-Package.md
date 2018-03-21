@@ -18,25 +18,23 @@ The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10
 Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA).
 
 ## Direct download
-The RskJ Ubuntu Package for [Bamboo 0.4.0](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
+The RskJ Ubuntu Package for [Bamboo 0.4.1](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
 
 If so, you should first install `openjdk-8-jre` or `oracle-java8-installer`.
 
 Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.4.0~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.4.1~yourUbuntuVersionName_amd64.deb
 ```
 
 The packages SHA256 are:
 ```bash
-590ff3f0b2a529280885b5845fd22b248df47a8543677d80a9d56f618390bac2  rskj_0.4.0_trusty_amd64.deb
-f1227330257a4d617b4328f0930381c58476df9063c6a35ff5b8372622de266a  rskj_0.4.0_trusty_i386.deb
-16c276ac59d87f33399aff5ab70f68f9b23ed70cf34a87a35b67c6ef30920879  rskj_0.4.0_xenial_amd64.deb
-08a212e2507f5b8b4d023a629055d79e3110e305bfdaf2e519883a896ec5cf09  rskj_0.4.0_xenial_i386.deb
-d26df4581b14d38b708ee3a74f59d4c49b84b12cf62b87cf247dd8fd5e4d7fd7  rskj_0.4.0_zesty_amd64.deb
-0de5dcb8982fd9680f2a73e613b3b82851cb834f466ab49187bd024238a78df1  rskj_0.4.0_zesty_i386.deb
-057582882db8a0c6bf365b42ceb54bcd8f7762b028be0b8475e592acfd070612  rskj_0.4.0_artful_amd64.deb
-a3f9290d7a1ece79fa9f4af2e793dcf8a96f787bdfe5fdb93784b834056d16a8  rskj_0.4.0_artful_i386.deb
+ab86c2bd0e1a47c3f3443bff8c2c4ebba37dda0cd7b95ec087ea8a50ab48a04b  rskj_0.4.1_trusty_amd64.deb
+a882de6760e1945ecd64365420392f0a72026d6188e7e64455b95322d1cce10e  rskj_0.4.1_trusty_i386.deb
+dc89a22a0d98ba9f1224d9ac5b69112133c5f747e416a642cd6abec43d7ec9d5  rskj_0.4.1_xenial_amd64.deb
+18628244bf6a8eddacfb38fb700259edfaf37fd23dc1da6cf7a0fcbf2296309a  rskj_0.4.1_xenial_i386.deb
+c7b5bf2263df1c3df0ed1758cac2610dc49715159556df053e89a5c80e6ffa3e  rskj_0.4.1_artful_amd64.deb
+d4246ff7484a4dc37d6205ee136f3d61d12836745a7822fe35e45b13e175b377  rskj_0.4.1_artful_i386.deb
 ```
 
 
@@ -69,4 +67,3 @@ The installer will configure your node in the following paths:
 
 # Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!
-

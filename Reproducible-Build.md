@@ -69,9 +69,9 @@ After running the build process, a JAR file will be created in ```./rskj-core/bu
 
 You can check the SHA256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-$ sha256sum rskj-core/build/libs/rskj-core-0.4.0-BAMBOO-all.jar
-9d54cbb20d87bffde054a2464ca07ee6df6684d7372d129bc5ff82f9a6b70a95 
-rskj-core/build/libs/rskj-core-0.4.0-BAMBOO-all.jar
+$ sha256sum rskj-core/build/libs/rskj-core-0.4.1-BAMBOO-all.jar
+1d53dca07ddb488f6ba72804136fa80e60295d112c3366ff4d934fe6526cc5d5 
+rskj-core/build/libs/rskj-core-0.4.1-BAMBOO-all.jar
 ```
 For SHA256 sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).
 

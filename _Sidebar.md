@@ -24,7 +24,7 @@
 - [RSK Monitor](RSK-Smart-monitor-app)
 - [RSK Treeview](Tree-view-of-the-blockchain)
 - [Solidity](Install-Solidity-compiler)
-- [BTC to SBTC and vice versa](Conversion-BTC-to-SBTC-and-vice-versa)
+- [BTC to SBTC and vice versa](BTC-SBTC-conversion)
 - [Nginx proxy server](Nginx-Proxy-Server-for-JSONRPC-Calls)
 - [JSON RPC API compatibility matrix](JSON-RPC-API-compatibility-matrix)
 

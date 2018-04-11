@@ -24,7 +24,7 @@
 - [RSK Monitor](RSK-Smart-monitor-app)
 - [RSK Treeview](Tree-view-of-the-blockchain)
 - [Solidity](Install-Solidity-compiler)
-- [tBTC to tSBTC and viceversa](Convert-your-Testnet-Bitcoins-to-Bamboo-Smart-Bitcoins-and-viceversa)
+- [BTC to SBTC and vice versa](Conversion-BTC-to-SBTC-and-vice-versa)
 - [Nginx proxy server](Nginx-Proxy-Server-for-JSONRPC-Calls)
 - [JSON RPC API compatibility matrix](JSON-RPC-API-compatibility-matrix)
 

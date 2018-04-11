@@ -10,5 +10,7 @@
 
 Metamask is ready to use with RSK!
 
-> Important: Currency will still show ETH. They are SBTC actually.
-> Important: CORS must be enabled. It can be enabled using '\*'.
+
+> Important: 
+> - Currency will still show ETH. They are SBTC actually.
+> - CORS must be enabled. It can be full enabled using '\*'.

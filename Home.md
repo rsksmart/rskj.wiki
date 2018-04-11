@@ -5,7 +5,7 @@ Please follow the links below to get started with RSK:
 - [Install Rskj](Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta) 
 - [Compile and run Rskj node locally](Compile-and-run-a-RSK-node-locally) 
 - [Getting started with smart contracts development](Starting-with-RSK-Smart) 
-- [Conversion BTC to SBTC and vice versa](Conversion-BTC-to-SBTC-and-vice-versa)
+- [Conversion BTC to SBTC and vice versa](BTC-SBTC-conversion)
 - [Switch your MainNet RSK node to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
 - [Configure your RSK node to be used from a merge-mining pool](Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool)
 

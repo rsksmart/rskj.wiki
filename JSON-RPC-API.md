@@ -1,5 +1,3 @@
-# JSON-RPC API for Merged Mining
-
 These methods are meant to be used for mining. Mining pools should interact with this API in order to do merged mining.
 
 ## JSON-RPC Methods

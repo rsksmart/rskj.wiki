@@ -19,7 +19,7 @@
 - [Quick start tutorial](https://github.com/rsksmart/tutorials/wiki)
 
 ### Mining
-- [JSON-RPC API]https://github.com/rsksmart/rskj/wiki/JSON-RPC-API
+- [JSON-RPC API](https://github.com/rsksmart/rskj/wiki/JSON-RPC-API)
 
 ### Utilities/Tools
 - [RSK Console](RSK-Console)

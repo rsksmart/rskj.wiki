@@ -18,6 +18,9 @@
 - [Starting with RSK Smart](Starting-with-RSK-Smart)
 - [Quick start tutorial](https://github.com/rsksmart/tutorials/wiki)
 
+### Mining
+- [JSON-RPC API]https://github.com/rsksmart/rskj/wiki/JSON-RPC-API
+
 ### Utilities/Tools
 - [RSK Console](RSK-Console)
 - [RSK Explorer](https://github.com/rsksmart/utilities/tree/master/explorer)
@@ -26,7 +29,7 @@
 - [Solidity](Install-Solidity-compiler)
 - [BTC to SBTC and vice versa](BTC-SBTC-conversion)
 - [Nginx proxy server](Nginx-Proxy-Server-for-JSONRPC-Calls)
-- [JSON RPC API compatibility matrix](JSON-RPC-API-compatibility-matrix)
+- [JSON-RPC API compatibility matrix](JSON-RPC-API-compatibility-matrix)
 - [RSK with MetaMask](Configure-Metamask-to-connect-with-RSK)
 - [RSK with Truffle](Configure-Truffle-to-connect-with-RSK)
 

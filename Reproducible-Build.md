@@ -34,7 +34,7 @@ Create a ```Dockerfile``` to setup the build environment
 FROM ubuntu:16.04
 
 RUN apt-get update -y && \
-    apt-get install -y git curl gnupg-curl openjdk-8-jdk=8u151-b12-0ubuntu0.16.04.2 && \
+    apt-get install -y git curl gnupg-curl openjdk-8-jdk=8u162-b12-0ubuntu0.16.04.2 && \
     rm -rf /var/lib/apt/lists/* && \
     apt-get autoremove -y && \
     apt-get clean
@@ -50,10 +50,11 @@ sudo docker build -t buildmachine .
 Run build
 ---------
 To run the reproducible build in our reproducible environment you need a fresh cloned [RskJ repository](https://github.com/rsksmart/rskj) placed in the [RskJ wanted version](https://github.com/rsksmart/rskj/releases). Then place on the RskJ repository root directory run:
+
 ```bash
-sudo docker run -v $(pwd):/rskj -w /rskj buildmachine:latest sh -c 'gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 5DECF4415E3B8FA4 && gpg --finger 5DECF4415E3B8FA4 && gpg --verify SHA256SUMS.asc && sha256sum --check SHA256SUMS.asc && ./configure.sh && ./gradlew shadow reproducible'
+sudo docker run -v $(pwd):/rskj -w /rskj buildmachine:latest sh -c 'gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 5DECF4415E3B8FA4 && gpg --finger 5DECF4415E3B8FA4 && gpg --verify SHA256SUMS.asc && sha256sum --check SHA256SUMS.asc && ./configure.sh && ./gradlew clean build -x test && sha256sum /rskj/rskj-core/build/libs/*'
 ```
-> Note: if you are using Windows, replace `$(pwd) ` with ``/`pwd` ``.  
+> Note: if you are using Windows, replace `$(pwd) ` with ``/`pwd` ``.
 
 This may take several minutes to complete. What is done is:
 - Place in the RskJ repository root because we need Gradle and the project.
@@ -62,6 +63,7 @@ This may take several minutes to complete. What is done is:
 - ```buildmachine:latest``` means that we use the lastest version with the tag buildmachine.
 - Runs the [secure chain verification process](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 - Compile a reproducible RskJ node.
+- `/gradlew clean build -x test` runs tests. It can be avoided.
 
 Check Results
 -------------
@@ -69,10 +71,13 @@ After running the build process, a JAR file will be created in ```./rskj-core/bu
 
 You can check the SHA256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-$ sha256sum rskj-core/build/libs/rskj-core-0.4.1-BAMBOO-all.jar
-1d53dca07ddb488f6ba72804136fa80e60295d112c3366ff4d934fe6526cc5d5 
-rskj-core/build/libs/rskj-core-0.4.1-BAMBOO-all.jar
+208325af99253ca72c399e526a0144928f7b34dd8ad235a31f5c59f3a61c5992  /rskj/rskj-core/build/libs/rskj-core-0.4.2-BAMBOO-all.jar
+1cb35227213840b67d1e9eae8bb0a677bf099407f20ca1818601073172e87dbc  /rskj/rskj-core/build/libs/rskj-core-0.4.2-BAMBOO-javadoc.jar
+b4e444312206837ee84bd5384d061e5d0d7040f42e418d305af1f3e4a884b825  /rskj/rskj-core/build/libs/rskj-core-0.4.2-BAMBOO-sources.jar
+c7617708bbf35fbe1c32ae474342b0eaf6876e7a43bc89a737ce28ef969a768a  /rskj/rskj-core/build/libs/rskj-core-0.4.2-BAMBOO.jar
+215f322a37fedd9859a68137d8ed7957b73828da4547c3c3bcce6ba2a061c574  /rskj/rskj-core/build/libs/rskj-core-0.4.2-BAMBOO.pom
 ```
+
 For SHA256 sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).
 
 If you check inside the JAR file, you will find that the dates of the files are the same as the version commit you are using.

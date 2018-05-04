@@ -11,7 +11,7 @@ Type this command on terminal:
 ```bash 
 $ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
 ```
-- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.1-BAMBOO-all.jar`
+- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.2-BAMBOO-all.jar`
 
 The result should be like this:
 ![ExecuteGenNodeKeyIdResult](img/howToInitalizeRSKNodeConf/ExecuteGenNodeKeyIdResult.png)

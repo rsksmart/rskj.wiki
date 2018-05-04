@@ -4,7 +4,7 @@ This document describes the _2-way peg_ mechanism. This is for converting BTC to
 ### Requirements
  - You need to be in full control of your private key
  - You need a BTC Wallet properly configured using the previously mentioned private key
- - You need a RSK node up and running, with the RPC interface enabled with the personal and eth modules enabled ([how do I run a RSK Node?](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta))
+ - You need an RSK node up and running, with the RPC interface enabled with the personal and eth modules enabled ([how do I run an RSK Node?](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta))
  - You need to be whitelisted in the RSK network ([what's to be whitelisted?](https://docs.google.com/forms/d/e/1FAIpQLSfoG_qF5wPY27tqcYnFbzNv4uwwDq6JeBe5no_zoYvKH62mBA/viewform))
 
 ## Sending money from BTC to SBTC

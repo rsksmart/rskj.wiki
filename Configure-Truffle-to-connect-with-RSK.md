@@ -1,4 +1,4 @@
-*For this module, it is supposed that you have a RSK node running. If not, you can read [this section to install one](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta).*
+*For this module, it is supposed that you have an RSK node running. If not, you can read [this section to install one](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta).*
 
 Open the _truffle.js_ file and change the default port to **4444** (this is the default port for RSK):
 

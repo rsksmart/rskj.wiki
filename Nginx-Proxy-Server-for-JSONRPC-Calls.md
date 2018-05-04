@@ -1,7 +1,7 @@
 ## Openresty/Nginx Proxy for Node Servers
 ### (tested on Ubuntu 16.04)
 
-In this step by step guide we will assume you have a RSK Node up and running.
+In this step by step guide we will assume you have an RSK Node up and running.
 Since this is for reference only the proxy will be installed on the same server with the RSK Node.
 
 

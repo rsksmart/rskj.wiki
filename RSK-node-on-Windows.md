@@ -1,4 +1,4 @@
-Here you have the steps to compile and run a RSK node on Windows. 
+Here you have the steps to compile and run an RSK node on Windows. 
 
 This page is organized in this way:
 
@@ -31,7 +31,7 @@ Run these commands on Git command line:
 ```
 git clone --recursive https://github.com/rsksmart/rskj.git
 cd rskj
-git checkout tags/BAMBOO-0.4.1
+git checkout tags/BAMBOO-0.4.2 -b master
 ```
 *Note:* it is better to download the code into a short path, like `C:/RskjCode`. 
 

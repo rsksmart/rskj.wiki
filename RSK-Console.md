@@ -1,4 +1,4 @@
-There's a interactive console that allows you to send commands to a RSK Smart node, it's just a *node.js* application that can be downloaded from [here](https://github.com/rsksmart/utilities/tree/master/console).
+There's a interactive console that allows you to send commands to an Smart node, it's just a *node.js* application that can be downloaded from [here](https://github.com/rsksmart/utilities/tree/master/console).
 
 ## Pre-requisite
 You should install:

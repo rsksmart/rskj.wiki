@@ -1,4 +1,4 @@
-Here you have the steps to compile and run a RSK node on Linux.
+Here you have the steps to compile and run an RSK node on Linux.
 
 This explanation uses **Bodhi Linux, on Ubuntu Linux** with a Moksha desktop (it's pretty lightweight). 
 
@@ -31,7 +31,7 @@ Run these commands on Git command line:
 ```
 git clone --recursive https://github.com/rsksmart/rskj.git
 cd rskj
-git checkout tags/BAMBOO-0.4.1 -b master
+git checkout tags/BAMBOO-0.4.2 -b master
 ```
 *Note:* it is better to download the code into a short path.
 

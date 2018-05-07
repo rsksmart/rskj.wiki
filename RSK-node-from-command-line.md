@@ -3,7 +3,7 @@ After fulfilling the steps *Pre-requisites*, *Get the source code* and *Ensure t
 ## Compiling and running the node
 From the root directory where the code was downloaded execute:
 
-`./gradlew build shadow -x test`
+`./gradlew build -x test`
 
 and after building run:
 

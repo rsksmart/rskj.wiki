@@ -18,23 +18,25 @@ The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10
 Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA).
 
 ## Direct download
-The RskJ Ubuntu Package for [Bamboo 0.4.1](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
+The RskJ Ubuntu Package for [Bamboo 0.4.2](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
 
 If so, you should first install `openjdk-8-jre` or `oracle-java8-installer`.
 
 Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.4.1~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.4.2~yourUbuntuVersionName_amd64.deb
 ```
 
 The packages SHA256 are:
 ```bash
-ab86c2bd0e1a47c3f3443bff8c2c4ebba37dda0cd7b95ec087ea8a50ab48a04b  rskj_0.4.1_trusty_amd64.deb
-a882de6760e1945ecd64365420392f0a72026d6188e7e64455b95322d1cce10e  rskj_0.4.1_trusty_i386.deb
-dc89a22a0d98ba9f1224d9ac5b69112133c5f747e416a642cd6abec43d7ec9d5  rskj_0.4.1_xenial_amd64.deb
-18628244bf6a8eddacfb38fb700259edfaf37fd23dc1da6cf7a0fcbf2296309a  rskj_0.4.1_xenial_i386.deb
-c7b5bf2263df1c3df0ed1758cac2610dc49715159556df053e89a5c80e6ffa3e  rskj_0.4.1_artful_amd64.deb
-d4246ff7484a4dc37d6205ee136f3d61d12836745a7822fe35e45b13e175b377  rskj_0.4.1_artful_i386.deb
+a24bced39de5ec40baa75d9671abc8beece6039a5ab9efa2984f747c18186845  rskj_0.4.2_trusty_amd64.deb
+73cb67c776d3dce99a2572245a12b3d7944d53a75bf200ee817dc776ee1cff47  rskj_0.4.2_trusty_i386.deb
+23057a4afaf0b1b7fa87ee56ab2cead446c1bc6968499677283284d23545d158  rskj_0.4.2_xenial_amd64.deb
+b4ab6789d0111d0c02305c729708d01998e2b561c987a2255f5488ee7e674bb7  rskj_0.4.2_xenial_i386.deb
+767f4f7a4c1a78b80fed242f490e9efa0aa6c2d962fbdf7f35104fcc4c798ff2  rskj_0.4.2_artful_amd64.deb
+34bddd5d99e85b5f5405947c316daa9cdcc8093fbd05ce73936d252d21a25d84  rskj_0.4.2_artful_i386.deb
+fe742b9a05fe4e855e15754cd9bc086b06bd2537a1d4967254bb6d6d7f3ae0bc  rskj_0.4.2_bionic_amd64.deb
+b9528e6a2fc261d77cb092f35431122cba5fb82af290c04cf1aa8e5a5dbe35e4  rskj_0.4.2_bionic_i386.deb
 ```
 
 

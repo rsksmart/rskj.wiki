@@ -9,4 +9,4 @@ Also we added the following configuration entries:
  * `rpc.address`, this is the binding interface for the rpc server
  * `rpc.host` is the expected value in the *Host* header of an http request for RPC messages. This is mandatory whenever you use a wildcard in `rpc.address`
 
-Take a look at the [migration tool](http://link-a-la-pagina-de-la-wiki-de-migration-tool) we've developed for easing this process
+Take a look at the [migration tool](https://github.com/rsksmart/rskj/wiki/Configuration-file-migration-tool) we've developed for easing this process

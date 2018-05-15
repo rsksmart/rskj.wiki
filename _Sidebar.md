@@ -13,6 +13,7 @@
 - [Mining local network](Running-your-own-mining-local-network)
 - [Logging verbosity](Configuring-RSK-node-logging-file-verbosity)
 - [Configuration file migration tool](Configuration-file-migration-tool)
+- [Get an RSK account](Get-an-RSK-account)
 
 ### Smart contracts
 - [Starting with RSK Smart](Starting-with-RSK-Smart)

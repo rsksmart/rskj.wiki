@@ -9,8 +9,6 @@
 - [Standalone/Regtest](Get-your-Standalone-RSK-Node-(RegTest))
 - [MainNet RSK node to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
 - [Config file initialization](How-to-initialize-RSK-node-configuration-file-settings)
-- [Merge mining pool](Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool)
-- [Mining local network](Running-your-own-mining-local-network)
 - [Logging verbosity](Configuring-RSK-node-logging-file-verbosity)
 - [Configuration file migration tool](Configuration-file-migration-tool)
 - [Get an RSK account](Get-an-RSK-account)
@@ -21,6 +19,8 @@
 
 ### Mining
 - [JSON-RPC API](https://github.com/rsksmart/rskj/wiki/JSON-RPC-API)
+- [Merge mining pool](Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool)
+- [Mining local network](Running-your-own-mining-local-network)
 
 ### Utilities/Tools
 - [RSK Console](RSK-Console)

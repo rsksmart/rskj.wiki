@@ -1,5 +1,5 @@
 You can configure the desired log verbosity for your RSK node installation according to your needs.
-More information can be found at: [Logback Project](https://logback.qos.ch/index.html)
+More information can be found at: [Logback Project](https://logback.qos.ch/index.html).
 
 ## Requirements
 
@@ -82,10 +82,26 @@ sudo vi /etc/rsk/logback.xml
 (The watcher can take up to 1 hour to notice the changes and reload the logging configuration)
 * RSK logs with default installation will rotate on daily basis and/or when the log file reach 100MB
 
+Using this configuration the application will be ONLY log ERROR events.
 
-Using this configuration the application will be ONLY log ERROR events
+## Using logback configuration file
+A logback configuration example can be downloaded from [here](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/logback.xml).
 
-#### RSK log files can be found in:
+#### Using logback with a installed node
+If you're running a node [using the release jar file](install-rskj-using-fat-jar) use the following command:
+```bash
+java -Drsk.conf.file=path/to/network.conf -cp rskj-core-0.4.2-BAMBOO-all.jar co.rsk.Start -Dlogback.configurationFile=path/to/logback.xml
+```
+
+#### Using logback with a compiled node
+If you're running a node [by compiling the code](Compile-and-run-a-RSK-node-locally) on VM Options *add*: 
+```
+-Dlogback.configurationFile=path/to/logback.xml
+```
+
+> Note: path should be written without abbreviations (full path)
+
+### RSK log files can be found in:
 
 Real time log:
 

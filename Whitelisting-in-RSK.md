@@ -6,7 +6,7 @@ The RSK whitelist is a list of addresses registered by people, projects or entit
 For both MainNet and TestNet, you need to be whitlisted to operate with the federation.
 
 ## Why is it necessary (for the moment)?
-We always put security first at RSK. Therefore, we are opening our MainNet Network in a staged approach.
+We always put security first at RSK. 
 
 We found the whitelist process to be a responsible and professional mechanism to gradually open our platform. It’ll be only necessary for a few months until the first stage of the Bounty Program is finished. We’ll then remove this process and the platform will be wide open.
 

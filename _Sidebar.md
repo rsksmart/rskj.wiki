@@ -9,6 +9,8 @@
 - [Standalone/Regtest](Get-your-Standalone-RSK-Node-(RegTest))
 - [MainNet RSK node to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
 - [Config file initialization](How-to-initialize-RSK-node-configuration-file-settings)
+- [Config file best practices](Configuration-file-best-practices)
+- [Config file reference](Configuration-file-reference)
 - [Logging verbosity](Configuring-RSK-node-logging-file-verbosity)
 - [Configuration file migration tool](Configuration-file-migration-tool)
 - [Get an RSK account](Get-an-RSK-account)

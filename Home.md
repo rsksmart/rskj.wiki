@@ -8,6 +8,7 @@ Please follow the links below to get started with RSK:
 - [Conversion BTC to SBTC and vice versa](BTC-SBTC-conversion)
 - [Switch your MainNet RSK node to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)
 - [Configure your RSK node to be used from a merge-mining pool](Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool)
+- [Whitelisting in RSK](Whitelisting-in-RSK)
 
 ### I just have a question!
 Please don't file an issue to ask a question. You'll get faster results by using the resources below.

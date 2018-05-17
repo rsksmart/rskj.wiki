@@ -21,9 +21,9 @@ You must complete this [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSf
 #### TestNet
 
 You can contact us in any of our [Gitter channels](https://gitter.im/rsksmart/getting-started) and ask us for the whitelisting.
-Have in mind that whitelisting in TestNet is just for testing purpose. If you only intend to test your smart contracts, you can get funds into your RSK TestNet address from the [faucet](https://faucet.testnet.rsk.co) without any further process.
+Keep in mind that whitelisting in TestNet is just for testing purpose. If you only intend to test your smart contracts, you can get funds for your RSK TestNet address directly from the [faucet](https://faucet.testnet.rsk.co).
 
 
 
 ## What's next?
-Once you are approved, you can proceed to convert your BTC to SBTC following [this](BTC-SBTC-conversion) guide.
+Once you are approved, you can proceed to convert your BTC to SBTC by following [this](BTC-SBTC-conversion) guide.

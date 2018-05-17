@@ -1,4 +1,4 @@
-In this article are explained some ways to get an RSK address:
+In this article there are explained some ways to get an RSK address:
 * [Using Jaxx](#Using-Jaxx)
 * [Using RPC](#Using-RPC) **(only for testing purposes)**
 

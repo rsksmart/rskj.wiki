@@ -190,6 +190,7 @@ For more information about configuring RSK node to mine go [here](https://github
 ## blockchain.config.name
 It is a string that describe the name of the configuration.
 We use:
+
 | Network | `blockchain.config.name` |
 | - | - |
 | Regtest | regtest |
@@ -203,11 +204,12 @@ Wildcard value: `0.0.0.0`.
 
 
 ## public.ip
-It is reported as our own host during discovery. Default is `http://checkip.amazonaws.com`. 
+It is the node's public IP. If it's not configured, default is `http://checkip.amazonaws.com`. 
 
 ## genesis 
 It is the path to the genesis file (in *resources/genesis*).
 The folder *resources/genesis* contains several versions of genesis configuration according to the network the peer will run on.
+
 | Network | `genesis` |
 | - | - |
 | Regtest | rsk-dev.json |
@@ -232,7 +234,7 @@ If the inmemory storage of the contract exceded the limit, just deltas are saved
 
 ## solc.path
 It is the path to the [Solidity](http://solidity.readthedocs.io) compiler. It's set because you may want to use the node to compile your smart contracts.
-
+If you don't have Solidity installed, you can use `/bin/false` as value.
 
 
 

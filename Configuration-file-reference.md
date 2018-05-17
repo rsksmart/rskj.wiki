@@ -1,5 +1,3 @@
-# Configuration file reference
-
 ### Index
 - [peer](#peer)
 - [database](#database)

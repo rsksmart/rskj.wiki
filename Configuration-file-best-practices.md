@@ -25,7 +25,7 @@ peer.active = []
 - [scoring](Configuration-file-reference#scoring): can be disabled. It's not important as we have no other peers to connect with.
 - [genesis](Configuration-file-reference#genesis): using **rsk-dev.json** as value, you'll have 10 accounts with SBTC to use. 
 - [wallet](Configuration-file-reference#wallet): you can use this module to add your own accounts to the node.
- - [miner](Configuration-file-reference#miner): must be enabled. If miner isn't enabled transactions are not going to appear in the blockchain. Remember your node is the only one, so it's encharged of mining too. The `minGasPrice` could be set in 0. Replace `<COINBASE_SECRET>` with a word you decide.
+ - [miner](Configuration-file-reference#miner): must be enabled. If miner isn't enabled transactions won't be mined and no blocks will be generated. Remember your node is the only one, so it's responsible for mining as well. The `minGasPrice` could be set in 0. Replace `<COINBASE_SECRET>` with a word you decide.
 ```
 miner {
     server.enabled = true
@@ -40,7 +40,7 @@ miner {
 
 
 #### Private network
-Many nodes, connected to each other but disconnected to any external network. It can have  1 or more nodes mining. 
+Many nodes, connected to each other but disconnected from any external network. It can have  1 or more nodes mining. 
 
 As an example, you can launch a private network with 3 nodes, using these config files: [Node1](https://raw.githubusercontent.com/wiki/rsksmart/rskj/configs/miner1.conf), [Node2](https://raw.githubusercontent.com/wiki/rsksmart/rskj/configs/miner2.conf) and [Node3](https://raw.githubusercontent.com/wiki/rsksmart/rskj/configs/miner3.conf).
 
@@ -68,7 +68,7 @@ miner {
 ```
 
 ### TestNet 
-RSK TestNet is a public network that is used for testing. One of the most important differences with MainNet is that it allows you to send transactions with testing purpose SBTC.
+RSK TestNet is a public network that is used for testing. One of the most important differences with MainNet is that it allows you to send SBTC transactions for testing purpose.
 
  [Here](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/testnet.conf) you have an example of TestNet configuration file.
 [Here](https://stats.testnet.rsk.co/) you have the real status of this network.

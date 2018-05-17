@@ -133,7 +133,7 @@ Should return something like:
 {"jsonrpc":"2.0","id":666,"result":"0x70d03"}
 ```
 
-### Connect your computer to the node using bash
+## Connect your computer to the node using bash
 In a terminal run:
 ```bash
 ssh user@server

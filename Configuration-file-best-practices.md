@@ -4,7 +4,7 @@ There are three types of networks:
 - [MainNet](#mainnet)
 
 ### RegTest
-A local testing environment. There are two modes: **Standalone network** (a RegTest network with 1 one) and **Private network** (a RegTest network with more than 1 node).
+A local testing environment. There are two modes: **Standalone network** (a RegTest network with 1 node) and **Private network** (a RegTest network with more than 1 node).
 
 #### Standalone network
 Just **one** node, generating transactions and mining them. It is mostly used for first steps and testing. 

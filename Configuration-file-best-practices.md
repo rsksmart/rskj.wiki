@@ -1,5 +1,3 @@
-# Configuration file best practices
-
 There are three types of networks:
 - [RegTest](#regtest)
 - [TestNet](#testnet)

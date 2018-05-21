@@ -26,9 +26,8 @@ Following the instructions below you will install and run a RSK node in Azure co
 Wait for Azure to finish the deployment.
 
 4. Initialize RSK node configuration file settings (you can do it while [switching network](#switch-network)).
-    1. Get a `privateKey` with the _GenNodeKeyId_ following [this](https://github.com/rsksmart/rskj/wiki/How-to-initialize-RSK-node-configuration-file-settings) guide.
-    2. [Connect your computer to the node using bash](#connect-your-computer-to-the-node-using-bash).
-    3. Edit configuration file using `vi`:
+    1. [Connect your computer to the node using bash](#connect-your-computer-to-the-node-using-bash).
+    2. Edit configuration file using `vi`:
 
     ```bash
     sudo service rsk stop
@@ -36,10 +35,7 @@ Wait for Azure to finish the deployment.
     sudo vi <NETWORK>.conf
     ```
     Replace `<NETWORK>` with the network you are using. If you have not switched it, by default it is MainNet.
-    Navigate to `peer.privateKey` in the config file and press `i` to enable insert mode.
-    Paste the `privateKey` you got running _GenNodeKeyId_. 
-    Then press `ESC` to exit insertion and `:wq` to write changes and quit `vi`.
-
+    
     4. Restart RSK service:
     ```bash
     sudo service rsk start

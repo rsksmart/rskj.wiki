@@ -1,5 +1,3 @@
-# Whitelisting in RSK
-
 ## What is a *whitelist*?
 The RSK whitelist is a list of addresses registered by people, projects or entities that are considered to be acceptable or trustworthy to use the  [2-way peg mechanism](https://www.rsk.co/blog/sidechains-drivechains-and-rsk-2-way-peg-design).
 

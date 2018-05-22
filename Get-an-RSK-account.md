@@ -23,7 +23,7 @@ With this approach, method `personal.newAccount` will be used.
 > :exclamation: It's NOT recommended to use RPC personal 
 > module on MainNet. Use it only for testing purposes (on TestNet or RegTest).
 
-Be sure your node has enabled personal module [in the config file](#Understanding-configuration-file#rpc).
+Be sure your node has enabled personal module [in the config file](Configuration-file-reference#rpc).
 There are two simple ways to call RPC methods:
 
 ### Using RSK console

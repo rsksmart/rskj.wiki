@@ -22,12 +22,12 @@ You can calculate the total gas and set an appropriate gas limit so that our tri
 Transactions are quite similar:
 Gas price is the price you set for operations. The gas limit is the maximum price you are going to pay for the transaction when operated. Then, when transaction is executed, the total gas is the price you finally pay.
 
-Gas is the _fee_ you are going to pay for the transaction. Fee is going to be payed to the miner who mines the block including the transaction.
+Gas is the _fee_  collected by the miner which mines the block that includes the transaction. 
 
 Therefore, the resulting fee is: **fee = totalGas * gasPrice**
 
 ## How do I choose an appropriate gas price and limit?
-If you want to spend less on a transaction, you can do so by lowering the amount you pay per unit of gas (gas price). The price you pay for each unit increases or decreases how **quickly your transaction will be mined.**
+If you want to spend less on a transaction, you can do so by lowering the amount you pay per unit of gas (gas price). Similar to Bitcoin, the price you pay for each unit increases or decreases how **quickly your transaction will be mined.**
 
 ### Appropriate gas price
 Gas price changes along time. To choose an appropriate gas price you should consider 2 concepts:

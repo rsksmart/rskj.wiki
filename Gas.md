@@ -2,11 +2,11 @@
 Gas is the internal pricing for running a transaction or contract.
 When you send tokens, interact with a contract, send SBTC or do anything else on the blockchain, you must **pay for that computation**. That payment is calculated in **Gas** and gas is paid in SBTC.
 
-- [What is gas?](#What-is-gas)
-- [How do I choose an appropriate gas price and limit?](#How-do-I-choose-an-appropriate-gas-price-and-limit)
-- [What happens if my transaction fails?](#What-happens-if-my-transaction-fails)
-- [What happens if I run out of gas?](#What-happens-if-I-run-out-of-gas)
-- [Gas in smart contracts](#Gas-in-smart-contracts)
+- [What is gas?](#what-is-gas)
+- [How do I choose an appropriate gas price and limit?](#how-do-I-choose-an-appropriate-gas-price-and-limit)
+- [What happens if my transaction fails?](#what-happens-if-my-transaction-fails)
+- [What happens if I run out of gas?](#what-happens-if-I-run-out-of-gas)
+- [Gas in smart contracts](#gas-in-smart-contracts)
 
 
 ## What is gas?

@@ -1,4 +1,3 @@
-# Gas
 Gas is the internal pricing for running a transaction or contract.
 When you send tokens, interact with a contract, send SBTC or do anything else on the blockchain, you must **pay for that computation**. That payment is calculated in **Gas** and gas in RSK is paid in SBTC.
 

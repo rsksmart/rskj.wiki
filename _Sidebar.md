@@ -27,14 +27,16 @@
 ### Utilities/Tools
 - [RSK Console](RSK-Console)
 - [RSK Explorer](https://github.com/rsksmart/utilities/tree/master/explorer)
-- [RSK Monitor](RSK-Smart-monitor-app)
-- [RSK Treeview](Tree-view-of-the-blockchain)
+- [Gas](Gas)
 - [Solidity](Install-Solidity-compiler)
 - [BTC to SBTC and vice versa](BTC-SBTC-conversion)
 - [Nginx proxy server](Nginx-Proxy-Server-for-JSONRPC-Calls)
 - [JSON-RPC API compatibility matrix](JSON-RPC-API-compatibility-matrix)
 - [RSK with MetaMask](Configure-Metamask-to-connect-with-RSK)
 - [RSK with Truffle](Configure-Truffle-to-connect-with-RSK)
+- [RSK Treeview](Tree-view-of-the-blockchain)
+- [RSK Monitor](RSK-Smart-monitor-app)
+
 
 ### Issues
 - [Troubleshooting](Troubleshooting)

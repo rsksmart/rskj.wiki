@@ -6,7 +6,7 @@ When you send tokens, interact with a contract, send SBTC or do anything else on
 - [How do I choose an appropriate gas price and limit?](#How-do-I-choose-an-appropriate-gas-price-and-limit)
 - [What happens if my transaction fails?](#What-happens-if-my-transaction-fails)
 - [What happens if I run out of gas?](#What-happens-if-I-run-out-of-gas)
-- [Gas-in-smart-contracts](#Gas-in-smart-contracts)
+- [Gas in smart contracts](#Gas-in-smart-contracts)
 
 
 ## What is gas?

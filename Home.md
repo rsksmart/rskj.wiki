@@ -1,9 +1,9 @@
-### Welcome to the Rskj Wiki
+### Welcome to the RSKj Wiki
 
 Please follow the links below to get started with RSK:
 
-- [Install Rskj](Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta) 
-- [Compile and run Rskj node locally](Compile-and-run-a-RSK-node-locally) 
+- [Install RSKj](Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta) 
+- [Compile and run an RSKj node locally](Compile-and-run-a-RSK-node-locally) 
 - [Getting started with smart contracts development](Starting-with-RSK-Smart) 
 - [Conversion BTC to SBTC and vice versa](BTC-SBTC-conversion)
 - [Switch your MainNet RSK node to TestNet](Switch-your-MainNet-RSK-node-to-TestNet)

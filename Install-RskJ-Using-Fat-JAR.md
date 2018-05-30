@@ -5,7 +5,7 @@ Then, you can:
 - [Get your Standalone (RegTest) node](Get-your-Standalone-RSK-Node-(RegTest))
 
 
-## Install the node using RskJ Fat (or Uber) JAR
+## Install the node using RSKj Fat (or Uber) JAR
 
 The Fat JAR or Uber JAR can be [downloaded](https://github.com/rsksmart/rskj/releases) or compiled (in a [reproducible way](https://github.com/rsksmart/rskj/wiki/Reproducible-Build) or [not](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally)).
 
@@ -15,6 +15,7 @@ Also you should download the node [config file](https://github.com/rsksmart/arti
 
 Next step is to complete your configuration by generating your node keys and identifiers.
 Type this command on terminal: 
+
 ```bash
 $ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
 ```
@@ -37,7 +38,7 @@ You can use the generated values to replace in the **config file**:
 * `<PRIVATE_KEY>` with the generated `privateKey`
 
 Other values that should be configured are:
-* `<DATABASE_PATH>` should be replaced with the path to the directory where the database will be stored.
+* `<DATABASE_PATH>` should be replaced with the path to the directory where the database will be stored. It can be any directory you have write permissions. E.g. `/home/user/Documents/rskj-database`.
 * `<SOLC_PATH>` should be replaced with the path to the Solidity Compiler binary. If you don't have it installed, you can point to a dummy executable file (example: `/bin/false`).
 
 When everything is configured, you can run the node by executing:
@@ -48,6 +49,15 @@ $ java -Drsk.conf.file=<PATH-TO-THE-CONFIG-FILE> -cp <PATH-TO-THE-RSKJ-FATJAR> c
 - Replace `<PATH-TO-THE-CONFIG-FILE>` with your path to the config file. As an example: `C:/RskjCode/rsk-sample.conf`
 - Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.2-BAMBOO-all.jar`
 
+## Check everything's working with an RPC call
+
+If you see no output, then it means the node is running. To check, you can open a new console tab (it's important you don't close this one or interrupt the process) and issue a request to the node's RPC HTTP server. This is an example using cURL:
+
+```bash
+$ curl localhost:4444 -X POST -H "Content-Type: application/json" --data '{"jsonrpc":"2.0","method":"eth_blockNumber","params":[],"id":1}'
+```
+
+The response should be something like `{"jsonrpc":"2.0","id":1,"result":"0xfc0"}`, where the `result` property is the number of the latest block you've synced so far (in hexadecimal).
 
 # Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!

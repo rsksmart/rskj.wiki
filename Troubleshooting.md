@@ -12,7 +12,8 @@ If what you need is not in this section, **please contact us** without hesitatio
 ### Discovery can't be started
 On Windows, if you start the node and it doesn't do anything, there is a high chance you have a problem with the UDP port of the node.
 
-The UDP port is configured with the conf file you have to provide to the app, specifically with the value `listen.port`. By default this port is configured to `5050`.
+The UDP port is configured in the conf file, specifically with the value `peer.port`. By default this port is configured to `5050`.
+
 To check if that port is already taken by other application you can follow these steps:
 * Open a cmd console and run `netstat -ano -p UDP | findstr :5050` (or replace 5050 with the port of your preference). 
 You'll get a result with the process (if any) already using that port for UDP.

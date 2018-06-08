@@ -1,6 +1,6 @@
 Compile and run your own node, step by step:
 
-- From [Command line](https://github.com/rsksmart/rskj/wiki/RSK-node-from-command-line) 
+- From [command line](https://github.com/rsksmart/rskj/wiki/RSK-node-from-command-line) 
 
 - Using IntelliJ IDEA:
   - [On Windows](https://github.com/rsksmart/rskj/wiki/RSK-node-on-Windows)

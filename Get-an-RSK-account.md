@@ -1,7 +1,7 @@
 In this article there are explained some ways to get an RSK address:
-* [Using Jaxx](#Using-Jaxx)
-* [Using the node (GenNodeKeyId)](#Using-the-node)
-* [Using RPC](#Using-RPC) **(only for testing purposes)**
+* [Using Jaxx](#using-jaxx)
+* [Using the node (GenNodeKeyId)](#using-the-node)
+* [Using RPC](#using-rpc) **(only for testing purposes)**
 
 After getting your account maybe you want to [add it to your node](Adding-your-walletsaccounts-to-the-node) **for testing purposes**.
 
@@ -37,7 +37,7 @@ With this approach, method `personal.newAccount` will be used.
 > :exclamation: It's NOT recommended to use RPC personal 
 > module on MainNet. Use it only for testing purposes (on TestNet or RegTest).
 
-Be sure your node has enabled personal module [in the config file](Configuration-file-reference#rpc).
+Be sure your node has enabled personal module [in the config file](https://github.com/rsksmart/rskj/wiki/Configuration-file-reference#rpc).
 There are two simple ways to call RPC methods:
 
 ### Using RSK console

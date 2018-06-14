@@ -1,8 +1,7 @@
-We have our Bamboo Node in [AWS Marketplace AMI](https://aws.amazon.com/marketplace/pp/B074KSBHCG).
-
-Following the instructions below you will install and run the RSK node and it will work connected to **RSK MainNet** (by default).
-
-Then you can [switch to TestNet or RegTest](#switch-from-mainnet-to-testnet-or-regtest-mode).
+Following the instructions below you will install and run the RSK node in [AWS Marketplace AMI](https://aws.amazon.com/marketplace/pp/B074KSBHCG).
+By default, the node connects to MainNet. 
+If you want to change the network read [this section](Switching-networks).
+If you want to change some configuration, please refer to our [RSK node configuration section](RSK-node-configuration).
 
 ## Install the node using AWS
 These are the steps to run the node:

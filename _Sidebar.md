@@ -5,10 +5,11 @@
 - [By compiling the code](Compile-and-run-a-RSK-node-locally)
 
 ### Configure RSK node
+- [Node configuration](RSK-node-configuration)
 - [Minimum requirements](Node-Minimum-Requirements)
 - [Switching networks (MainNet, TestNet, RegTest)](Switching-networks)
-- [Config file best practices](Configuration-file-best-practices)
 - [Config file reference](Configuration-file-reference)
+- [Config file best practices](Configuration-file-best-practices)
 - [Logging verbosity](Configuring-RSK-node-logging-file-verbosity)
 - [Configuration file migration tool](Configuration-file-migration-tool)
 - [Get an RSK account](Get-an-RSK-account)

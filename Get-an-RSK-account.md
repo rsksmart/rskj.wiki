@@ -3,7 +3,7 @@ In this article there are explained some ways to get an RSK address:
 * [Using the node (GenNodeKeyId)](#using-the-node)
 * [Using RPC](#using-rpc) **(only for testing purposes)**
 
-After getting your account maybe you want to [add it to your node](Adding-your-walletsaccounts-to-the-node) **for testing purposes**.
+After getting your account maybe you want to [add it to your node](Adding-your-wallets-or-accounts-to-the-node) **for testing purposes**.
 
 ## Using Jaxx
 [Jaxx](https://jaxx.io/) is a wallet that supports RSK and many other cryptocurrencies. 

@@ -1,40 +1,110 @@
-Following the instructions below you will install and run the RSK node  in [AWS Marketplace AMI](https://aws.amazon.com/marketplace/pp/B074KSBHCG).
+Following the instructions below you will install and run the RSK node in Azure.
 By default, the node connects to MainNet. If you want to change the network read [this section](Switching-networks).
 If you want to change some configuration, please refer to our [RSK node configuration section](RSK-node-configuration).
 Also you can [enable RPC calls](#enabling-rpc-calls) to interact with the node (by default it's not enabled).
 
-## Install the node using AWS
-These are the steps to run the node:
+## Install the node using Azure
+1. On Azure, create a resource. 
 
-1. On the Launch with EC2 page, choose the **RSK Bamboo TestNet Node**.
-2. Select the Region from the drop-down list. The hourly usage charges for your region are shown under Pricing Details.
-3. Click the **Launch with EC2 Console** button for your region.
-  The window to select the instance type displays.
-  Select the General purpose tab for the supported instance types. Select the instance type.
-  Click the **Next: Configure Instance Details** button.
+![create-resource](img/azure/create-resource.png)
 
-4. Configure the instance details. Using the Network drop-down list, select the network option.
-    * Select a VPC subnet from the drop-down menu. Keep in mind that this determines the availability zone of your instance.
-    * Select the availability zone from the drop-down menu.
-    * Select additional options available from AWS.
-5. Click the **Next: Add Storage** button.
-6. Keep the default hard drive settings. (Optional) Add another EBS for additional storage.
+2. Search for **RSK**, choose the node's version and click *Create*.
 
-7. (Optional) Enter the tag information as needed. Click the **Next: Configure Security Groups** button.
+![RSK-Azure](img/azure/search-rsk.png)
 
-8. (Optional) Choose one of the following:
-    * Create a new Security Group.
-    * Select an existing Security Group.
-    * Click the **Review and Launch** button.
+3. You will see 4 steps after deploying the node:
 
-9. Review the RSK Bamboo TestNet Node configuration. Don't forget our [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements). 
-    * Click **Launch**.
+    1. Basics: complete this step with your information. Choose a name for the node, user name, password, subscription and resource group.
 
-10. When prompted, enter the key pair information. The key pair consists of a public key stored in AWS and your private key used to authenticate access to the instance. Choose one of the following:
-    * Choose an existing key pair
-    * Create a new key
+    ![Step1](img/azure/Azure-Step1.png)
 
-11. Click **Launch Instance**. It takes approximately 10 minutes to deploy the AMI instance. You can view the status by clicking on the Instances link on the menu. Wait for the State to show **Running** and the Status Checks to show passed.
+    2. Size: select your VM options. Check [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements).
 
-# Any problems?
+    3. Settings: configure optional features.
+
+    4. Summary: review the summary of what you have set and press *Create*.
+
+Wait for Azure to finish the deployment.
+
+4. Initialize RSK node configuration file settings (you can do it while [switching network](#Switching-networks)).
+    1. [Connect your computer to the node using bash](#connect-your-computer-to-the-node-using-bash).
+    2. Edit configuration file using `vi`:
+
+    ```bash
+    sudo service rsk stop
+    cd /etc/rsk
+    sudo vi <NETWORK>.conf
+    ```
+    Replace `<NETWORK>` with the network you are using. If you have not switched it, by default it is MainNet.
+    
+    4. Restart RSK service:
+    ```bash
+    sudo service rsk start
+    ```
+
+That's all! You have your own node running on an Azure Service.
+
+## Enable RPC calls
+1. Enable 4444 port. That is the default RSK port for RPC calls.
+
+Navigate to the virtual machine where you are runing RSK. Go to networking configuration.
+
+![networking](img/azure/networking.png)
+
+Add an _inbound port rule_ with the following options:
+
+![security-rule](img/azure/security-rule.png)
+
+>:exclamation: Important: this is a basic configuration that enables any call. Any other options can be added. At least you must maintain the destination to 4444.
+
+You should get something like this:
+
+![port-4444](img/azure/port-4444.png)
+
+2. [Connect your computer to the node using bash](#connect-your-computer-to-the-node-using-bash)
+
+2. Edit configuration file
+
+```bash
+sudo service rsk stop
+cd /etc/rsk
+sudo vi <NETWORK>.conf
+```
+Replace `<NETWORK>` with the network you are using. If you have not switched, by default it's MainNet.
+
+Press `i` to enable insert mode. Edit the following values:
+- `rpc.address = "0.0.0.0"`
+- `rpc.host = ["AZURE_SERVICE_VM_IP"]`. You can also add `localhost` and/or your node's `DNS`.
+
+Then press `ESC` to exit insertion and `:wq` to write changes and quit `vi`.
+Restart RSK service.
+```bash
+sudo service rsk start
+```
+> If needed, change `cors` value.
+
+4. Test your connection
+```bash
+curl -s -X POST -H "Content-Type:application/json" -d '{"jsonrpc":"2.0","method":"eth_blockNumber", "params":[],"id":666}' http://<YOUR_IP>:4444
+```
+Should return something like:
+```
+{"jsonrpc":"2.0","id":666,"result":"0x70d03"}
+```
+
+## Connect your computer to the node using bash
+In a terminal run:
+```bash
+ssh user@server
+```
+
+To get user and server navigate to RSK virtual machine and go to the _Overview_ window. Open _Connect_ option in the top left corner.
+![connect](img/azure/connect.png)
+
+Copy and paste the text in _Ḷogin using VM local account_ in the console
+![logssh](img/azure/logssh.png)
+
+## Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!
+
+

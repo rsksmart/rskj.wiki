@@ -1,7 +1,7 @@
 Following the instructions below you will install and run the RSK node in Azure.
 By default, the node connects to MainNet. If you want to change the network read [this section](Switching-networks).
 If you want to change some configuration, please refer to our [RSK node configuration section](RSK-node-configuration).
-Also you can [enable RPC calls](#enabling-rpc-calls) to interact with the node (by default it's not enabled).
+Also you can [enable RPC calls](#enable-rpc-calls) to interact with the node (by default it's not enabled).
 
 ## Install the node using Azure
 1. On Azure, create a resource. 

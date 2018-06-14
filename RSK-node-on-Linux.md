@@ -1,7 +1,5 @@
 Here you have the steps to compile and run an RSK node on Linux.
 
-This explanation uses **Bodhi Linux, on Ubuntu Linux** with a Moksha desktop (it's pretty lightweight). 
-
 This page is organized in this way:
 
 - [Pre-requisites](#pre-requisites)

@@ -40,7 +40,7 @@ Describes how your node peers other nodes.
 
 * `peer.connection.timeout = number (seconds)` defines *in seconds* the timeout for trying to connect to a peer. Suggested value: `2`.
 * `channel.read.timeout = number (seconds)` specifies how much time you will wait for a message to come before closing the channel. Suggested value: `30`.
-- `peer.privateKey = hash` a securely generated private key unique for your node that **must** be set. To get a `privateKey` go [here](https://github.com/rsksmart/rskj/wiki/How-to-initialize-RSK-node-configuration-file-settings#run-gennodekeyid-using-the-jar). 
+- `peer.privateKey = hash` a securely generated private key unique for your node that **must** be set.
 * `peer.networkId = int` is the number of the network to connect to. It's important to mantain these numbers. It identifies the network you are going to connect to. For a regtest private network, you should use always the same (not necessary 34567). RSK networks Ids:
 
 | Network | `peer.networkId` |

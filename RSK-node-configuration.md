@@ -12,7 +12,7 @@ However, if you need to configure something different to default values, you can
 ## v0.4.2 or earlier
 If you were using RskJ version 0.4.2 or earlier and you want to preserve your configuration, you must:
 1. Migrate your config file to upgrade it to the last version using the [config migration tool](Configuration-file-migration-tool).
-2. [Specify your own config file path when you run your node.](#Specify-your-config-file-path)  
+2. [Specify your own config file path when you run your node.](#setting-your-own-config-preferences)  
 
  
 ## Setting your own config preferences

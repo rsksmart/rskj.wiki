@@ -49,7 +49,14 @@ sudo docker build -t buildmachine .
 
 Run build
 ---------
-To run the reproducible build in our reproducible environment you need a fresh cloned [RskJ repository](https://github.com/rsksmart/rskj) placed in the [RskJ wanted version](https://github.com/rsksmart/rskj/releases). Then place on the RskJ repository root directory run:
+To run the reproducible build in our reproducible environment you need a fresh cloned [RskJ repository](https://github.com/rsksmart/rskj) placed in the [RskJ wanted version](https://github.com/rsksmart/rskj/releases). 
+
+As an example, to clone tag BAMBOO-0.4.3:
+```
+git clone --branch BAMBOO-0.4.3 https://github.com/rsksmart/rskj.git
+```
+
+Then place on the RskJ repository root directory run:
 
 ```bash
 sudo docker run -v $(pwd):/rskj -w /rskj buildmachine:latest sh -c 'gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 5DECF4415E3B8FA4 && gpg --finger 5DECF4415E3B8FA4 && gpg --verify SHA256SUMS.asc && sha256sum --check SHA256SUMS.asc && ./configure.sh && ./gradlew clean build -x test && sha256sum /rskj/rskj-core/build/libs/*'
@@ -71,11 +78,10 @@ After running the build process, a JAR file will be created in ```./rskj-core/bu
 
 You can check the SHA256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-208325af99253ca72c399e526a0144928f7b34dd8ad235a31f5c59f3a61c5992  /rskj/rskj-core/build/libs/rskj-core-0.4.2-BAMBOO-all.jar
-1cb35227213840b67d1e9eae8bb0a677bf099407f20ca1818601073172e87dbc  /rskj/rskj-core/build/libs/rskj-core-0.4.2-BAMBOO-javadoc.jar
-b4e444312206837ee84bd5384d061e5d0d7040f42e418d305af1f3e4a884b825  /rskj/rskj-core/build/libs/rskj-core-0.4.2-BAMBOO-sources.jar
-c7617708bbf35fbe1c32ae474342b0eaf6876e7a43bc89a737ce28ef969a768a  /rskj/rskj-core/build/libs/rskj-core-0.4.2-BAMBOO.jar
-215f322a37fedd9859a68137d8ed7957b73828da4547c3c3bcce6ba2a061c574  /rskj/rskj-core/build/libs/rskj-core-0.4.2-BAMBOO.pom
+f627d8a79fa926d9a28b3d2180909b0891d0bfe851dae4121f0f976c3452f935  /rskj/rskj-core/build/libs/rskj-core-0.4.3-BAMBOO-all.jar
+77d67523937d0713aff8b0897bf99cb0af295e37402981c3f1da74aebae2b18a  /rskj/rskj-core/build/libs/rskj-core-0.4.3-BAMBOO-sources.jar
+4a9a181df1343edfb924748044f6b5062b14dba9e3d4b67453d00cd91480f97a  /rskj/rskj-core/build/libs/rskj-core-0.4.3-BAMBOO.jar
+2d03f666dfd915390bf7dbdeb69ead3d0a6f2100d5c96f664ab4b0b14acaa25b  /rskj/rskj-core/build/libs/rskj-core-0.4.3-BAMBOO.pom
 ```
 
 For SHA256 sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).

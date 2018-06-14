@@ -1,6 +1,9 @@
 In this article there are explained some ways to get an RSK address:
 * [Using Jaxx](#Using-Jaxx)
+* [Using the node (GenNodeKeyId)](#Using-the-node)
 * [Using RPC](#Using-RPC) **(only for testing purposes)**
+
+After getting your account maybe you want to [add it to your node](Adding-your-walletsaccounts-to-the-node) **for testing purposes**.
 
 ## Using Jaxx
 [Jaxx](https://jaxx.io/) is a wallet that supports RSK and many other cryptocurrencies. 
@@ -16,6 +19,17 @@ In this article there are explained some ways to get an RSK address:
 ### If you already have Jaxx:
 You can just add RSK MainNet and/or RSK TestNet options using the wallets menu.
 
+
+## Using the node
+To use this option, you need the Fat JAR or Uber JAR. It can be [downloaded](https://github.com/rsksmart/rskj/releases) or compiled (in a [reproducible way](https://github.com/rsksmart/rskj/wiki/Reproducible-Build) or [not](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally)).
+You also need [Java 8 JDK](https://www.java.com/es/download/).
+Then, type this command on terminal: 
+```bash
+$ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
+```
+- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.3-BAMBOO-all.jar`
+
+It creates an unique identifier for the node and generates a valid key to be used.
 
 ## Using RPC
 With this approach, method `personal.newAccount` will be used.
@@ -71,3 +85,4 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"eth_accounts","params":[],"id":1
 
 curl -X POST --data '{"jsonrpc":"2.0","method":"personal_listAccounts","params":[],"id":1}' --header "Content-Type:application/json" http://localhost:4444
 ```
+

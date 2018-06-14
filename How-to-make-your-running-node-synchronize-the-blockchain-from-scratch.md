@@ -8,7 +8,7 @@ To reset your node by configuration you need to:
 
     `sudo service rskj stop`
 
-2. In your configuration file, change 'reset' parameter to true:
+2. In your configuration file located in `/etc/rsk`, change 'reset' parameter to true:
 
     `reset = true`
 
@@ -16,7 +16,7 @@ To reset your node by configuration you need to:
 
     `sudo service rskj start`
 
-**Note: If you don't want database to be reset again after a new restart, set parameter to `false` again.**
+> :exclamation: Note: If you don't want database to be reset again after a new restart, set parameter to `false` again.
 
 ### Removing database files manually
 

@@ -90,7 +90,7 @@ A logback configuration example can be downloaded from [here](https://github.com
 #### Using logback with a installed node
 If you're running a node [using the release jar file](install-rskj-using-fat-jar) use the following command:
 ```bash
-java -Drsk.conf.file=path/to/network.conf -cp rskj-core-0.4.2-BAMBOO-all.jar co.rsk.Start -Dlogback.configurationFile=path/to/logback.xml
+java -cp rskj-core-0.4.3-BAMBOO-all.jar co.rsk.Start -Dlogback.configurationFile=path/to/logback.xml
 ```
 
 #### Using logback with a compiled node

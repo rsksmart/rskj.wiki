@@ -2,3 +2,5 @@ These are the minimum requirements that should be taken into account to run an R
 - 4 cores
 - 8 GB RAM
 - 500 GB storage
+- OS x64 
+

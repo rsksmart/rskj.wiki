@@ -31,7 +31,7 @@ Run these commands on Git command line:
 ```
 git clone --recursive https://github.com/rsksmart/rskj.git
 cd rskj
-git checkout tags/BAMBOO-0.4.2 -b master
+git checkout tags/BAMBOO-0.4.3 -b master
 ```
 *Note:* it is better to download the code into a short path.
 
@@ -65,9 +65,7 @@ When IntelliJ IDEA is launched you should have a window with different choices.
 ### IDEA Build/Run configuration
 
 We need to create a new configuration profile to run the node from IDEA.
-Part of the configuration information that needs to be provided is related to the node itself, you can find a sample configuration file [here](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/mainnet.conf). Some settings need to be initialized and you can learn to do that [here](https://github.com/rsksmart/rskj/wiki/How-to-initialize-RSK-node-configuration-file-settings).
-
-Next step is to create a new configuration profile on IDEA, that can be done by clicking on *Run* -> *Edit Configurations* or as shown in the following picture:
+That can be done by clicking on *Run* -> *Edit Configurations* or as shown in the following picture:
 
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/EditConfigs.png)
 
@@ -76,7 +74,6 @@ Then set the options as shown below:
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/AddNewConfig.png)
 
 - Main Class: `co.rsk.Start`
-- VM Options: `-Drsk.conf.file=/path-to-rsk-conf/rsk-sample.conf`
 - Working directory: `/path-to-code/rskJ`
 - Use classpath of module: `rskj-core_main`
 - JRE need to be set as: `Default (1.8 - SDK of 'rsk-core_main' module)`
@@ -92,6 +89,7 @@ If everything is OK you should see the debug information like that:
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Running.png)
 
 And yes! Congratulations! Now you're running a local RSK node :)
+You're joined to MainNet by default. If you want to switch the network, read [this page](Switching-networks).
 
 ## Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!

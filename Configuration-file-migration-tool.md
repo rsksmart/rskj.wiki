@@ -8,7 +8,8 @@ This is a simple program that makes it easier to upgrade configuration file. It 
 
 | From version | To version | `migration.properties` |
 | - | - | - |
-| v0.4.0 or earlier | v0.4.1 or later | [LINK](https://github.com/rsksmart/artifacts/blob/master/migrations/0.4.1/migration.properties) |
+| v0.4.0 or earlier | v0.4.1 / v0.4.2 | [LINK](https://github.com/rsksmart/artifacts/blob/master/migrations/0.4.1/migration.properties) |
+| v0.4.2 | v0.4.3 or later | [LINK](https://github.com/rsksmart/artifacts/blob/master/migrations/0.4.3/migration.properties) |
 
 You can also create your own migration file. 
 
@@ -32,7 +33,7 @@ java -cp [jar] co.rsk.cli.config.MigrationTool -i [original.conf] -m [migration.
 ```
 Where you should replace:
 
-- `[jar]` : path to RSK .jar file, for example ../ rskj-core-0.4.2-BAMBOO-all.jar.
+- `[jar]` : path to RSK .jar file, for example ../ rskj-core-0.4.3-BAMBOO-all.jar.
 - `[original.conf]` : *full* path to configuration file that wants to be migrated.
 - `[migration.properties]` : *full* path to migration.properties file.
 
@@ -40,7 +41,7 @@ Where you should replace:
 As an invocation example:
 
 ```
-java -cp rskj-core-0.4.2-BAMBOO-all.jar co.rsk.cli.config.MigrationTool -i /home/user/Documents/testnet.conf -m /home/user/Documents/migration.properties
+java -cp rskj-core-0.4.3-BAMBOO-all.jar co.rsk.cli.config.MigrationTool -i /home/user/Documents/testnet.conf -m /home/user/Documents/migration.properties
 ```
 
 

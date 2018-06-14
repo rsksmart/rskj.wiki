@@ -8,7 +8,7 @@
 - [scoring](#scoring)
 - [miner](#miner)
 - [blockchain.config.name](#blockchainconfigname)
-- [bind.address](#bindaddress)
+- [bind_address](#bindaddress)
 - [public.ip](#publicip)
 - [genesis](#genesis)
 - [transaction.outdated](#transactionoutdated)
@@ -109,8 +109,21 @@ sync {
 
 ## rpc
 Describes the configuration for the RPC protocol.
-* `rpc.port = port` is the port where RPC calls are sent to. By default RSK uses `4444`.
-* `rpc.cors = domain` restricts the RPC calls from other domains. Default value is `localhost`.
+* `rpc.providers = []` lists the different providers (up to this moment, just `web`). `rpc.providers.web` has a global setting for every web provider, `cors`.
+    * `rpc.providers.web.cors = domain` restricts the RPC calls from other domains. Default value is `localhost`.
+
+* `rpc.providers.web` options:
+    * `rpc.providers.web.http` defines http configuration:
+        * `rpc.providers.web.http.enabled = [true/false]` enables this web provider. Default value is `true`. 
+        * `rpc.providers.web.http.port = port` is the HTTP-RPC server listening port. By default RSK uses `4444`.
+        * `rpc.providers.web.http.bind_address = address` is the HTTP-RPC server listening interface. By default RSK uses `localhost`.
+        * `rpc.providers.web.http.hosts = []` is the list of node's domain names or IPs.
+    * `rpc.providers.web.ws` defines web sockets configuration:
+        * `rpc.providers.web.ws.enabled = [true/false]` enables this web provider. Default value is `true`. 
+        * `rpc.providers.web.ws.port = port` is the WS-RPC server listening port. By default RSK uses `4445`.
+        * `rpc.providers.web.ws.bind_address = address` is the WS-RPC server listening interface. By default RSK uses `localhost`.
+
+
 * `rpc.modules` lists of different RPC modules. If a module is not in the list and enabled, its RPC calls are discard.
 Examples:
 ```
@@ -196,7 +209,7 @@ We use:
 | MainNet | mainnet |
 
 
-## bind.address
+## bind_address
 It is the last resort for public IP when it cannot be obtained by other ways.
 Wildcard value: `0.0.0.0`.
 
@@ -233,7 +246,6 @@ If the inmemory storage of the contract exceded the limit, just deltas are saved
 ## solc.path
 It is the path to the [Solidity](http://solidity.readthedocs.io) compiler. It's set because you may want to use the node to compile your smart contracts.
 If you don't have Solidity installed, you can use `/bin/false` as value.
-
 
 
 

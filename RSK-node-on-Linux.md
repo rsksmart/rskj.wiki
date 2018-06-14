@@ -87,7 +87,14 @@ If everything is OK you should see the debug information like that:
 ![img](https://github.com/rsksmart/rskj/wiki/img/howToInstallAndRun/Running.png)
 
 And yes! Congratulations! Now you're running a local RSK node :)
-You're joined to MainNet by default. If you want to switch the network, read [this page](Switching-networks).
+
+You're joined to MainNet by default. 
+
+If you want to switch the network, add:
+- For TestNet: `-Dblockchain.config.name=testnet`
+- For RegTest: `-Dblockchain.config.name=regtest`
+
+Inside the field `VM options` in your run configuration.
 
 ## Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!

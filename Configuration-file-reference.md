@@ -8,7 +8,7 @@
 - [scoring](#scoring)
 - [miner](#miner)
 - [blockchain.config.name](#blockchainconfigname)
-- [bind_address](#bindaddress)
+- [bind_address](#bind_address)
 - [public.ip](#publicip)
 - [genesis](#genesis)
 - [transaction.outdated](#transactionoutdated)

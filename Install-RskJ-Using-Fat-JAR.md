@@ -1,5 +1,5 @@
 Following the instructions below you will install and run the RSK node.
-By default, the node connects to MainNet. If you want to change the network read [this section](#Switching-networks).
+By default, the node connects to MainNet. If you want to change the network read [this section](#switching-networks).
 
 ## Install the node using RskJ Fat (or Uber) JAR
 

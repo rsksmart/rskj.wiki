@@ -21,7 +21,7 @@
 
 ### Mining
 - [JSON-RPC API](https://github.com/rsksmart/rskj/wiki/JSON-RPC-API)
-- [Merge mining pool](Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool)
+- [Merged mining pool](Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool)
 - [Mining local network](Running-your-own-mining-local-network)
 
 ### Utilities/Tools

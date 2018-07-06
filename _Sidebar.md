@@ -3,7 +3,6 @@
 ### Get your RSK node
 - [By installing](Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta)
 - [By compiling the code](Compile-and-run-a-RSK-node-locally)
-- [Using our public nodes](RSK-public-nodes)
 
 ### Configure RSK node
 - [Node configuration](RSK-node-configuration)

@@ -51,9 +51,9 @@ Run build
 ---------
 To run the reproducible build in our reproducible environment you need a fresh cloned [RskJ repository](https://github.com/rsksmart/rskj) placed in the [RskJ wanted version](https://github.com/rsksmart/rskj/releases). 
 
-As an example, to clone tag BAMBOO-0.4.3:
+As an example, to clone tag BAMBOO-0.4.4:
 ```
-git clone --branch BAMBOO-0.4.3 https://github.com/rsksmart/rskj.git
+git clone --branch BAMBOO-0.4.4 https://github.com/rsksmart/rskj.git
 ```
 
 Then place on the RskJ repository root directory run:
@@ -78,10 +78,11 @@ After running the build process, a JAR file will be created in ```./rskj-core/bu
 
 You can check the SHA256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-f627d8a79fa926d9a28b3d2180909b0891d0bfe851dae4121f0f976c3452f935  /rskj/rskj-core/build/libs/rskj-core-0.4.3-BAMBOO-all.jar
-77d67523937d0713aff8b0897bf99cb0af295e37402981c3f1da74aebae2b18a  /rskj/rskj-core/build/libs/rskj-core-0.4.3-BAMBOO-sources.jar
-4a9a181df1343edfb924748044f6b5062b14dba9e3d4b67453d00cd91480f97a  /rskj/rskj-core/build/libs/rskj-core-0.4.3-BAMBOO.jar
-2d03f666dfd915390bf7dbdeb69ead3d0a6f2100d5c96f664ab4b0b14acaa25b  /rskj/rskj-core/build/libs/rskj-core-0.4.3-BAMBOO.pom
+fc2c73a23bbd20e82d569acf618c24abeaba6106c179a91fa0a0bcee88a15050  /rskj/rskj-core/build/libs/rskj-core-0.4.4-BAMBOO-all.jar
+a47720365f9527fca54ec69495888ab5c578c18d0d9c83faa0b52c8ccdc41314  /rskj/rskj-core/build/libs/rskj-core-0.4.4-BAMBOO-sources.jar
+18a639a4ed1bef1072f37ccc6fd716e2a0b803760a2f593f5d8bb69c519bad6d  /rskj/rskj-core/build/libs/rskj-core-0.4.4-BAMBOO.jar
+f1b4e309a83e122cab22c409ea39dda25ba244de29fd8a0db42210a4029d2c1b  /rskj/rskj-core/build/libs/rskj-core-0.4.4-BAMBOO.pom
+
 ```
 
 For SHA256 sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).

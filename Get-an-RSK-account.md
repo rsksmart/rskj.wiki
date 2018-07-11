@@ -27,7 +27,7 @@ Then, type this command on terminal:
 ```bash
 $ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.GenNodeKeyId
 ```
-- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.3-BAMBOO-all.jar`
+- Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.4.4-BAMBOO-all.jar`
 
 It creates an unique identifier for the node and generates a valid key to be used.
 

@@ -5,7 +5,9 @@ RSK is currently providing two public nodes for testing purposes:
 * https://public-node.testnet.rsk.co (Testnet)
 * https://public-node.rsk.co (Mainnet)
 
-This nodes are supporting the following JSON RPC methods:
+## Supported RPC methods
+
+These nodes are supporting the following JSON RPC methods:
 
 | Method |
 | ------ |
@@ -37,7 +39,7 @@ This nodes are supporting the following JSON RPC methods:
 | eth_getUncleCountByBlockNumber | 
 | eth_sendRawTransaction |
 
-> Note: request headers must contain the specification of ``` "Content-Type:application/json" ```
+> Note: request headers must contain `"Content-Type: application/json"`
 
 ## Example using `cURL`
 

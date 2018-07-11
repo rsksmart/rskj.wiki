@@ -1,3 +1,5 @@
+## Public Nodes
+
 RSK is currently providing two public nodes for testing purposes:
 
 * https://public-node.testnet.rsk.co (Testnet)
@@ -36,3 +38,13 @@ This nodes are supporting the following JSON RPC methods:
 | eth_sendRawTransaction |
 
 > Note: request headers must contain the specification of ``` "Content-Type:application/json" ```
+
+## Example using `cURL`
+
+Here's an example request using `cURL` to get the Mainnet block number:
+
+```bash
+$ curl https://public-node.rsk.co\
+    -X POST -H "Content-Type: application/json"\
+    --data '{"jsonrpc":"2.0","method":"eth_blockNumber","params":[],"id":1}'
+```

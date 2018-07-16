@@ -12,7 +12,7 @@ If what you need is not in this section, **please contact us** without hesitatio
 ### Discovery can't be started
 On Windows, if you start the node and it doesn't do anything, there is a high chance you have a problem with the UDP port of the node.
 
-The UDP port is configured in the conf file, specifically with the value `peer.port`. By default this port is configured to `5050`.
+The UDP port is configured in the node's configuration file, specifically with the value `peer.port`. By default this port is configured to `5050`.
 
 To check if that port is already taken by other application you can follow these steps:
 * Open a cmd console and run `netstat -ano -p UDP | findstr :5050` (or replace 5050 with the port of your preference). 
@@ -20,7 +20,7 @@ You'll get a result with the process (if any) already using that port for UDP.
 * with the process id you got (the value at the far right) run this command `tasklist /FI "PID eq processId-you-got"`.
 This will let you know which application/service is using this port.
 
-Please make sure the port of you preference is not taken by other application. If so, change the port in the config file.
+Please make sure the port of you preference is not taken by other application. If so, you need to change the node configuration as [it is explained here](https://github.com/rsksmart/rskj/wiki/RSK-node-configuration#setting-your-own-config-preferences) overwriting the [peer](https://github.com/rsksmart/rskj/wiki/Configuration-file-reference#peer) port option.
 
 > Note: we are considering the possibility of changing this port (5050) in future releases to avoid this problem.
 
@@ -45,7 +45,7 @@ Running migration: 1_initial_migration.js
   ... 0xc82d661d579e40d22c732b2162734f97aeb13fa095946927cbb8cd896b26a7a3
 ```
 
-Be sure you are using the right configuration in the `truffle.js` file. 
+Be sure you are using the right configuration in the `truffle.js` and `truffle-config.js` files. 
 
 Remember that you need: **node host**, **node port**, **network_id** and in some cases the **from** (by default Truffle uses the first account in the node). This last one should be an account with positive balance (because it's the one Truffle uses to deploy contract and run transactions) and it should be present between the node's accounts (you can know that by executing the `web3.eth.accounts` command).
 

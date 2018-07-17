@@ -8,7 +8,9 @@ This document describes the _2-way peg_ mechanism. This is for converting BTC to
  - You need to be whitelisted in the RSK network ([what's to be whitelisted?](Whitelisting-in-RSK))
 
 ## Sending money from BTC to SBTC
- 1. Send a BTC transaction to the Federation Address (check [Notes #1](#notes))
+
+> :exclamation: **IMPORTANT** the minimum amount to send is **0.01 BTC**
+ 1. Send a BTC transaction to the Federation Address (check [Notes #1](#notes)). 
  2. Obtain the BTC transaction hash ID
  3. Open your preferred BTC block explorer (i.e. [Blocktrail](https://www.blocktrail.com/BTC))
  4. Search for your BTC transaction (check [Notes #2](#notes))

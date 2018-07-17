@@ -19,7 +19,7 @@ First of all, you will need to install:
 |Dependency        | Details|
 |------------- |-------------|
 |[Git for Mac](https://git-scm.com/download/mac)| Download this Git command line tool|
-|[Java 8 JDK](https://www.java.com/es/download/mac_download.jsp) | Follow the steps to install Java. To check if installation went correctly, check the version with command: `java-version`.|
+|[Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) | Follow the steps to install Java. To check if installation went correctly, check the version with command: `java -version`.|
 |[IntelliJ IDEA Community](https://www.jetbrains.com/idea/download/#section=mac)| Install this Java IDE |
 
 To complete Java installation you need to configure JAVA_HOME variable. 

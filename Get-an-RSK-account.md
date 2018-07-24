@@ -6,20 +6,6 @@ In this article there are explained some ways to get an RSK address:
 
 After getting your account maybe you want to [add it to your node](Adding-your-wallets-or-accounts-to-the-node) **for testing purposes**.
 
-## Using Jaxx
-[Jaxx](https://jaxx.io/) is a wallet that supports RSK and many other cryptocurrencies. 
-
-### If you don't have Jaxx:
-
-1. [Download the app](https://jaxx.io/downloads.html) on any device.
-2. If you already have an account, you can just pair/restore it with the recovery phrase. Otherwise create a new account (express or custom) and remember to write down your recovery phrase and keep it safe!
-3. Choose RSK MainNet and/or RSK TestNet options.
-4. Follow the instructions.
-
- 
-### If you already have Jaxx:
-You can just add RSK MainNet and/or RSK TestNet options using the wallets menu.
-
 ## Using MyCrypto
 [MyCrypto](https://mycrypto.com) is a multi-network wallet that provides many features to manage your accounts.
 
@@ -37,6 +23,20 @@ Important: generated keystore file or mnemonic phrase is network agnostic, but t
 > Paper wallet address generated from keystore is wrongly checksummed. 
 
 More information about **MyCrypto & RSK** [here](RSK-with-MyCrypto).
+
+## Using Jaxx
+[Jaxx](https://jaxx.io/) is a wallet that supports RSK and many other cryptocurrencies. 
+
+### If you don't have Jaxx:
+
+1. [Download the app](https://jaxx.io/downloads.html) on any device.
+2. If you already have an account, you can just pair/restore it with the recovery phrase. Otherwise create a new account (express or custom) and remember to write down your recovery phrase and keep it safe!
+3. Choose RSK MainNet and/or RSK TestNet options.
+4. Follow the instructions.
+
+ 
+### If you already have Jaxx:
+You can just add RSK MainNet and/or RSK TestNet options using the wallets menu.
 
 ## Using the node
 To use this option, you need the Fat JAR or Uber JAR. It can be [downloaded](https://github.com/rsksmart/rskj/releases) or compiled (in a [reproducible way](https://github.com/rsksmart/rskj/wiki/Reproducible-Build) or [not](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally)).

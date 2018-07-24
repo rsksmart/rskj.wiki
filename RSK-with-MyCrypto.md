@@ -1,4 +1,3 @@
-# RSK with MyCrypto
 MyCrypto is a multi-network wallet that provides many features to manage your accounts. This article explains different features available for RSK.
 
 Some features are only available in the desktop app. Download it [here](https://download.mycrypto.com).
@@ -8,7 +7,7 @@ In first place, we must select RSK network. Choose RSK in the network selector a
 
 > RSK checksum address encoding is automatically integrated with MyCrypto. It's advisable to use checksummed addresses.
 
-#### Create new RSK account.
+#### Create new RSK account
 
 ![create wallet tab](https://github.com/rsksmart/rskj/wiki/img/mycrypto/createWallet.png)
 

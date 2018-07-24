@@ -34,6 +34,7 @@
 - [JSON-RPC API compatibility matrix](JSON-RPC-API-compatibility-matrix)
 - [RSK with MetaMask](Configure-Metamask-to-connect-with-RSK)
 - [RSK with Truffle](Configure-Truffle-to-connect-with-RSK)
+- [RSK with MyCrypto](RSK-with-MyCrypto)
 - [RSK Treeview](Tree-view-of-the-blockchain)
 - [RSK Monitor](RSK-Smart-monitor-app)
 

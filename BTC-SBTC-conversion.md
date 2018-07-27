@@ -17,7 +17,7 @@ This document describes the _2-way peg_ mechanism. This is for converting BTC to
  5. You have to wait a minimum of 100 confirmations plus a minimum of 5 minutes for checking your SBTC balance
 
 ## Checking your SBTC balance
- 1. Convert the private key to RSK format using [https://utils.rsk.co](https://utils.rsk.co) (this can be run offline), write down your RSK address
+ 1. Convert the private key to RSK format using [https://utils.rsk.co](https://utils.rsk.co) (this can be run [offline](https://github.com/rsksmart/utils)), write down your RSK address
  2. Execute this command (check [Notes #3](#notes))
 ```
   $ curl -X POST --data '{"method":"eth_getBalance", "params":["<RSKAddress>"], "jsonrpc":"2.0", "id":1}' http://<RSKNode>:<RSKNodePort>

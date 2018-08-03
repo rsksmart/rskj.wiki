@@ -1,4 +1,4 @@
-MyCrypto is a multi-network wallet that provides many features to manage your accounts. This article explains different features available for RSK.
+[MyCrypto](https://mycrypto.com/) is a multi-network wallet that provides many features to manage your accounts. This article explains different features available for RSK.
 
 Some features are only available in the desktop app. Download it [here](https://download.mycrypto.com).
 

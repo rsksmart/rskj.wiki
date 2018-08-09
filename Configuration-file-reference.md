@@ -16,6 +16,7 @@
 - [hello.phrase](#phrase)
 - [details.inmemory.storage.limit](#detailsinmemorystoragelimit)
 - [solc.path](#solcpath)
+- [prune](#prune)
 
 ## peer
 Describes how your node peers other nodes.
@@ -247,9 +248,33 @@ If the inmemory storage of the contract exceded the limit, just deltas are saved
 It is the path to the [Solidity](http://solidity.readthedocs.io) compiler. It's set because you may want to use the node to compile your smart contracts.
 If you don't have Solidity installed, you can use `/bin/false` as value.
 
+## prune
 
+The prune service is a process that runs over the node storage to lighten the space it needs to be synchronized. This process removes useless data over a determined amount of blocks processed.
 
+To enable prune service in your node [override your configuration](RSK-node-configuration#setting-your-own-config-preferences). These are the recommended parameters:
+```
+prune {
+    # prune service could be enabled or not
+    # values: [true/false]
+    # default: false
+    enabled = true
 
+    # Number of blocks to process
+    blocks {
+        # Number of blocks to copy in each prune run
+        # default: 5000
+        toCopy = 5000
 
+        # Number of blocks to wait to run prune again
+        # default: 10000
+        toWait = 10000
 
+        # Number of blocks to suspend blockchain process
+        # in order to avoid forks
+        # default: 100
+        toAvoidForks = 100
+    }
+}
+```
 

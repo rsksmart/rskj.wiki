@@ -52,7 +52,7 @@ myContract.methods.myMethod(param1, param2, ...).estimateGas(options, callback)
 #### How does gas price change over time?
 Each miner can vote to increase or decrease the minGasPrice up to 0.01%. This allows miners to increase the minGasPrice 100% in approximately one day, assuming a block every 10 seconds.
 Nodes that forward transactions could check that the advertised **gas price in a transaction is at least 1% higher than the minimum**. This assures the transaction a lifetime of 100 blocks assuming a constantly increasing block minGasPrice. 
-Negotiated minimum gas price is described in [RSKIP-9](https://github.com/rsksmart/RSKIPs/blob/master/IPs/RSKIP9.md).
+Negotiated minimum gas price is described in [RSKIP-09](https://github.com/rsksmart/RSKIPs/blob/master/IPs/RSKIP09.md).
 
 
 ## What happen if my transaction fails?

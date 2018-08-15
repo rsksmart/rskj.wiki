@@ -9,7 +9,7 @@ This document describes the _2-way peg_ mechanism. This is for converting BTC to
 
 ## Sending money from BTC to SBTC
 
-> :exclamation: **IMPORTANT** the minimum amount to send is **0.01 BTC**
+> :exclamation: **IMPORTANT** the minimum amount to send is **0.01 BTC** for Testnet and Mainnet.
  1. Send a BTC transaction to the Federation Address (check [Notes #1](#notes)). 
  2. Obtain the BTC transaction hash ID
  3. Open your preferred BTC block explorer (i.e. [Blocktrail](https://www.blocktrail.com/BTC))
@@ -24,6 +24,7 @@ This document describes the _2-way peg_ mechanism. This is for converting BTC to
 ```
 
 ## Returning your balance from SBTC to BTC
+> :exclamation: **IMPORTANT** the minimum amount to send is **0.005 SBTC** for Testnet and **0.008 SBTC** for Mainnet.
  1. Convert the private key to RSK format using [https://utils.rsk.co](https://utils.rsk.co) (this can be run offline), you'll obtain a derived RSK private key and your RSK address
  1. Add your obtained RSK private key to your RSK node:
 ```

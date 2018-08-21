@@ -212,7 +212,6 @@ We use:
 
 ## bind_address
 It is the last resort for public IP when it cannot be obtained by other ways.
-Wildcard value: `0.0.0.0`.
 
 
 ## public.ip

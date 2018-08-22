@@ -211,6 +211,8 @@ We use:
 
 
 ## bind_address
+It's the network interface with *wire protocol* and *peer discovery*.
+
 It is the last resort for public IP when it cannot be obtained by other ways.
 
 

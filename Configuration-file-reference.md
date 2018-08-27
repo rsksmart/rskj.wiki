@@ -207,7 +207,7 @@ We use:
 | - | - |
 | Regtest | regtest |
 | TestNet | testnet |
-| MainNet | mainnet |
+| MainNet | main |
 
 
 ## bind_address

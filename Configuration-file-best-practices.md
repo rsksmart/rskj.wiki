@@ -96,7 +96,7 @@ RSK MainNet is the main public network wherein actual transactions take place on
 
 The options you should consider are:
 
-- [blockchain.config.name](Configuration-file-reference#blockchainconfigname): should be **mainnet**.
+- [blockchain.config.name](Configuration-file-reference#blockchainconfigname): should be **main**.
 - [peers](Configuration-file-reference#peer): set discovery on. We need to find peers to sync with as it's a public network. Check [here](Configuration-file-reference#peer) for some bootstrap nodes provided by RSK to start the discovering of the MainNet. 
 - [peer.port](Configuration-file-reference#peer): for MainNet is **5050**.
 - [peer.networkId](Configuration-file-reference#peer): for MainNet is **775**.

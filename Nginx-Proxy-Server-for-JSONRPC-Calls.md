@@ -226,7 +226,7 @@ http {
 
   location / {
     set $jsonrpc_whitelist 'web3_clientVersion,eth_getTransactionByHash,eth_getTransactionReceipt,eth_sendRawTransaction';
-    access_by_lua_file 'jsonrpc-access.lua';
+    access_by_lua_file '/usr/local/openresty/nginx/jsonrpc-access.lua';
     proxy_pass http://127.0.0.1:4444;
   }
 }</code></pre>

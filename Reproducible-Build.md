@@ -70,7 +70,7 @@ This may take several minutes to complete. What is done is:
 - ```buildmachine:latest``` means that we use the lastest version with the tag buildmachine.
 - Runs the [secure chain verification process](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 - Compile a reproducible RskJ node.
-- `/gradlew clean build -x test` runs tests. It can be avoided.
+- `/gradlew clean build -x test` builds without running tests.
 
 Check Results
 -------------

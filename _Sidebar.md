@@ -1,7 +1,7 @@
 **[RSK Wiki Home](Home)**
 
 ### Get your RSK node
-- [By installing](Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta)
+- [By installing](Install-RskJ-and-join-the-RSK-Orchid-Mainnet-Beta)
 - [By compiling the code](Compile-and-run-a-RSK-node-locally)
 - [Using our public nodes](rsk-public-nodes)
 

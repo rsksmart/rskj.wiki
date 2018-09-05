@@ -15,7 +15,7 @@ See the [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki
 
 ## Utilities
 
-### Bamboo Testnet
+### Orchid Testnet
 
 * You can find the stats of the network in [Testnet RSK Stats](https://stats.testnet.rsk.co)
 
@@ -23,7 +23,7 @@ See the [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki
 
 * Smart BTC to use in the testnet can be easily asked in the faucet [Testnet Faucet](https://faucet.testnet.rsk.co)
 
-### Bamboo Mainnet
+### Orchid Mainnet
 
 * You can find the stats of the network in [Mainnet RSK Stats](https://stats.rsk.co)
 

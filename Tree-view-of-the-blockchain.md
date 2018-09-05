@@ -1,4 +1,4 @@
-Starting on [RSK Bamboo v0.4.4](https://github.com/rsksmart/rskj/releases/tag/BAMBOO-0.4.4), you can export the blockchain to a graph format file so you can view it using a graph viewer program.
+Starting on [RSK ORCHID v0.5.0](https://github.com/rsksmart/rskj/releases/tag/ORCHID-0.5.0), you can export the blockchain to a graph format file so you can view it using a graph viewer program.
 
 Follow these instructions:
 1. Generate the .tgf file

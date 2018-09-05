@@ -1,7 +1,7 @@
 This is a simple program that makes it easier to upgrade configuration file. It changes keys but not values. Follow hereby instructions:
 
 ### 1. Upgrade your node
-- Using intalled node: Install and run the latest RSK node  [here](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Bamboo-Mainnet-Beta).
+- Using intalled node: Install and run the latest RSK node  [here](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Orchid-Mainnet-Beta).
 - Using compiled node: Compile RSKJ code. Click [here](https://github.com/rsksmart/rskj/wiki/Compile-and-run-a-RSK-node-locally) for further information.
 
 ### 2. Download migration file

@@ -15,25 +15,23 @@ The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10
 Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA).
 
 ## Direct download
-The RskJ Ubuntu Package for [Bamboo 0.4.4](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
+The RskJ Ubuntu Package for [Orchid 0.5.0](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
 
 If so, you should first install `openjdk-8-jre` or `oracle-java8-installer`.
 
 Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.4.4~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.5.0~yourUbuntuVersionName_amd64.deb
 ```
 
 The packages SHA256 are:
 ```bash
-b4d2f3af77331c855f750b2d56b5d715f0720c29a75a46ac862efcf1c9cf15e7  rskj_0.4.4_trusty_amd64.deb
-667dd5f48dcbd5a997b2161135dba6a051358562da4703b4f78aebc6f0e68abe  rskj_0.4.4_trusty_i386.deb
-e6d1797d2338dd49f6a04d3141a9bb6da89ef6a6ea0b16e894e3055d20e744d4  rskj_0.4.4_xenial_amd64.deb
-3d3ae814d27bf78ea816c2c05b8d27dac3c9f69171119831b539f791886986b7  rskj_0.4.4_xenial_i386.deb
-123be717f33aea7f33c402a99037c821ec12a544a49c141e27b904a597c16fdf  rskj_0.4.4_artful_amd64.deb
-0c715d4b3f561c7c8ccaeeea0483e1ea01d7f442bbfa6150d3ea44466d37e0ec  rskj_0.4.4_artful_i386.deb
-98e0c20e982ef3a1c5fdd48ad771621505797ee36822e925198606e82ac7edb7  rskj_0.4.4_bionic_amd64.deb
-0dc83df1fa39ac086daf5b822ef841f88a780994bfbf09ccb32849e687e17d6a  rskj_0.4.4_bionic_i386.deb
+611e59bab86239518d7422800a6730b3d2cc64b4ce00d72e62728e8a2450794e  rskj_0.5.0_trusty_amd64.deb
+147ed8dacc05ed932011bbfa40324e58babf2a0e59dffe07ba4f559e59d535c8  rskj_0.5.0_trusty_i386.deb
+231692ab723f92e912ec5d08c7229a67efa8a93cd21c37ef0ba92b1fcb246429  rskj_0.5.0_xenial_amd64.deb
+5def0c0ab456d5a9be7dbe262213808f024544b2f04b1d2a802c65bc8ca82bda  rskj_0.5.0_xenial_i386.deb
+48c7993d8d3f8396be54c3572736706a7f6277efe1bf98894b30e7c2165ddd20  rskj_0.5.0_bionic_amd64.deb
+0601a5bbe525448dffc75b723f6f36b665f547b6d81bc62ea5d59402738c1715  rskj_0.5.0_bionic_i386.deb
 ```
 
 

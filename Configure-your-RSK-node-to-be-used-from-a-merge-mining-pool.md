@@ -19,14 +19,14 @@ modules = [
 
 ## Add the miner section
 > Current Testnet minGasPrice value = 0
-> Current MainNet minGasPrice value = 183000000
+> Current MainNet minGasPrice value = 59240000
 
 ```hocon
 # miner options
 miner {
     server.enabled = true
     client.enabled = false
-    minGasPrice = 183000000
+    minGasPrice = 59240000
 
     # this is a hex-encoded, 20-bytes length address where the miner gets the reward
     reward.address = <ENCODED_ADDRESS>
@@ -47,7 +47,7 @@ This configuration is usually used for testing, along with a local wallet hosted
 miner {
     server.enabled = true
     client.enabled = false
-    minGasPrice = 183000000
+    minGasPrice = 59240000
 
     # this is a secret passphrase that is used to derive the address where the miner gets the reward.
     # please note this is stored in a local wallet and not recommended for production.

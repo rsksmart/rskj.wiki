@@ -128,5 +128,5 @@ RSK is currently supporting the following:
 ## RPC PUB SUB methods
 | Method | Supported | Comments |
 | ------ | ------ | ------ |
-| eth_subscribe | PARTIALLY | Only option 'newHeaders' is supported |
+| eth_subscribe | PARTIALLY | Only option "newHeaders" is supported |
 | eth_unsubscribe | YES | |

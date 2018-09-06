@@ -1,4 +1,9 @@
-RSK is currently supporting the following JSON RPC methods
+RSK is currently supporting the following:
+- [JSON RPC methods](#json-rpc-methods)
+- [Management API methods](##management-api-methods)
+- [RPC PUB SUB methods](#rpc-pub-sub-methods)
+
+## JSON RPC methods
 
 | Method | Supported | Comments |
 | ------ | ------ | ------ |
@@ -66,7 +71,7 @@ RSK is currently supporting the following JSON RPC methods
 | shh_getMessages | NO | |
 
 
-RSK is currently supporting the following Management APIs methods
+## Management API methods
 
 | Method | Supported | Comments |
 | ------ | ------ | ------ |
@@ -117,5 +122,11 @@ RSK is currently supporting the following Management APIs methods
 | txpool_content | YES | |
 | txpool_inspect | YES | |
 | txpool_status | YES | |
+
+## RPC PUB SUB methods
+| Method | Supported | Comments |
+| ------ | ------ | ------ |
+| eth_subscribe | PARTIALLY | Only option 'newHeaders' is supported |
+| eth_unsubscribe | YES | |
 
 > Note: request headers must contain the specification of ``` "Content-Type:application/json" ```

@@ -1,6 +1,6 @@
 RSK is currently supporting the following:
 - [JSON RPC methods](#json-rpc-methods)
-- [Management API methods](##management-api-methods)
+- [Management API methods](#management-api-methods)
 - [RPC PUB SUB methods](#rpc-pub-sub-methods)
 
 ## JSON RPC methods

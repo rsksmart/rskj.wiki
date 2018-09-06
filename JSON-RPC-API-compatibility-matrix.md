@@ -3,6 +3,8 @@ RSK is currently supporting the following:
 - [Management API methods](#management-api-methods)
 - [RPC PUB SUB methods](#rpc-pub-sub-methods)
 
+> Note: request headers must contain the specification of ``` "Content-Type:application/json" ```
+
 ## JSON RPC methods
 
 | Method | Supported | Comments |
@@ -128,5 +130,3 @@ RSK is currently supporting the following:
 | ------ | ------ | ------ |
 | eth_subscribe | PARTIALLY | Only option 'newHeaders' is supported |
 | eth_unsubscribe | YES | |
-
-> Note: request headers must contain the specification of ``` "Content-Type:application/json" ```

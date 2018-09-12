@@ -12,7 +12,7 @@ This document explains how to try the 2-way peg mechanism using Ledger.
 
 
 ## From BTC to SBTC
-:exclamation: **Before start:** read [lock requirements](BTC-SBTC-conversion#Locking-from-BTC-to-SBTC)
+:exclamation: **Before start:** read [lock requirements](BTC-SBTC-conversion#locking-from-btc-to-sbtc)
 1. Set a derivation path in the key `derivationPath` in `config.json` file. You should use BTC mainnet/testnet derivation path `44'/0'/0'/0/0`. 
 2. Unlock Ledger and open the **Bitcoin App**.
       
@@ -49,7 +49,7 @@ Derivation Path: 44'/1'/0'/0/0
 
 
 ## From SBTC to BTC
-:exclamation: **Before start:** read [release requirements](BTC-SBTC-conversion#Release-from-BTC-to-SBTC).
+:exclamation: **Before start:** read [release requirements](BTC-SBTC-conversion#releasing-from-sbtc-to-btc).
 1. Set a derivation path in the key `derivationPath` in `./config.json` file. You should use BTC mainnet/testnet derivation path `44'/0'/0'/0/0`. 
 2. Set the correct `chainId` in the `config.json` file. It depends on the network you are going to use (See [EIP-155](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-155.md#list-of-chain-ids)).
 3. Choose the value to send and set it in hexa in `valueToSend` in `config.json` file. 

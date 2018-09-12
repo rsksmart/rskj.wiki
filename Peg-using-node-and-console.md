@@ -12,14 +12,14 @@ This document explains how to try the 2-way peg mechanism using your RSK node an
 
  
 ## From BTC to SBTC
-:exclamation: **Before start:** read [lock requirements](BTC-SBTC-conversion#Locking-from-BTC-to-SBTC)
+:exclamation: **Before start:** read [lock requirements](BTC-SBTC-conversion#locking-from-btc-to-sbtc)
  
  1. With your whitelisted Bitcoin address, send a BTC transaction to the RSK Federation Address. 
  2. Using your preferred BTC block explorer (i.e. [Blocktrail](https://www.blocktrail.com/BTC)) follow your transaction and wait the stipulated time.
  3. Convert the private key to RSK format using [https://utils.rsk.co](https://utils.rsk.co) (this can be run [offline](https://github.com/rsksmart/utils)), and write down your RSK account information.
  2. Then use our [Testnet Explorer](https://explorer.testnet.rsk.co) or [Mainnet Explorer](https://explorer.rsk.co) to see your SBTC balance (remember that RSK addresses must start with `0x`). 
 ## From SBTC to BTC
-:exclamation: **Before start:** read [release requirements](BTC-SBTC-conversion#Release-from-BTC-to-SBTC).
+:exclamation: **Before start:** read [release requirements](BTC-SBTC-conversion#releasing-from-sbtc-to-btc).
 
  1. Add your obtained RSK private key to your RSK node. Replace `RSKConvertedPrivateKey`, `RSKNode` and `RSKNodePort` and run this command:
 ```

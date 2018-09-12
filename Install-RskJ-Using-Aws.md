@@ -6,7 +6,7 @@ If you want to change some configuration, please refer to our [RSK node configur
 ## Install the node using AWS
 These are the steps to run the node:
 
-1. On the Launch with EC2 page, choose the **RSK Orchid TestNet Node**.
+1. On the Launch with EC2 page, choose the **RSK Node Orchid MainNet**.
 2. Select the Region from the drop-down list. The hourly usage charges for your region are shown under Pricing Details.
 3. Click the **Launch with EC2 Console** button for your region.
   The window to select the instance type displays.
@@ -27,7 +27,7 @@ These are the steps to run the node:
     * Select an existing Security Group.
     * Click the **Review and Launch** button.
 
-9. Review the RSK Orchid TestNet Node configuration. Don't forget our [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements). 
+9. Review the RSK Orchid MainNet Node configuration. Don't forget our [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements). 
     * Click **Launch**.
 
 10. When prompted, enter the key pair information. The key pair consists of a public key stored in AWS and your private key used to authenticate access to the instance. Choose one of the following:

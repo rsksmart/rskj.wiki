@@ -11,7 +11,7 @@ This document explains how to try the 2-way peg mechanism using Trezor. You can 
 
 
 ## From BTC to SBTC
-:exclamation: **Before start:** read [lock requirements](BTC-SBTC-conversion#Locking-from-BTC-to-SBTC)
+:exclamation: **Before start:** read [lock requirements](BTC-SBTC-conversion#locking-from-btc-to-sbtc)
 1. Open `trezor-peg.html` in your web browser.
 
 2.  Get your BTC Address clicking "Get BTC Address" button on the left top.
@@ -51,7 +51,7 @@ This document explains how to try the 2-way peg mechanism using Trezor. You can 
 14. Then use our [Testnet Explorer](https://explorer.testnet.rsk.co) or [Mainnet Explorer](https://explorer.rsk.co) to see your SBTC balance.
 
 ## From SBTC to BTC
-:exclamation: **Before start:** read [release requirements](BTC-SBTC-conversion#Release-from-BTC-to-SBTC).
+:exclamation: **Before start:** read [release requirements](BTC-SBTC-conversion#releasing-from-sbtc-to-btc).
 1. Go to "Release process" section at the bottom.
 
 2.  Get RSK Address clicking "Get RSK Address" button on the right top and keep it. Put this value in "From RSK Address" field.

@@ -24,7 +24,6 @@ sudo vi /etc/rsk/logback.xml
 ```
 
 ```bash
-    </appender>
     <logger name="execute" level="INFO"/>
     <logger name="blockvalidator" level="INFO"/>
     <logger name="blocksyncservice" level="TRACE"/>

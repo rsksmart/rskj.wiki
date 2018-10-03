@@ -15,23 +15,23 @@ The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10
 Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA).
 
 ## Direct download
-The RskJ Ubuntu Package for [Orchid 0.5.0](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
+The RskJ Ubuntu Package for [Orchid 0.5.1](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
 
 If so, you should first install `openjdk-8-jre` or `oracle-java8-installer`.
 
 Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.5.0~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.5.1~yourUbuntuVersionName_amd64.deb
 ```
 
 The packages SHA256 are:
 ```bash
-611e59bab86239518d7422800a6730b3d2cc64b4ce00d72e62728e8a2450794e  rskj_0.5.0_trusty_amd64.deb
-147ed8dacc05ed932011bbfa40324e58babf2a0e59dffe07ba4f559e59d535c8  rskj_0.5.0_trusty_i386.deb
-231692ab723f92e912ec5d08c7229a67efa8a93cd21c37ef0ba92b1fcb246429  rskj_0.5.0_xenial_amd64.deb
-5def0c0ab456d5a9be7dbe262213808f024544b2f04b1d2a802c65bc8ca82bda  rskj_0.5.0_xenial_i386.deb
-48c7993d8d3f8396be54c3572736706a7f6277efe1bf98894b30e7c2165ddd20  rskj_0.5.0_bionic_amd64.deb
-0601a5bbe525448dffc75b723f6f36b665f547b6d81bc62ea5d59402738c1715  rskj_0.5.0_bionic_i386.deb
+3d46cbfc616624c99816ad9920e8dd2c5c29cd63fe23c67824e1ca6892de6a94  rskj_0.5.1_trusty_amd64.deb
+ee4499f9567cf5e266bc28b606cb5694b7bcf781214ef679084c9500d40c25a5  rskj_0.5.1_trusty_i386.deb
+b7165cd476a7047b995618125c74dca2221c347ea6fd9f1d91437a46797716f6  rskj_0.5.1_xenial_amd64.deb
+c16333fa44d51c28d81aab2cace00e54d0064b25ac46d1d50fc3219cfced8439  rskj_0.5.1_xenial_i386.deb
+3f650a25dca6c945305874d045ed3e79b4bceaf118dc1e180117dd1f61c355ae  rskj_0.5.1_bionic_amd64.deb
+5f2b2f964ecfa0868248d4337177bdf2cf1b5f176f60244f0d0d60fcb2f8f29d  rskj_0.5.1_bionic_i386.deb
 ```
 
 

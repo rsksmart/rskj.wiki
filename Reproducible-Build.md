@@ -51,9 +51,9 @@ Run build
 ---------
 To run the reproducible build in our reproducible environment you need a fresh cloned [RskJ repository](https://github.com/rsksmart/rskj) placed in the [RskJ wanted version](https://github.com/rsksmart/rskj/releases). 
 
-As an example, to clone tag ORCHID-0.5.0:
+As an example, to clone tag ORCHID-0.5.1:
 ```
-git clone --branch ORCHID-0.5.0 https://github.com/rsksmart/rskj.git
+git clone --branch ORCHID-0.5.1 https://github.com/rsksmart/rskj.git
 ```
 
 Then place on the RskJ repository root directory run:
@@ -78,10 +78,10 @@ After running the build process, a JAR file will be created in ```./rskj-core/bu
 
 You can check the SHA256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-e85a791b70be0986baab8b5dfd1bd6edcdd03b8e5329d668ff71b645ed794fa4  /rskj/rskj-core/build/libs/rskj-core-0.5.0-ORCHID-all.jar
-662d273d8efe400167032d5b0a6517bce83bde0b62f48aab2712a6f0fed7d259  /rskj/rskj-core/build/libs/rskj-core-0.5.0-ORCHID-sources.jar
-f0c83a44c3857daa4d800de0bd15725eb1e6b6df0d0948e9065ed0a6085fe296  /rskj/rskj-core/build/libs/rskj-core-0.5.0-ORCHID.jar
-ba0d0c886e01aff78ebf6fe9e6abdd10a4b63452b9afd811dc310046f1e1a2a4  /rskj/rskj-core/build/libs/rskj-core-0.5.0-ORCHID.pom
+24d021a33d45917826b6d5da84e206368d8ac6de20abc55a89466404155c697d  /rskj/rskj-core/build/libs/rskj-core-0.5.1-ORCHID-all.jar
+f1afcc0a465fb77ab9d11989fdb2594b77252d3700c1c8fb281c6767a54734fa  /rskj/rskj-core/build/libs/rskj-core-0.5.1-ORCHID-sources.jar
+d28fd2e564fcc221e620bf0c290cd46e83125ce4fd03664f4d80dab5dc99da8c  /rskj/rskj-core/build/libs/rskj-core-0.5.1-ORCHID.jar
+6df719ad2d94620d4bc41393b113beefae0a4665aa5291a90034b58627a51f1e  /rskj/rskj-core/build/libs/rskj-core-0.5.1-ORCHID.pom
 
 ```
 

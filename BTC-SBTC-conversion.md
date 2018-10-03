@@ -1,0 +1,1 @@
+This page is **outdated**, please refer [here](https://github.com/rsksmart/rskj/wiki/BTC-RBTC-conversion).

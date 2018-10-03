@@ -29,7 +29,7 @@
 - [RSK Explorer](https://github.com/rsksmart/utilities/tree/master/explorer)
 - [Gas](Gas)
 - [Solidity](Install-Solidity-compiler)
-- [BTC to SBTC and vice versa](BTC-SBTC-conversion)
+- [BTC to RBTC and vice versa](BTC-RBTC-conversion)
 - [Nginx proxy server](Nginx-Proxy-Server-for-JSONRPC-Calls)
 - [JSON-RPC API compatibility matrix](JSON-RPC-API-compatibility-matrix)
 - [RSK with MetaMask](Configure-Metamask-to-connect-with-RSK)

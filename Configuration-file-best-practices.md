@@ -23,7 +23,7 @@ peer.active = []
 - [cors](Configuration-file-reference#cors): if you are going to use a browser app to interact with the node, please configure this option with your domain.
 - [database](Configuration-file-reference#database): configure your path to save the database. Also consider the `reset` option if you want to restart the database when the node is restarted.
 - [scoring](Configuration-file-reference#scoring): can be disabled. It's not important as we have no other peers to connect with.
-- [genesis](Configuration-file-reference#genesis): using **rsk-dev.json** as value, you'll have 10 accounts with SBTC to use. 
+- [genesis](Configuration-file-reference#genesis): using **rsk-dev.json** as value, you'll have 10 accounts with RBTC to use. 
 - [wallet](Configuration-file-reference#wallet): you can use this module to add your own accounts to the node.
  - [miner](Configuration-file-reference#miner): must be enabled. If miner isn't enabled transactions won't be mined and no blocks will be generated. Remember your node is the only one, so it's responsible for mining as well. The `minGasPrice` could be set in 0. Replace `<COINBASE_SECRET>` with a word you decide.
 ```
@@ -51,7 +51,7 @@ The options you should consider in each config file on a private network are:
 - [peer.ip.list](Configuration-file-reference#peer): it should be set in each node config file, listing the `ip:port` of the rest of nodes on the network. 
 - [peer.active](Configuration-file-reference#peer): you should set it in each node config file, listing the `ip:port` of the rest of nodes on the network.
 - [peer.networkId](Configuration-file-reference#peer): choose a random number for the network.
-- [genesis](Configuration-file-reference#genesis): using **rsk-dev.json** as value, you'll have 10 accounts with SBTC to use. 
+- [genesis](Configuration-file-reference#genesis): using **rsk-dev.json** as value, you'll have 10 accounts with RBTC to use. 
 - [cors](Configuration-file-reference#cors): if you are going to use a browser app to interact with the nodes, please configure this option with your domain.
 - [database](Configuration-file-reference#database): configure your path to save the database. Also consider the `reset` option if you want to restart the database when the node is restarted.
 - [wallet](Configuration-file-reference#wallet): you can use this module to add your own accounts to the node.
@@ -68,7 +68,7 @@ miner {
 ```
 
 ### TestNet 
-RSK TestNet is a public network that is used for testing. One of the most important differences with MainNet is that it allows you to send SBTC transactions for testing purpose.
+RSK TestNet is a public network that is used for testing. One of the most important differences with MainNet is that it allows you to send RBTC transactions for testing purpose.
 
  [Here](https://github.com/rsksmart/artifacts/blob/master/rskj-ubuntu-installer/config/testnet.conf) you have an example of TestNet configuration file.
 [Here](https://stats.testnet.rsk.co/) you have the real status of this network.

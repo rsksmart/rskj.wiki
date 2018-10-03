@@ -28,14 +28,14 @@ Mnemonic phrase:
 2. Don't lose the recovery phrase!
 3. Start using your new account!
 
-> Go [here](https://faucet.testnet.rsk.co/) to get some SBTC on TestNet.
+> Go [here](https://faucet.testnet.rsk.co/) to get some RBTC on TestNet.
 
 #### Access existing RSK account
 
 ![view send tab](https://github.com/rsksmart/rskj/wiki/img/mycrypto/viewSend.png)
 
 1. Unlock your account using your favourite method.
-2. Send your SBTC!
+2. Send your RBTC!
 
 #### Interact with tokens
 

@@ -133,7 +133,7 @@ Quite simple, we stored a 32 bytes hash while constructing the contract (during 
 
 
 Every transaction must specify a quantity of "gas" that it is willing to consume (called startgas), and the fee that it is willing to pay per unit gas (gasprice).
- At the start of execution, *startgas x gasprice* SBTC are removed from the transaction sender's account.
+ At the start of execution, *startgas x gasprice* RBTC are removed from the transaction sender's account.
 
 
 ## Step by step example

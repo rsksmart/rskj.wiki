@@ -1,8 +1,8 @@
 ### Summary
 This document explains how to try the 2-way peg mechanism using Ledger. 
 - [General requirements](#general-requirements)
-- [Lock: From BTC to SBTC](#from-btc-to-sbtc)
-- [Release: From SBTC to BTC](#from-sbtc-to-btc)
+- [Lock: From BTC to RBTC](#from-btc-to-rbtc)
+- [Release: From RBTC to BTC](#from-rbtc-to-btc)
 
 ## General Requirements
 * Clone [this project](https://github.com/rsksmart/utilities/tree/master/peg/hw/ledger).
@@ -11,8 +11,8 @@ This document explains how to try the 2-way peg mechanism using Ledger.
 * Set the correct [RSK public node](https://github.com/rsksmart/rskj/wiki/rsk-public-nodes) in the `config.json` file depending on the network you are going to use.
 
 
-## From BTC to SBTC
-:exclamation: **Before start:** read [lock requirements](BTC-SBTC-conversion#locking-from-btc-to-sbtc)
+## From BTC to RBTC
+:exclamation: **Before start:** read [lock requirements](BTC-RBTC-conversion#locking-from-btc-to-rbtc)
 1. Set a derivation path in the key `derivationPath` in `config.json` file. You should use BTC mainnet/testnet derivation path `44'/0'/0'/0/0`. 
 2. Unlock Ledger and open the **Bitcoin App**.
       
@@ -44,16 +44,16 @@ Derivation Path: 44'/1'/0'/0/0
     
 6. Wait the stipulated time.
 
-7. Then use our [Testnet Explorer](https://explorer.testnet.rsk.co) or [Mainnet Explorer](https://explorer.rsk.co) to see your SBTC balance.
+7. Then use our [Testnet Explorer](https://explorer.testnet.rsk.co) or [Mainnet Explorer](https://explorer.rsk.co) to see your RBTC balance.
 
 
 
-## From SBTC to BTC
-:exclamation: **Before start:** read [release requirements](BTC-SBTC-conversion#releasing-from-sbtc-to-btc).
+## From RBTC to BTC
+:exclamation: **Before start:** read [release requirements](BTC-RBTC-conversion#releasing-from-rbtc-to-btc).
 1. Set a derivation path in the key `derivationPath` in `./config.json` file. You should use BTC mainnet/testnet derivation path `44'/0'/0'/0/0`. 
 2. Set the correct `chainId` in the `config.json` file. It depends on the network you are going to use (See [EIP-155](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-155.md#list-of-chain-ids)).
 3. Choose the value to send and set it in hexa in `valueToSend` in `config.json` file. 
-*The minimum amount to send is 0.005 SBTC for Testnet and 0.008 SBTC for Mainnet*
+*The minimum amount to send is 0.005 RBTC for Testnet and 0.008 RBTC for Mainnet*
 5. Unlock Ledger and open **RSK App**.
 6. Exec `node ./to-btc.js`. Here is an output example:
     ```

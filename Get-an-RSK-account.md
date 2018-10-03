@@ -15,7 +15,7 @@ To do so you need to install MyCrypto desktop:
 2. Click _Create new wallet_ tab
 3. Select _Create New Wallet_ option
 4. Choose between keystore file or mnemonic phrase
-5. Ready! Use your wallet to send SBTC!
+5. Ready! Use your wallet to send RBTC!
 
 Important: generated keystore file or mnemonic phrase is network agnostic, but the address displayed on the paper wallet is not. To get the right RSK address select the RSK MainNet or TestNet network.
 

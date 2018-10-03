@@ -24,4 +24,4 @@ Keep in mind that whitelisting in TestNet is just for testing purpose. If you on
 
 
 ## What's next?
-Once you are approved, you can proceed to convert your BTC to SBTC by following [this](BTC-SBTC-conversion) guide.
+Once you are approved, you can proceed to convert your BTC to RBTC by following [this](BTC-RBTC-conversion) guide.

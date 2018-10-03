@@ -5,7 +5,7 @@ Please follow the links below to get started with RSK:
 - [Install RSKj](Install-RskJ-and-join-the-RSK-Orchid-Mainnet-Beta) 
 - [Compile and run an RSKj node locally](Compile-and-run-a-RSK-node-locally) 
 - [Getting started with smart contracts development](Starting-with-RSK-Smart) 
-- [Conversion BTC to SBTC and vice versa](BTC-SBTC-conversion)
+- [Conversion BTC to RBTC and vice versa](BTC-RBTC-conversion)
 - [Switching networks (MainNet, TestNet, RegTest)](Switching-networks)
 - [Configure your RSK node to be used from a merge-mining pool](Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool)
 - [Whitelisting in RSK](Whitelisting-in-RSK)

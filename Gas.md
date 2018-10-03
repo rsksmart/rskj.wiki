@@ -1,5 +1,5 @@
 Gas is the internal pricing for running a transaction or contract.
-When you send tokens, interact with a contract, send SBTC or do anything else on the blockchain, you must **pay for that computation**. That payment is calculated in **Gas** and gas in RSK is paid in SBTC.
+When you send tokens, interact with a contract, send RBTC or do anything else on the blockchain, you must **pay for that computation**. That payment is calculated in **Gas** and gas in RSK is paid in RBTC.
 
 - [What is gas?](#what-is-gas)
 - [How do I choose an appropriate gas price and limit?](#how-do-i-choose-an-appropriate-gas-price-and-limit)
@@ -13,7 +13,7 @@ There are four important concepts:
 - **Gas price**: the cost of the operation.
 - **Gas limit**: the maximum gas the operation can afford. It's an upper limit the user sets to prevent losing gas.
 - **Total gas**: (or gas used) the gas the operation consumed.
-- **Gas is paid in SBTC**.
+- **Gas is paid in RBTC**.
 
 Let's start with a simple analogy: a car. 
 To drive a car you need gas. Gas price is the money you pay for each gallon. Gas limit is the max amount of gas you accept to consume, the gas you _charge_. The total gas is the amount you've spent at the end of the trip. 

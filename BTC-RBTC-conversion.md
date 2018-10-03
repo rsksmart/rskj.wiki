@@ -1,14 +1,14 @@
 ### Summary
 This document describes the **2-way peg** mechanism. 
-This is for converting BTC to SBTC to use within the RSK Blockchain (we called it '**lock**') or for transferring your SBTC balance back to the BTC network (we called it '**release**').
+This is for converting BTC to RBTC to use within the RSK Blockchain (we called it '**lock**') or for transferring your RBTC balance back to the BTC network (we called it '**release**').
 
 Read about:
-- [Lock requirements](#locking-from-btc-to-sbtc)
-- [Release requirements](#releasing-from-sbtc-to-btc)
+- [Lock requirements](#locking-from-btc-to-rbtc)
+- [Release requirements](#releasing-from-rbtc-to-btc)
 - [Step by step instructions](#step-by-step-instructions)
 
 
-## Locking: from BTC to SBTC
+## Locking: from BTC to RBTC
 The lock process consists on sending an amount from your BTC account to RSK Federation. It would take a time and then you will see the amount you send in an RSK account.
 
 ### Requirements 
@@ -21,9 +21,9 @@ You must consider the following requirements:
 - #### To address
     - Get it by using  [MyCrypto](https://mycrypto.com/contracts/interact) (select the RSK network, the Bridge contract is one of the existing contracts) or invoking `getFederationAddress` method of the Bridge contract at address: `0x0000000000000000000000000000000001000006` (for testnet or mainnet.
 - #### Confirmation time
-    - You have to wait a minimum of 100 confirmations + a minimum of 5 minutes for checking your SBTC balance
+    - You have to wait a minimum of 100 confirmations + a minimum of 5 minutes for checking your RBTC balance
 
-## Releasing: from SBTC to BTC
+## Releasing: from RBTC to BTC
 The release process consists on sending an amount from your RSK account to the Bridge contract. It would take a time and then you will see the amount you send in your BTC account.
 
 ### Requirements 
@@ -31,7 +31,7 @@ You must consider the following requirements:
 - #### From address
     - It's the RSK address where you've the funds.
 - #### Amount
-    - The minimum amount to release is **0.005 SBTC** for Testnet and **0.008 SBTC** for Mainnet.
+    - The minimum amount to release is **0.005 RBTC** for Testnet and **0.008 RBTC** for Mainnet.
 - #### To address
     - It's the Bridge contract address: `0x0000000000000000000000000000000001000006` (for testnet or mainnet.
 - #### Confirmation time

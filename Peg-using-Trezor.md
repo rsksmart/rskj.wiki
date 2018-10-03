@@ -1,8 +1,8 @@
 ### Summary
 This document explains how to try the 2-way peg mechanism using Trezor. You can use 2-way peg in both Testnet and Mainnet. 
 - [General requirements](#general-requirements)
-- [Lock: From BTC to SBTC](#from-btc-to-sbtc)
-- [Release: From SBTC to BTC](#from-sbtc-to-btc)
+- [Lock: From BTC to RBTC](#from-btc-to-rbtc)
+- [Release: From RBTC to BTC](#from-rbtc-to-btc)
 
 ## General Requirements
 * Clone [this project](/utilities/peg/hw/trezor).
@@ -10,8 +10,8 @@ This document explains how to try the 2-way peg mechanism using Trezor. You can 
 * We recommend you to have [Trezor Bridge](https://wallet.trezor.io/#/bridge/) installed and review this [Developers Guide](https://wiki.trezor.io/Developers_guide).
 
 
-## From BTC to SBTC
-:exclamation: **Before start:** read [lock requirements](BTC-SBTC-conversion#locking-from-btc-to-sbtc)
+## From BTC to RBTC
+:exclamation: **Before start:** read [lock requirements](BTC-RBTC-conversion#locking-from-btc-to-rbtc)
 1. Open `trezor-peg.html` in your web browser.
 
 2.  Get your BTC Address clicking "Get BTC Address" button on the left top.
@@ -48,10 +48,10 @@ This document explains how to try the 2-way peg mechanism using Trezor. You can 
 
 13. Wait the stipulated time.
 
-14. Then use our [Testnet Explorer](https://explorer.testnet.rsk.co) or [Mainnet Explorer](https://explorer.rsk.co) to see your SBTC balance.
+14. Then use our [Testnet Explorer](https://explorer.testnet.rsk.co) or [Mainnet Explorer](https://explorer.rsk.co) to see your RBTC balance.
 
-## From SBTC to BTC
-:exclamation: **Before start:** read [release requirements](BTC-SBTC-conversion#releasing-from-sbtc-to-btc).
+## From RBTC to BTC
+:exclamation: **Before start:** read [release requirements](BTC-RBTC-conversion#releasing-from-rbtc-to-btc).
 1. Go to "Release process" section at the bottom.
 
 2.  Get RSK Address clicking "Get RSK Address" button on the right top and keep it. Put this value in "From RSK Address" field.

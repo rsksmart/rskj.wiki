@@ -14,7 +14,7 @@ Solution submitted to RSK allows the node to build a SPV proof. If the proof is 
 
 You can see RSK network hashing power in our [Stats Website](https://stats.rsk.co).
 
-## Implementation details
+## Implementation details for mining software pools
 
 RSK node provides a dedicated [Mining JSON-RPC API](https://github.com/rsksmart/rskj/wiki/JSON-RPC-API) that is exposed for interaction with mining pools.
 Methods from that API will be referenced in the next sections of this document.

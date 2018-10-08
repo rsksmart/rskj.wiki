@@ -10,6 +10,10 @@ Everytime miners find a solution, it is compared to both networks difficulties (
 
 Solution submitted to RSK allows the node to build a SPV proof. If the proof is valid, it is included as part of the block that will be sent to the network.
 
+## What's the current RSK network hashing power?
+
+You can see RSK network hashing power in our [Stats Website](https://stats.rsk.co).
+
 ## Implementation details
 
 RSK node provides a dedicated [Mining JSON-RPC API](https://github.com/rsksmart/rskj/wiki/JSON-RPC-API) that is exposed for interaction with mining pools.

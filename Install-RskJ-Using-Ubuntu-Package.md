@@ -15,23 +15,23 @@ The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10
 Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA).
 
 ## Direct download
-The RskJ Ubuntu Package for [Orchid 0.5.1](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
+The RskJ Ubuntu Package for [Orchid 0.5.2](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages). 
 
 If so, you should first install `openjdk-8-jre` or `oracle-java8-installer`.
 
 Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_0.5.1~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_0.5.2~yourUbuntuVersionName_amd64.deb
 ```
 
 The packages SHA256 are:
 ```bash
-3d46cbfc616624c99816ad9920e8dd2c5c29cd63fe23c67824e1ca6892de6a94  rskj_0.5.1_trusty_amd64.deb
-ee4499f9567cf5e266bc28b606cb5694b7bcf781214ef679084c9500d40c25a5  rskj_0.5.1_trusty_i386.deb
-b7165cd476a7047b995618125c74dca2221c347ea6fd9f1d91437a46797716f6  rskj_0.5.1_xenial_amd64.deb
-c16333fa44d51c28d81aab2cace00e54d0064b25ac46d1d50fc3219cfced8439  rskj_0.5.1_xenial_i386.deb
-3f650a25dca6c945305874d045ed3e79b4bceaf118dc1e180117dd1f61c355ae  rskj_0.5.1_bionic_amd64.deb
-5f2b2f964ecfa0868248d4337177bdf2cf1b5f176f60244f0d0d60fcb2f8f29d  rskj_0.5.1_bionic_i386.deb
+771c0a31a7a87474558271fb24cc4a45dcd7dfdfe93c53ee7be6209a358a1ea6  rskj_0.5.2_bionic_amd64.deb
+c141ba55bdc8e5f14ab2af7a8398d904f9562154962f82a4debb229d61d57ce3  rskj_0.5.2_bionic_i386.deb
+32beb982a1adf40e437860491aed816e5565c6005d5ca23dace2763beec80161  rskj_0.5.2_trusty_amd64.deb
+7bed82539a95ebb96ae6bcfb8325bb273d8d20917f010acc125610d5201f4afb  rskj_0.5.2_trusty_i386.deb
+ea6121de4c8338c3272e4778bf1be521cce5327668f37d66de8d29548fbff5d2  rskj_0.5.2_xenial_amd64.deb
+6170bdf38fbd138b4ec784840b20db4ed095dea9504845c860f12c27ae494587  rskj_0.5.2_xenial_i386.deb
 ```
 
 

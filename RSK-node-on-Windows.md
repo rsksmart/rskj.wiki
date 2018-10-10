@@ -31,7 +31,7 @@ Run these commands on Git command line:
 ```
 git clone --recursive https://github.com/rsksmart/rskj.git
 cd rskj
-git checkout tags/ORCHID-0.5.1 -b master
+git checkout tags/ORCHID-0.5.2 -b master
 ```
 *Note:* it is better to download the code into a short path, like `C:/RskjCode`. 
 

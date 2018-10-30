@@ -2,7 +2,7 @@ Starting on [RSK ORCHID v0.5.2](https://github.com/rsksmart/rskj/releases/tag/OR
 
 Follow these instructions:
 1. Generate the .tgf file
-    - Run `curl -s -X POST -H "Content-Type: text/plain" -d '{"jsonrpc":"2.0","method":"ext_dumpBlockchain", "params": [50, false],  "id":"curldump"}' http://rskjnodeUrl:4444`
+    - Run `curl -s -X POST -H "Content-Type: application/json" -d '{"jsonrpc":"2.0","method":"ext_dumpBlockchain", "params": [50, false],  "id":"curldump"}' http://rskjnodeUrl:4444`
     - The first parameter is the number of blocks to go back from the best block.
     - The second parameter is whether to include links to uncle nodes (The recommended value for this parameter is false, because otherwise the graph may be too complicated to understand).
     - A file will be generated in the computer where rskj node is running: `user.dir/rskblockchain.tgf`.

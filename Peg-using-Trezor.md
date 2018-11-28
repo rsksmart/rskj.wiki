@@ -5,7 +5,7 @@ This document explains how to try the 2-way peg mechanism using Trezor. You can 
 - [Release: From RBTC to BTC](#from-rbtc-to-btc)
 
 ## General Requirements
-* Clone [this project](/utilities/peg/hw/trezor).
+* Clone [this project](https://github.com/rsksmart/utilities/tree/master/peg/hw/trezor).
 * You need a [Trezor](https://trezor.io/).
 * We recommend you to have [Trezor Bridge](https://wallet.trezor.io/#/bridge/) installed and review this [Developers Guide](https://wiki.trezor.io/Developers_guide).
 

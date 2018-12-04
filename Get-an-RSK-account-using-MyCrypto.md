@@ -55,7 +55,11 @@ These are the steps to create a 'paper wallet'. First of all you need to install
 
 * Open MyCrypto desktop app
 * Select RSK Network (Mainnet or Testnet) in the left side menu
-![select rsk network](/img/mycrypto/rskNetwork.png)
+
+<p align="center">
+  <img src="img/mycrypto/rskNetworkDesktop.png"/>
+</p>
+
 * Click **Create new wallet** tab
 * Select **Create New Wallet** option
 * Choose between **keystore file** or **mnemonic phrase**

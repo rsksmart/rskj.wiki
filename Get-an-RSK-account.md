@@ -1,27 +1,9 @@
 In this article there are explained some ways to get an RSK address:
-* [Using MyCrypto](#using-mycrypto)
+* [Using MyCrypto](Get-an-RSK-account-using-MyCrypto)
 * [Using Jaxx](#using-jaxx)
 * [Using RPC](#using-rpc) **(only for testing purposes)**
 
 After getting your account maybe you want to [add it to your node](Adding-your-wallets-or-accounts-to-the-node) **for testing purposes**.
-
-## Using MyCrypto
-[MyCrypto](https://mycrypto.com) is a multi-network wallet that provides many features to manage your accounts.
-
-These are the steps to create a 'paper wallet'. 
-To do so you need to install MyCrypto desktop:
-
-1. Open MyCrypto desktop app
-2. Click _Create new wallet_ tab
-3. Select _Create New Wallet_ option
-4. Choose between keystore file or mnemonic phrase
-5. Ready! Use your wallet to send RBTC!
-
-Important: generated keystore file or mnemonic phrase is network agnostic, but the address displayed on the paper wallet is not. To get the right RSK address select the RSK MainNet or TestNet network.
-
-> Paper wallet address generated from keystore is wrongly checksummed. 
-
-More information about **MyCrypto & RSK** [here](RSK-with-MyCrypto).
 
 ## Using Jaxx
 [Jaxx](https://jaxx.io/) is a wallet that supports RSK and many other cryptocurrencies. 

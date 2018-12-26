@@ -1,0 +1,52 @@
+# Software wallets
+
+## Jaxx
+
+[![Jaxx](img/wallets/jaxx.svg)](https://jaxx.io)
+
+- [Download](https://jaxx.io/downloads.html)
+- Mainnet & Testnet integration
+
+
+## iBitcome
+
+[![MyCrypto](img/wallets/ibitcome.png)](https://www.ibitcome.com/)
+
+- [Download](https://www.ibitcome.com/)
+- Mainnet integration
+
+
+## MyCrypto
+
+[![MyCrypto](img/wallets/my-crypto.svg)](https://mycrypto.com/)
+
+- [Download](https://download.mycrypto.com/)
+- [How to install](./RSK-with-MyCrypto)
+- Mainnet & Testnet integration
+
+
+## Metamask
+
+[![Metamask](img/wallets/metamask.svg)](https://metamask.io/)
+
+- [Download](https://metamask.io/)
+- [How to install](./Configure-Metamask-to-connect-with-RSK)
+- Mainnet & Testnet integration
+
+# Hardware wallets
+
+
+## Ledger
+
+[![Ledger](img/wallets/ledger.png)](https://www.ledger.com/)
+
+- [Download/Buy](https://www.ledger.com/)
+- Mainnet integration
+
+
+## Trezor
+
+[![Trezor](img/wallets/trezor.png)](https://trezor.io/)
+
+- [Download/Buy](https://trezor.io/)
+- Mainnet integration

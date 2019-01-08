@@ -50,3 +50,11 @@
 
 - [Download/Buy](https://trezor.io/)
 - Mainnet integration
+
+
+## D'CENT
+
+[![D'CENT](img/wallets/dcent.png)](https://idcent.io/)
+
+- [Download/Buy](https://idcent.io/)
+- Mainnet & Testnet integration

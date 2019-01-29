@@ -41,6 +41,7 @@
 [![Ledger](img/wallets/ledger.png)](https://www.ledger.com/)
 
 - [Download/Buy](https://www.ledger.com/)
+- [How to install](./Ledger-RSK-App)
 - Mainnet integration
 
 

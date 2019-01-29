@@ -10,7 +10,7 @@
 
 ## iBitcome
 
-[![MyCrypto](img/wallets/ibitcome.png)](https://www.ibitcome.com/)
+[![iBitcome](img/wallets/ibitcome.png)](https://www.ibitcome.com/)
 
 - [Download](https://www.ibitcome.com/)
 - Mainnet integration
@@ -22,6 +22,7 @@
 
 - [Download](https://download.mycrypto.com/)
 - [How to install](./RSK-with-MyCrypto)
+- [How to get an account](./Get-an-RSK-account-using-MyCrypto)
 - Mainnet & Testnet integration
 
 

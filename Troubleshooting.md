@@ -8,6 +8,7 @@ If what you need is not in this section, **please contact us** without hesitatio
 - ['Plugin with id 'witness' not found'](#plugin-with-id-witness-not-found)
 - ['Truffle doesn't seem to work connected to RSK'](#truffle-doesnt-seem-to-work-connected-to-rsk)
 - ['The node takes up too much space'](#the-node-takes-up-too-much-space)
+- [Can't get public IP](#cant-get-public-ip)
 
 ## Sections
 ### Discovery can't be started
@@ -93,3 +94,12 @@ prune {
     }
 }
 ```
+
+### 'Can't get public IP'
+
+If you get the error:
+`Can't get public IP` when you're trying to run your rskj node, the reason is that rskj uses Amazon Check IP service to set the [`public.ip` parameter](https://github.com/rsksmart/rskj/wiki/Configuration-file-reference#publicip).
+
+To solve it, you need to change the `public.ip` key in config file with your IP address (if you don't know your IP, use a service as https://www.whatismyip.com/es/ to get it). 
+
+If you don't know how to change node's config file, read [this page](https://github.com/rsksmart/rskj/wiki/RSK-node-configuration).

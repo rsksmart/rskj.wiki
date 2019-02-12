@@ -13,4 +13,4 @@ Metamask is ready to use with RSK!
 
 > Important: 
 > - Currency will still show ETH. They are RBTC actually.
-> - CORS must be enabled. It can be full enabled using '\*'.
+> - CORS must be enabled. It can be full enabled using '\*'. Please review the [Configuration file reference](https://https://github.com/rsksmart/rskj/wiki/Configuration-file-reference#rpc)

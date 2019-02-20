@@ -8,7 +8,7 @@ Everytime miners find a solution, it is compared to both networks difficulties (
 - Solution does not satisfies Bitcoin network difficulty but does satisfy RSK network difficulty. As a consequence, solution will be submitted to RSK network and not to Bitcoin network.
 - Solution only satisfies pool difficulty (which is many times lower than Bitcoin or RSK network difficulty) and it is not submitted to any network.
 
-Solution submitted to RSK allows the node to build a SPV proof. If the proof is valid, it is included as part of the block that will be sent to the network.
+Solution submitted to RSK allows the node to build an SPV proof. If the proof is valid, it is included as part of the block that will be sent to the network.
 
 ## What's the current RSK network hashing power?
 

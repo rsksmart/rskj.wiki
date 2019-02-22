@@ -12,7 +12,7 @@ Solution submitted to RSK allows the node to build an SPV proof. If the proof is
 
 ## What are the benefits?
 
-Miners earns a high percentage of transaction fees from the RSK block they mine. This mining process is done with the same hashing power used in Bitcoin mining and has no additional cost or impact.
+Miners earn a high percentage of transaction fees from the RSK block they mine. This mining process is done with the same hashing power used in Bitcoin mining and has no additional cost or impact.
 
 ## What's the current RSK network hashing power?
 

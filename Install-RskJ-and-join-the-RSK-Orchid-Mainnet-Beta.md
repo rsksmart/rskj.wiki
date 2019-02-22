@@ -10,6 +10,10 @@ There are some ways to install and run the RSK node:
 
  * [Using Azure](install-rskj-using-azure)
 
+ * Using other Unix distributions
+
+     * [CentOS](install-rskj-in-centos)
+
 ## Requirements to run the node
 See the [recommended minimum requirements](https://github.com/rsksmart/rskj/wiki/Node-Minimum-Requirements).
 

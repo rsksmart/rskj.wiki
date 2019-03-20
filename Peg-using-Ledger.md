@@ -9,6 +9,7 @@ This document explains how to try the 2-way peg mechanism using Ledger.
 * You need a [Ledger](https://www.ledger.com/) with Bitcoin and RSK Apps installed. We recommend you to have [Ledger Live](https://www.ledger.com/pages/ledger-live) and review this tutorial [Use the Manager](https://support.ledgerwallet.com/hc/en-us/articles/360006523674-Use-the-Manager).
 * You need to have [Electrum](https://electrum.org/). Install it and [configure it to be used with Ledger](https://support.ledgerwallet.com/hc/en-us/articles/115005161925-Set-up-and-use-Electrum).
 * Set the correct [RSK public node](https://github.com/rsksmart/rskj/wiki/rsk-public-nodes) in the `config.json` file depending on the network you are going to use.
+* Use Ledger firmware less than `1.5.5`
 
 
 ## From BTC to RBTC

@@ -1,4 +1,4 @@
-It will be explained how the processing of sending funs to RSK is by an example.
+It will be explained how the processing of sending funds to RSK is by an example.
 
 ![](https://github.com/rsksmart/rskj/wiki/img/Peg.png)
 

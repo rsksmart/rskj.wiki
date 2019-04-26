@@ -38,50 +38,55 @@ RUN apt-get update -y && \
     rm -rf /var/lib/apt/lists/* && \
     apt-get autoremove -y && \
     apt-get clean
+
+RUN gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 1A92D8942171AFA951A857365DECF4415E3B8FA4
+RUN gpg --finger 1A92D8942171AFA951A857365DECF4415E3B8FA4
+
+RUN git clone --single-branch --depth 1 --branch ORCHID-0.6.2 https://github.com/rsksmart/rskj.git /code/rskj
+
+WORKDIR /code/rskj
+
+RUN gpg --verify SHA256SUMS.asc
+RUN sha256sum --check SHA256SUMS.asc
+RUN ./configure.sh
+RUN ./gradlew clean build -x test
 ```
 
 If you are not familiar with Docker or the ```Dockerfile``` format: what this does is use the Ubuntu 16.04 base image and install ```git```, ```curl```, ```gnupg-curl``` and ```openjdk-8-jdk```, required for building RSK node. You will notice that ```openjdk-8-jdk``` has a fixed version numbers in order to avoid problems caused by newer packages upstream.
 
-The next step is to create an actual image from this ```Dockerfile``` running the following command:
-```bash
-sudo docker build -t buildmachine . 
-```
 
 Run build
 ---------
-To run the reproducible build in our reproducible environment you need a fresh cloned [RskJ repository](https://github.com/rsksmart/rskj) placed in the [RskJ wanted version](https://github.com/rsksmart/rskj/releases). 
 
-As an example, to clone tag ORCHID-0.6.1:
-```
-git clone --branch ORCHID-0.6.1 https://github.com/rsksmart/rskj.git
-```
-
-Then place on the RskJ repository root directory run:
+To create a reproducible build, run:
 
 ```bash
-sudo docker run -v $(pwd):/rskj -w /rskj buildmachine:latest sh -c 'gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 5DECF4415E3B8FA4 && gpg --finger 5DECF4415E3B8FA4 && gpg --verify SHA256SUMS.asc && sha256sum --check SHA256SUMS.asc && ./configure.sh && ./gradlew clean build -x test && sha256sum /rskj/rskj-core/build/libs/*'
+sudo docker build -t rskj-orchid-0.6.2-reproducible .
 ```
-> Note: if you are using Windows, replace `$(pwd) ` with ``/`pwd` ``.
 
 This may take several minutes to complete. What is done is:
 - Place in the RskJ repository root because we need Gradle and the project.
-- ```-v $(pwd):/rskj``` mount our current directory to the ```/rskj``` directory in the container.
-- ```-w /rskj``` sets ```/rskj``` as the working directory in the container.
-- ```buildmachine:latest``` means that we use the lastest version with the tag buildmachine.
 - Runs the [secure chain verification process](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 - Compile a reproducible RskJ node.
 - `/gradlew clean build -x test` builds without running tests.
 
+
+To obtain SHA-256 checksums, run the following command:
+
+```bash
+sudo docker run --rm rskj-orchid-0.6.2-reproducible sha256sum /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID-all.jar /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID-sources.jar /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID.jar /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID.pom
+```
+
 Check Results
 -------------
-After running the build process, a JAR file will be created in ```./rskj-core/build/libs/```
+After running the build process, a JAR file will be created in ```/code/rskj-core/build/libs/```, into the docker container.
 
 You can check the SHA256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-7b218742eabe2b477c5d0328d78983015f782f8023db12f1e3d1ec90e9db7927  /rskj/rskj-core/build/libs/rskj-core-0.6.1-ORCHID-all.jar
-809471ea516437c44e8f7d59e331488b91251ebbab4869bd8c51ed1c482f1cab  /rskj/rskj-core/build/libs/rskj-core-0.6.1-ORCHID-sources.jar
-acf2733fbd24cd4145c838f66bc14102d77d825f23cebd45c2a29be7c6cd94b7  /rskj/rskj-core/build/libs/rskj-core-0.6.1-ORCHID.jar
-26957e775e935d808e01e99db2af5e509ef5a41ee052e14dc95bf71c0a24e870  /rskj/rskj-core/build/libs/rskj-core-0.6.1-ORCHID.pom
+90d8c45a044fd505b8c551b74376adb102b4bbd50f5e529337b71218198a535b  /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID-all.jar
+b6240946b1603c37bfc5b0826cd2393d941acf7a23fb1c57d618db5e49f211c2  /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID-sources.jar
+0d67d6e8b04676a260e5b1e3fc774bef2fe751270d4f552d643fe67d7c5e1340  /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID.jar
+7477060f0728a74a01024cb591dd8eb4baa35662a56700fbfe6b6ed4d4df3d9b  /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID.pom
 ```
 
 For SHA256 sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).

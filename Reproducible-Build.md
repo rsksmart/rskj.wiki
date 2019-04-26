@@ -68,7 +68,7 @@ This may take several minutes to complete. What is done is:
 - Place in the RskJ repository root because we need Gradle and the project.
 - Runs the [secure chain verification process](https://github.com/rsksmart/rskj/wiki/Ensure-security-chain-of-RskJ-source-code).
 - Compile a reproducible RskJ node.
-- `/gradlew clean build -x test` builds without running tests.
+- `./gradlew clean build -x test` builds without running tests.
 
 
 To obtain SHA-256 checksums, run the following command:

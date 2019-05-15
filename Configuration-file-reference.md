@@ -118,7 +118,7 @@ Describes the configuration for the RPC protocol.
         * `rpc.providers.web.http.enabled = [true/false]` enables this web provider. Default value is `true`. 
         * `rpc.providers.web.http.port = port` is the HTTP-RPC server listening port. By default RSK uses `4444`.
         * `rpc.providers.web.http.bind_address = address` is the HTTP-RPC server listening interface. By default RSK uses `localhost`.
-        * `rpc.providers.web.http.hosts = []` is the list of node's domain names or IPs.
+        * `rpc.providers.web.http.hosts = []` is the list of node's domain names or IPs. Check [restrictions on valid host names](https://en.wikipedia.org/wiki/Hostname#Restrictions_on_valid_host_names).
     * `rpc.providers.web.ws` defines web sockets configuration:
         * `rpc.providers.web.ws.enabled = [true/false]` enables this web provider. Default value is `true`. 
         * `rpc.providers.web.ws.port = port` is the WS-RPC server listening port. By default RSK uses `4445`.

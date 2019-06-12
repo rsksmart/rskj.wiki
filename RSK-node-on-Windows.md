@@ -92,10 +92,10 @@ And yes! Congratulations! Now you're running a local RSK node :)
 You're joined to MainNet by default. 
 
 If you want to switch the network, add:
-- For TestNet: `-Dblockchain.config.name=testnet`
-- For RegTest: `-Dblockchain.config.name=regtest`
+- For TestNet: `--testnet`
+- For RegTest: `--regtest`
 
-Inside the field `VM options` in your run configuration.
+Inside the field `Program Arguments` in your run configuration.
 
 ## Any problems?
 We hope our [Troubleshooting section](Troubleshooting) can help you!

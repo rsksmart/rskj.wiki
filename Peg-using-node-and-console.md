@@ -8,7 +8,7 @@ This document explains how to try the 2-way peg mechanism using your RSK node an
 ## General Requirements
 - You need to be in full control of your BTC private key.
  - You need a BTC Wallet properly configured using the previously mentioned private key.
- - _[Only for release process]_ You need an RSK node up and running, with the RPC interface enabled with the personal and eth modules enabled ([how do I run an RSK Node?](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Orchid-Mainnet-Beta)).
+ - _[Only for release process]_ You need an RSK node up and running, with the RPC interface enabled with the personal and eth modules enabled ([how do I run an RSK Node?](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Wasabi-Mainnet)).
 
  
 ## From BTC to RBTC

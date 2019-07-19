@@ -12,7 +12,7 @@ To run the node:
 $ java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.Start 
 ```
 
-Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.6.2-ORCHID-all.jar`
+Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-1.0.0-WASABI-all.jar`
 
 ## Check everything's working with an RPC call
 
@@ -32,7 +32,7 @@ If you want to change the network use these commands:
 - TestNet: `java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.Start --testnet`
 - RegTest: `java -cp <PATH-TO-THE-RSKJ-FATJAR> co.rsk.Start --regtest`
 
-Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-0.6.2-ORCHID-all.jar`
+Replace `<PATH-TO-THE-RSKJ-FATJAR>` with your path to the jar file. As an example: `C:/RskjCode/rskj-core-1.0.0-WASABI-all.jar`
 
 If you want to change some configuration, please refer to our [RSK node configuration section](RSK-node-configuration).
 

@@ -42,7 +42,7 @@ RUN apt-get update -y && \
 RUN gpg --keyserver https://secchannel.rsk.co/release.asc --recv-keys 1A92D8942171AFA951A857365DECF4415E3B8FA4
 RUN gpg --finger 1A92D8942171AFA951A857365DECF4415E3B8FA4
 
-RUN git clone --single-branch --depth 1 --branch ORCHID-0.6.2 https://github.com/rsksmart/rskj.git /code/rskj
+RUN git clone --single-branch --depth 1 --branch WASABI-1.0.0 https://github.com/rsksmart/rskj.git /code/rskj
 
 WORKDIR /code/rskj
 
@@ -61,7 +61,7 @@ Run build
 To create a reproducible build, run:
 
 ```bash
-sudo docker build -t rskj-orchid-0.6.2-reproducible .
+sudo docker build -t rskj-wasabi-1.0.0-reproducible .
 ```
 
 This may take several minutes to complete. What is done is:
@@ -74,7 +74,7 @@ This may take several minutes to complete. What is done is:
 To obtain SHA-256 checksums, run the following command:
 
 ```bash
-sudo docker run --rm rskj-orchid-0.6.2-reproducible sha256sum /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID-all.jar /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID-sources.jar /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID.jar /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID.pom
+sudo docker run --rm rskj-wasabi-1.0.0-reproducible sha256sum /code/rskj/rskj-core/build/libs/rskj-core-1.0.0-WASABI-all.jar /code/rskj/rskj-core/build/libs/rskj-core-1.0.0-WASABI-sources.jar /code/rskj/rskj-core/build/libs/rskj-core-1.0.0-WASABI.jar /code/rskj/rskj-core/build/libs/rskj-core-1.0.0-WASABI.pom
 ```
 
 Check Results
@@ -83,10 +83,10 @@ After running the build process, a JAR file will be created in ```/code/rskj-cor
 
 You can check the SHA256 sum of the result file and compare it to the one published by RSK for that version.
 ```bash
-90d8c45a044fd505b8c551b74376adb102b4bbd50f5e529337b71218198a535b  /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID-all.jar
-b6240946b1603c37bfc5b0826cd2393d941acf7a23fb1c57d618db5e49f211c2  /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID-sources.jar
-0d67d6e8b04676a260e5b1e3fc774bef2fe751270d4f552d643fe67d7c5e1340  /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID.jar
-7477060f0728a74a01024cb591dd8eb4baa35662a56700fbfe6b6ed4d4df3d9b  /code/rskj/rskj-core/build/libs/rskj-core-0.6.2-ORCHID.pom
+f67d4da176110b0b06e0684ecc5a341db189d17885c31ad8c0fe14992ab4f2f8  /code/rskj/rskj-core/build/libs/rskj-core-1.0.0-WASABI-all.jar
+4b42b32ffc634f137c6b128dda38ff98496cb0ff64234345589c2d95e1c75dd4  /code/rskj/rskj-core/build/libs/rskj-core-1.0.0-WASABI-sources.jar
+3937678757cff7cc708487a011971c510a2adb98d80d254ff4dafb0a9bd4fcac  /code/rskj/rskj-core/build/libs/rskj-core-1.0.0-WASABI.jar
+dcb170ad378477f9c4de3a4ce8e7980ed3987af0dd583e0e6b7d733f27fe1b64  /code/rskj/rskj-core/build/libs/rskj-core-1.0.0-WASABI.pom
 ```
 
 For SHA256 sum of older versions check the [releases page](https://github.com/rsksmart/rskj/releases).

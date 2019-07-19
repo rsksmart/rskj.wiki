@@ -1,4 +1,4 @@
-*For this module, it is supposed that you have an RSK node running. If not, you can read [this section to install one](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Orchid-Mainnet-Beta).*
+*For this module, it is supposed that you have an RSK node running. If not, you can read [this section to install one](https://github.com/rsksmart/rskj/wiki/Install-RskJ-and-join-the-RSK-Wasabi-Mainnet).*
 
 *For MetaMask installation go [here](https://metamask.io/).*
 

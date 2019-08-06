@@ -15,23 +15,23 @@ The installed repo public key Fingerprint is 5EED 9995 C84A 49BC 02D4  F507 DF10
 Also, the public key could be found in [Ubuntu Key Server](http://keyserver.ubuntu.com:11371/pks/lookup?op=get&search=0xDF10691F518C7BEA).
 
 ## Direct download
-The RskJ Ubuntu Package for [Wasabi 1.0.0](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages).
+The RskJ Ubuntu Package for [Wasabi 1.0.2](https://github.com/rsksmart/rskj/releases) can also be [downloaded](https://launchpad.net/~rsksmart/+archive/ubuntu/rskj/+packages).
 
 If so, you should first install `openjdk-8-jre` or `oracle-java8-installer`.
 
 Once Java is installed, move to the directory where you have the .deb file and run:
 ```bash
-$ dpkg -i rskj_1.0.0~yourUbuntuVersionName_amd64.deb
+$ dpkg -i rskj_1.0.2~yourUbuntuVersionName_amd64.deb
 ```
 
 The packages SHA256 are:
 ```bash
-acdf95d0aca6df7859fe7d0122f93dfa85792f976fd219b58646a7d4b33aacbf  rskj_1.0.0_bionic_amd64.deb
-db8a29fc322fb8c6e85851e79583658005d108438774431a192a73215c0da9de  rskj_1.0.0_bionic_i386.deb
-a5b2cc6b43de0606fa6d43f83fc91567fe04aeba91c14158b9129af1e81d986d  rskj_1.0.0_trusty_amd64.deb
-ed8a822afc28dbe69c3ea7e03492e6f642a9a14c218c605f26eba76a122f9981  rskj_1.0.0_trusty_i386.deb
-ea8ea10a983fb6a0d011926f507def41fd6ec18e7ff07818d7b0e94332c52205  rskj_1.0.0_xenial_amd64.deb
-0fed0a1c853fe92f08116f0ba4c59ef8a533741c4ae659b3f8b425105bd53180  rskj_1.0.0_xenial_i386.deb
+3dbf45d245157fc106ef97a46468fe653d9b722d7a92703c8e058d4a264a9800  rskj_1.0.2_bionic_amd64.deb
+f4367f63dafeea3ce6bbfa90e8a7ea1557dc5a011ad72ead85b6d28d13c5d6a2  rskj_1.0.2_bionic_i386.deb
+63649f07134f4a32bc411271984a63def05873603b08ce065ee5923170d69279  rskj_1.0.2_trusty_amd64.deb
+1bd3f9e0107e65a54279bb3fbdd85d98cff5b18096e13f04d1ce0528701428d4  rskj_1.0.2_trusty_i386.deb
+69f7968aff8a98eddf94c379bca2c55a18b78ad1f1cbac0f3bd85402787f0176  rskj_1.0.2_xenial_amd64.deb
+e56f3694159de37d0971867921d9dcab9e2ba8724794f010ca9c91105468d7c3  rskj_1.0.2_xenial_i386.deb
 ```
 
 

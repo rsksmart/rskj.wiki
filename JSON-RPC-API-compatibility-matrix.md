@@ -104,7 +104,7 @@ RSK is currently supporting the following:
 | debug_traceBlockByNumber | NO | |
 | debug_traceBlockByHash | NO | |
 | debug_traceBlockFromFile | NO | |
-| debug_traceTransaction | NO | |
+| debug_traceTransaction | YES | |
 | debug_vmodule | NO | |
 | debug_writeBlockProfile | NO | |
 | debug_writeMemProfile | NO | |

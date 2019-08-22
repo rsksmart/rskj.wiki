@@ -23,7 +23,7 @@ RSK is currently supporting the following:
 | eth_accounts | YES | |
 | eth_blockNumber | YES | |
 | eth_getBalance | YES | |
-| eth_getStorageAt | PARTIALLY | Option "earliest" not yet supported |	
+| eth_getStorageAt | YES | |	
 | eth_getTransactionCount | YES | |
 | eth_getBlockTransactionCountByHash | YES | |
 | eth_getBlockTransactionCountByNumber | YES | |	

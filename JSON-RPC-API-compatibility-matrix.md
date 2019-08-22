@@ -61,16 +61,16 @@ RSK is currently supporting the following:
 | db_getString | - | Deprecated |
 | db_putHex | - | Deprecated |
 | db_getHex | - | Deprecated |
-| shh_post | NO | |
-| shh_version | NO | |
-| shh_newIdentity | NO | |
-| shh_hasIdentity | NO | |
-| shh_newGroup | NO | |
-| shh_addToGroup | NO | |
-| shh_newFilter | NO | |
-| shh_uninstallFilter | NO | |
-| shh_getFilterChanges | NO | |
-| shh_getMessages | NO | |
+| shh_post | - | Whisper protocol not supported |
+| shh_version | - | Whisper protocol not supported |
+| shh_newIdentity | - | Whisper protocol not supported |
+| shh_hasIdentity | - | Whisper protocol not supported |
+| shh_newGroup | - | Whisper protocol not supported |
+| shh_addToGroup | - | Whisper protocol not supported |
+| shh_newFilter | - | Whisper protocol not supported |
+| shh_uninstallFilter | - | Whisper protocol not supported |
+| shh_getFilterChanges | - | Whisper protocol not supported |
+| shh_getMessages | - | Whisper protocol not supported |
 
 
 ## Management API methods

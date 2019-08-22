@@ -33,7 +33,7 @@ RSK is currently supporting the following:
 | eth_sign | YES | |
 | eth_sendTransaction | YES | |
 | eth_sendRawTransaction | YES | |
-| eth_call | PARTIALLY | Option "earliest" and "bloqnum" not yet supported |
+| eth_call | YES | |
 | eth_estimateGas | YES | |
 | eth_getBlockByHash | YES | |
 | eth_getBlockByNumber | PARTIALLY | Option "pending" not yet supported | 
@@ -54,8 +54,8 @@ RSK is currently supporting the following:
 | eth_getFilterChanges | YES | |
 | eth_getFilterLogs | YES | |
 | eth_getLogs | YES | |
-| eth_getWork | - | Replaced by mnr_getWork |
-| eth_submitWork | - | Replaced by mnr_submitBitcoinBlock and related methods |
+| eth_getWork | YES | Method name is mnr_getWork |
+| eth_submitWork | YES | Method name is mnr_submitBitcoinBlock |
 | eth_submitHashrate | - | |
 | db_putString | - | Deprecated |	
 | db_getString | - | Deprecated |

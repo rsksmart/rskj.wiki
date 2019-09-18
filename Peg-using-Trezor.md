@@ -1,5 +1,5 @@
 ### Summary
-This document explains how to try the 2-way peg mechanism using Trezor. You can use 2-way peg in both Testnet and Mainnet. 
+This document explains how to try the 2-way peg mechanism using Trezor. You can use 2-way peg in Testnet. 
 - [General requirements](#general-requirements)
 - [Lock: From BTC to RBTC](#from-btc-to-rbtc)
 - [Release: From RBTC to BTC](#from-rbtc-to-btc)
@@ -48,7 +48,7 @@ This document explains how to try the 2-way peg mechanism using Trezor. You can 
 
 13. Wait the stipulated time.
 
-14. Then use our [Testnet Explorer](https://explorer.testnet.rsk.co) or [Mainnet Explorer](https://explorer.rsk.co) to see your RBTC balance.
+14. Then use our [Testnet Explorer](https://explorer.testnet.rsk.co) to see your RBTC balance.
 
 ## From RBTC to BTC
 :exclamation: **Before start:** read [release requirements](BTC-RBTC-conversion#releasing-from-rbtc-to-btc).

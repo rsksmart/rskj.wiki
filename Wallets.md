@@ -1,11 +1,11 @@
 # Software wallets
 
-## Jaxx
+## Edge
 
-[![Jaxx](img/wallets/jaxx.svg)](https://jaxx.io)
+[![Edge](img/wallets/edge-wallet.png)](https://edge.app/)
 
-- [Download](https://jaxx.io/downloads.html)
-- Mainnet & Testnet integration
+- [Download](https://edge.app/)
+- Mainnet integration
 
 
 ## iBitcome
@@ -16,13 +16,11 @@
 - Mainnet integration
 
 
-## MyCrypto
+## Jaxx
 
-[![MyCrypto](img/wallets/my-crypto.svg)](https://mycrypto.com/)
+[![Jaxx](img/wallets/jaxx.svg)](https://jaxx.io)
 
-- [Download](https://download.mycrypto.com/)
-- [How to install](./RSK-with-MyCrypto)
-- [How to get an account](./Get-an-RSK-account-using-MyCrypto)
+- [Download](https://jaxx.io/downloads.html)
 - Mainnet & Testnet integration
 
 
@@ -32,6 +30,16 @@
 
 - [Download](https://metamask.io/)
 - [How to install](./Configure-Metamask-to-connect-with-RSK)
+- Mainnet & Testnet integration
+
+
+## MyCrypto
+
+[![MyCrypto](img/wallets/my-crypto.svg)](https://mycrypto.com/)
+
+- [Download](https://download.mycrypto.com/)
+- [How to install](./RSK-with-MyCrypto)
+- [How to get an account](./Get-an-RSK-account-using-MyCrypto)
 - Mainnet & Testnet integration
 
 

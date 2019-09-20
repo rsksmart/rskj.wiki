@@ -23,7 +23,7 @@ RSK is currently supporting the following:
 | eth_accounts | YES | |
 | eth_blockNumber | YES | |
 | eth_getBalance | YES | |
-| eth_getStorageAt | PARTIALLY | Option "earliest" not yet supported |	
+| eth_getStorageAt | YES | |	
 | eth_getTransactionCount | YES | |
 | eth_getBlockTransactionCountByHash | YES | |
 | eth_getBlockTransactionCountByNumber | YES | |	
@@ -33,7 +33,7 @@ RSK is currently supporting the following:
 | eth_sign | YES | |
 | eth_sendTransaction | YES | |
 | eth_sendRawTransaction | YES | |
-| eth_call | PARTIALLY | Option "earliest" and "bloqnum" not yet supported |
+| eth_call | YES | |
 | eth_estimateGas | YES | |
 | eth_getBlockByHash | YES | |
 | eth_getBlockByNumber | PARTIALLY | Option "pending" not yet supported | 
@@ -54,23 +54,23 @@ RSK is currently supporting the following:
 | eth_getFilterChanges | YES | |
 | eth_getFilterLogs | YES | |
 | eth_getLogs | YES | |
-| eth_getWork | - | Replaced by mnr_getWork |
-| eth_submitWork | - | Replaced by mnr_submitBitcoinBlock and related methods |
+| eth_getWork | YES | Method name is mnr_getWork |
+| eth_submitWork | YES | Method name is mnr_submitBitcoinBlock |
 | eth_submitHashrate | - | |
 | db_putString | - | Deprecated |	
 | db_getString | - | Deprecated |
 | db_putHex | - | Deprecated |
 | db_getHex | - | Deprecated |
-| shh_post | NO | |
-| shh_version | NO | |
-| shh_newIdentity | NO | |
-| shh_hasIdentity | NO | |
-| shh_newGroup | NO | |
-| shh_addToGroup | NO | |
-| shh_newFilter | NO | |
-| shh_uninstallFilter | NO | |
-| shh_getFilterChanges | NO | |
-| shh_getMessages | NO | |
+| shh_post | - | Whisper protocol not supported |
+| shh_version | - | Whisper protocol not supported |
+| shh_newIdentity | - | Whisper protocol not supported |
+| shh_hasIdentity | - | Whisper protocol not supported |
+| shh_newGroup | - | Whisper protocol not supported |
+| shh_addToGroup | - | Whisper protocol not supported |
+| shh_newFilter | - | Whisper protocol not supported |
+| shh_uninstallFilter | - | Whisper protocol not supported |
+| shh_getFilterChanges | - | Whisper protocol not supported |
+| shh_getMessages | - | Whisper protocol not supported |
 
 
 ## Management API methods
@@ -104,7 +104,7 @@ RSK is currently supporting the following:
 | debug_traceBlockByNumber | NO | |
 | debug_traceBlockByHash | NO | |
 | debug_traceBlockFromFile | NO | |
-| debug_traceTransaction | NO | |
+| debug_traceTransaction | YES | |
 | debug_vmodule | NO | |
 | debug_writeBlockProfile | NO | |
 | debug_writeMemProfile | NO | |

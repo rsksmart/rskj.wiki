@@ -17,7 +17,7 @@ You must consider the following requirements:
     - You need a P2PKH (pay to public key hash) Bitcoin address.
     - The address must be **whitelisted** ([what's to be whitelisted?](Whitelisting-in-RSK)).
 - #### Amount
-    - The minimum amount to lock is **0.01 BTC** for Testnet and Mainnet.
+    - The minimum amount to lock is **0.01 BTC** for Testnet and Mainnet. Any transaction with an amount lower than this minimum will be lost.
 - #### To address
     - Get it by using  [MyCrypto](https://mycrypto.com/contracts/interact) (select the RSK network, the Bridge contract is one of the existing contracts) or invoking `getFederationAddress` method of the Bridge contract at address: `0x0000000000000000000000000000000001000006` (for testnet or mainnet.
 - #### Confirmation time

@@ -35,15 +35,25 @@ e56f3694159de37d0971867921d9dcab9e2ba8724794f010ca9c91105468d7c3  rskj_1.0.2_xen
 ```
 
 
-The installer will configure your node in the following paths:
+The installer will perform the following actions in order to get everything setup:
 
- * `/etc/rsk`: the directory where the config files will be placed.
- 
- * `/usr/share/rsk`: the directory where the RskJ JAR will be placed.
- 
- * `/var/lib/rsk/database`: the directory where the database will be stored.
- 
- * `/var/log/rsk`: the directory where the logs will be stored.
+
+* User `rsk` will be created in order to run the service.
+
+* Systemd service file will be created in `/lib/systemd/system/rsk.service`
+
+* `/etc/rsk`: the directory where the config files will be placed.
+
+* `/usr/share/rsk`: the directory where the RskJ JAR will be placed.
+
+* `/var/lib/rsk/database`: the directory where the database will be stored.
+
+* `/var/log/rsk`: the directory where the logs will be stored.
+
+* Read+Write permissions will be granted to `rsk` user on `/var/lib/rsk/database`
+
+* Read+Write permissions will be granted to `rsk` user on `/var/log/rsk`
+
 
  To start the node:
  ```bash

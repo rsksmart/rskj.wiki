@@ -99,23 +99,23 @@ A, B and C share the parent P. B is the main block at height N and A and C are s
 
 This way, we compute:
 
-* **RSK** receives <img src="https://latex.codecogs.com/svg.latex?Rsk_{rwd}= \frac{FullBlock_{rwd}}{5} \implies \frac{10000}{5} \implies Rsk_{rwd} = 2000"/> 
-* **Federation** receives <img src="https://latex.codecogs.com/svg.latex?Fed_{rwd}= \frac{FullBlock_{rwd}-Rsk_{rwd}}{100} \implies \frac{10000-2000}{100} \implies Fed_{rwd} = 80"/>
+* **RSK** receives <img src="https://latex.codecogs.com/svg.latex?Rsk_{rwd}=%20\frac{FullBlock_{rwd}}{5}%20\implies%20\frac{10000}{5}%20\implies%20Rsk_{rwd}%20=%202000"/> 
+* **Federation** receives <img src="https://latex.codecogs.com/svg.latex?Fed_{rwd}=%20\frac{FullBlock_{rwd}-Rsk_{rwd}}{100}%20\implies%20\frac{10000-2000}{100}%20\implies%20Fed_{rwd}%20=%2080"/>
 
 * **Miners** receive a total of 
-<img src="https://latex.codecogs.com/svg.latex?MinerFee_{rwd}= Miner_{rwd}-PubFee_{rwd} \implies 7920-792 \implies MinerFee_{rwd} = 7128"/>
+<img src="https://latex.codecogs.com/svg.latex?MinerFee_{rwd}=%20Miner_{rwd}-PubFee_{rwd}%20\implies%207920-792%20\implies%20MinerFee_{rwd}%20=%207128"/>
 
     * **B** and **C** blocks receive Individual Mining Fee 
     
-        <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}= \frac{MinerFee_{rwd}}{S+1} \implies \frac{7128}{3} \implies IndMiningFee_{rwd} = 2376"/>
+        <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}=%20\frac{MinerFee_{rwd}}{S+1}%20\implies%20\frac{7128}{3}%20\implies%20IndMiningFee_{rwd}%20=%202376"/>
     
         *In this case blocks are not published late so L is 0, that is why* <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}"/> *is used in the calculation instead of* <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}"/>
 
     * **A** receives
-    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=IndMiningFee_{rwd} - L"/>
-    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=IndMiningFee_{rwd} - \frac{(D-1) * IndMiningFee_{Rwd}}{20}"/>
-    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}= 2376 = IndMiningFee_{rwd} - \frac{(2-1) * 2376}{20}"/>
-    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}= 2257"/>
+    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=IndMiningFee_{rwd}%20-%20L"/>
+    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=IndMiningFee_{rwd}%20-%20\frac{(D-1)%20*%20IndMiningFee_{Rwd}}{20}"/>
+    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=%202376%20=%20IndMiningFee_{rwd}%20-%20\frac{(2-1)%20*%202376}{20}"/>
+    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=%202257"/>
     *In this case A was published late so L is not 0, that is why* <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}"/> *is used in the calculation instead of* <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}"/>
 
 For this example, an assumption that there wasn’t a broken rule for any block was made. Otherwise, fees paid should have been calculated using <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwdBroken}"/>.

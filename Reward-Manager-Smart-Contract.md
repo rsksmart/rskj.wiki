@@ -53,7 +53,7 @@ Now we present several different scenarios:
     The miner of the block at height N is paid <img src="https://latex.codecogs.com/svg.latex?Miners_{rwd}"/>
     * **Rule was broken**
 The miner is paid the ~90% of <img src="https://latex.codecogs.com/svg.latex?Miners_{rwd}"/> which is defined as 
-<center><img src="https://latex.codecogs.com/svg.latex? Miners_{rwdBroken}=Miners_{rwd}-\frac{Miners_{rwd}}{10} "/></center>
+<center><img src="https://latex.codecogs.com/svg.latex?%20Miners_{rwdBroken}=Miners_{rwd}-\frac{Miners_{rwd}}{10}%20%22"/></center>
 
 2. There are siblings at height N. 
 Each sibling will have a respective publisher and miner, so we define:

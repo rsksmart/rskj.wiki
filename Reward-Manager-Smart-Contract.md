@@ -41,7 +41,7 @@ The payment for the miners of the main block, the siblings and the publishers wi
 
 *It’s important to notice that these are integer divisions where results are rounded down. That’s why:* 
 
-<center><img src="https://latex.codecogs.com/svg.latex?\frac{\textit{4}}{\textit{5}} * FullBlock_{rwd} \neq FullBlock_{rwd}-\frac{FullBlock_{rwd}}{5}"/></center>
+<center><img src="https://latex.codecogs.com/svg.latex?\frac{\textit{4}}{\textit{5}}*FullBlock_{rwd}%20\neq%20FullBlock_{rwd}-\frac{FullBlock_{rwd}}{5}"/></center>
 
 
 <br/>

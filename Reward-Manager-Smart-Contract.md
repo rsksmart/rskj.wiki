@@ -84,7 +84,7 @@ Finally, with all the previous variables computed, the payments will be performe
 Each **publisher** receives <img src="https://latex.codecogs.com/svg.latex?PubFee_{rwd}"/>
 The **miner of the main block** receives <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}"/>
 Also, for **each sibling**, a new amount needs to be calculated. This is, for each late block that the sibling published, it receives a punishment of the ~5% of <img src="https://latex.codecogs.com/svg.latex?IndMiningFee{rwd}"/>. The sibling is added on the block N+D for some positive value of D. A punishment for late publication is calculated for each as <img src="https://latex.codecogs.com/svg.latex?L=%20\frac{(D-1)%20*%20IndMiningFee_{Rwd}}{20}"/>
-Then the respective miners are paid <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}= IndMiningFee_{Rwd} - L"/>
+Then the respective miners are paid <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=%20IndMiningFee_{Rwd}%20-%20L"/>
 
 The remaining amount of <img src="https://latex.codecogs.com/svg.latex?Miners_{rwd}"/> is added to a balance called **Burned Balance**. As of this writing, burned money is lost but changes may apply. The Burned Balance is given by rounding errors or punishments.
 

@@ -21,9 +21,11 @@
 
 ### Mining
 - [Merged mining basics and implementation](https://github.com/rsksmart/rskj/wiki/Merged-Mining)
+- [Merged Mining Implementation Guide](Merged-Mining-Implementation-Guide)
 - [JSON-RPC API](https://github.com/rsksmart/rskj/wiki/JSON-RPC-API)
 - [Merged mining setup for pools](Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool)
 - [Mining local network](Running-your-own-mining-local-network)
+- [Reward Manager Smart Contract (REMASC)](Reward-Manager-Smart-Contract)
 
 ### Utilities/Tools
 - [RSK Console](RSK-Console)

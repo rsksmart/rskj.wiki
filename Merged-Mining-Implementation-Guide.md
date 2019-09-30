@@ -1,5 +1,3 @@
-# Merged Mining Implementation Guide
-
 ## About
 
 Description of steps to follow in order to add RSK merged mining capabilities to a mining pool software.

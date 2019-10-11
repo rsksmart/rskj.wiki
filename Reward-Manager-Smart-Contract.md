@@ -1,6 +1,6 @@
 ## About
 
-Remasc is a pre-compiled smart-contract that is executed on every block and has the responsibility to fairly distribute rewards collected from transaction fees into several participants of the network. However the distribution of rewards of a block is only performed once the block reaches a certain maturity. In other words, the rewards are paid only after a  fixed number of blocks have confirmed a block. With the exception of the first blocks in the blockchain after genesis, every time a block is added to the blockchain another previous block reaches maturity and its rewards are paid. 
+Reward Manager Smart Contract (REMASC) is a pre-compiled smart-contract that is executed on every block and has the responsibility to fairly distribute rewards collected from transaction fees into several participants of the network. However the distribution of rewards of a block is only performed once the block reaches a certain maturity. In other words, the rewards are paid only after a  fixed number of blocks have confirmed a block. With the exception of the first blocks in the blockchain after genesis, every time a block is added to the blockchain another previous block reaches maturity and its rewards are paid. 
 
 ## How it Works ?
 The Remasc contract maintains different internal accounts. One of these internal accounts is called Reward Balance. The Reward Balance always exists and its value can change when a new block is processed because of any of the following reasons:
@@ -27,22 +27,21 @@ The payment for the miners of the main block, the siblings and the publishers wi
 
 * RSK will receive a fee of ~20% of the full block reward:
 
-<center><img src="https://latex.codecogs.com/svg.latex?Rsk_{rwd}=\frac{FullBlock_{rwd}}{5}"/></center>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?Rsk_{rwd}=\frac{FullBlock_{rwd}}{5}"/></p>
 
 * Federation will receive a fee of  ~0.8% of the full block reward:
 
-<center><img src="https://latex.codecogs.com/svg.latex?Fed_{rwd}=\frac{FullBlock_{rwd}-Rsk_{rwd}}{100}"/></center>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?Fed_{rwd}=\frac{FullBlock_{rwd}-Rsk_{rwd}}{100}"/></p>
 
 * Miners will receive a payment of ~79,2% of the full block reward: 
 
-<center><img src="https://latex.codecogs.com/svg.latex?Miners_{rwd}=FullBlock_{rwd}-Rsk_{rwd}-Fed_{rwd}"/></center>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?Miners_{rwd}=FullBlock_{rwd}-Rsk_{rwd}-Fed_{rwd}"/></p>
 
 <br/>
 
 *It’s important to notice that these are integer divisions where results are rounded down. That’s why:* 
 
-<center><img src="https://latex.codecogs.com/svg.latex?\frac{\textit{4}}{\textit{5}} * FullBlock_{rwd} \neq FullBlock_{rwd}-\frac{FullBlock_{rwd}}{5}"/></center>
-
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?\frac{\textit{4}}{\textit{5}}*FullBlock_{rwd}%20\neq%20FullBlock_{rwd}-\frac{FullBlock_{rwd}}{5}"/></p>
 
 <br/>
 
@@ -53,7 +52,7 @@ Now we present several different scenarios:
     The miner of the block at height N is paid <img src="https://latex.codecogs.com/svg.latex?Miners_{rwd}"/>
     * **Rule was broken**
 The miner is paid the ~90% of <img src="https://latex.codecogs.com/svg.latex?Miners_{rwd}"/> which is defined as 
-<center><img src="https://latex.codecogs.com/svg.latex? Miners_{rwdBroken}=Miners_{rwd}-\frac{Miners_{rwd}}{10} "/></center>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?%20Miners_{rwdBroken}=Miners_{rwd}-\frac{Miners_{rwd}}{10}%20%22"/></p>
 
 2. There are siblings at height N. 
 Each sibling will have a respective publisher and miner, so we define:
@@ -62,13 +61,13 @@ Each sibling will have a respective publisher and miner, so we define:
    <center><img src="https://latex.codecogs.com/svg.latex?PubFee_{rwd}=\frac{Miners_{rwd}}{10}"/></center>
    
    * **Miner Fee** (~90% of <img src="https://latex.codecogs.com/svg.latex?Miners_{rwd}"/>)
-       <center><img src="https://latex.codecogs.com/svg.latex?MinersFee_{rwd}=Miners_{rwd}-PubFee_{rwd}"/></center>
+       <p align="center"><img src="https://latex.codecogs.com/svg.latex?MinersFee_{rwd}=Miners_{rwd}-PubFee_{rwd}"/></p>
 
     If we call S to the number of siblings, we define:
     
      * **Individual Publisher Fee** 
 
-   <center><img src="https://latex.codecogs.com/svg.latex?IndPubFee_{rwd}=\frac{PubFee_{rwd}}{S}"/></center>
+   <p align="center"><img src="https://latex.codecogs.com/svg.latex?IndPubFee_{rwd}=\frac{PubFee_{rwd}}{S}"/></p>
    
    * **Individual Mining Fee** 
    
@@ -83,8 +82,8 @@ Finally, with all the previous variables computed, the payments will be performe
 
 Each **publisher** receives <img src="https://latex.codecogs.com/svg.latex?PubFee_{rwd}"/>
 The **miner of the main block** receives <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}"/>
-Also, for **each sibling**, a new amount needs to be calculated. This is, for each late block that the sibling published, it receives a punishment of the ~5% of <img src="https://latex.codecogs.com/svg.latex?IndMiningFee{rwd}"/>. The sibling is added on the block N+D for some positive value of D. A punishment for late publication is calculated for each as <img src="https://latex.codecogs.com/svg.latex?L= \frac{(D-1) * IndMiningFee_{Rwd}}{20}"/>
-Then the respective miners are paid <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}= IndMiningFee_{Rwd} - L"/>
+Also, for **each sibling**, a new amount needs to be calculated. This is, for each late block that the sibling published, it receives a punishment of the ~5% of <img src="https://latex.codecogs.com/svg.latex?IndMiningFee{rwd}"/>. The sibling is added on the block N+D for some positive value of D. A punishment for late publication is calculated for each as <img src="https://latex.codecogs.com/svg.latex?L=%20\frac{(D-1)%20*%20IndMiningFee_{Rwd}}{20}"/>
+Then the respective miners are paid <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=%20IndMiningFee_{Rwd}%20-%20L"/>
 
 The remaining amount of <img src="https://latex.codecogs.com/svg.latex?Miners_{rwd}"/> is added to a balance called **Burned Balance**. As of this writing, burned money is lost but changes may apply. The Burned Balance is given by rounding errors or punishments.
 
@@ -99,24 +98,24 @@ A, B and C share the parent P. B is the main block at height N and A and C are s
 
 This way, we compute:
 
-* **RSK** receives <img src="https://latex.codecogs.com/svg.latex?Rsk_{rwd}= \frac{FullBlock_{rwd}}{5} \implies \frac{10000}{5} \implies Rsk_{rwd} = 2000"/> 
-* **Federation** receives <img src="https://latex.codecogs.com/svg.latex?Fed_{rwd}= \frac{FullBlock_{rwd}-Rsk_{rwd}}{100} \implies \frac{10000-2000}{100} \implies Fed_{rwd} = 80"/>
+* **RSK** receives <img src="https://latex.codecogs.com/svg.latex?Rsk_{rwd}=%20\frac{FullBlock_{rwd}}{5}%20\implies%20\frac{10000}{5}%20\implies%20Rsk_{rwd}%20=%202000"/> 
+* **Federation** receives <img src="https://latex.codecogs.com/svg.latex?Fed_{rwd}=%20\frac{FullBlock_{rwd}-Rsk_{rwd}}{100}%20\implies%20\frac{10000-2000}{100}%20\implies%20Fed_{rwd}%20=%2080"/>
 
-* **Miners** receive a total of 
-<img src="https://latex.codecogs.com/svg.latex?MinerFee_{rwd}= Miner_{rwd}-PubFee_{rwd} \implies 7920-792 \implies MinerFee_{rwd} = 7128"/>
+* **Miners** receive a total of <p align="center"><img src="https://latex.codecogs.com/svg.latex?MinerFee_{rwd}=%20Miner_{rwd}-PubFee_{rwd}%20\implies%207920-792%20\implies%20MinerFee_{rwd}%20=%207128"/></center>
 
     * **B** and **C** blocks receive Individual Mining Fee 
     
-        <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}= \frac{MinerFee_{rwd}}{S+1} \implies \frac{7128}{3} \implies IndMiningFee_{rwd} = 2376"/>
+        <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}=%20\frac{MinerFee_{rwd}}{S+1}%20\implies%20\frac{7128}{3}%20\implies%20IndMiningFee_{rwd}%20=%202376"/>
     
         *In this case blocks are not published late so L is 0, that is why* <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}"/> *is used in the calculation instead of* <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}"/>
 
     * **A** receives
-    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=IndMiningFee_{rwd} - L"/>
-    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=IndMiningFee_{rwd} - \frac{(D-1) * IndMiningFee_{Rwd}}{20}"/>
-    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}= 2376 = IndMiningFee_{rwd} - \frac{(2-1) * 2376}{20}"/>
-    <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}= 2257"/>
-    *In this case A was published late so L is not 0, that is why* <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}"/> *is used in the calculation instead of* <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}"/>
+        <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=IndMiningFee_{rwd}%20-%20L"/>
+        <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=IndMiningFee_{rwd}%20-%20\frac{(D-1)%20*%20IndMiningFee_{Rwd}}{20}"/>
+        <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=%202376%20=%20IndMiningFee_{rwd}%20-%20\frac{(2-1)%20*%202376}{20}"/>
+        <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}=%202257"/>
+
+        *In this case A was published late so L is not 0, that is why* <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwd}"/> *is used in the calculation instead of* <img src="https://latex.codecogs.com/svg.latex?IndMiningFee_{rwd}"/>
 
 For this example, an assumption that there wasn’t a broken rule for any block was made. Otherwise, fees paid should have been calculated using <img src="https://latex.codecogs.com/svg.latex?IndMiningFeeLate_{rwdBroken}"/>.
 

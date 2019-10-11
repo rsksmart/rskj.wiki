@@ -5,6 +5,18 @@ RSK is currently providing two public nodes for testing purposes:
 * https://public-node.testnet.rsk.co (Testnet)
 * https://public-node.rsk.co (Mainnet)
 
+
+## Versioning
+
+Current and previous versions are accesible through this routing:
+
+* `/`: version `1.0.2`.
+* `/1.1.0`, `/1.1.0/`: current version `1.1.0`.
+* `/1.0.2`, `/1.0.2/`: version `1.0.2`.
+
+Eventually, the use of only `/` will be deprecated.
+
+
 ## Supported RPC methods
 
 These nodes are supporting the following JSON RPC methods:

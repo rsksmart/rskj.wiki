@@ -1,4 +1,4 @@
-Starting on [RSK WASABI v1.0.2](https://github.com/rsksmart/rskj/releases/tag/WASABI-1.0.2), you can export the blockchain to a graph format file so you can view it using a graph viewer program.
+Starting on [RSK WASABI v1.1.0](https://github.com/rsksmart/rskj/releases/tag/WASABI-1.1.0), you can export the blockchain to a graph format file so you can view it using a graph viewer program.
 
 Follow these instructions:
 1. Generate the .tgf file

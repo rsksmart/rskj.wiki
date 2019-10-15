@@ -7,6 +7,7 @@
 - [wallet](#wallet)
 - [scoring](#scoring)
 - [miner](#miner)
+- [blockchain.gc](#blockchaingc)
 - [blockchain.config.name](#blockchainconfigname)
 - [bind_address](#bind_address)
 - [public.ip](#publicip)
@@ -136,7 +137,8 @@ modules = [
     { name: "evm", version: "1.0", enabled: "true" },
     { name: "sco", version: "1.0", enabled: "true" },
     { name: "txpool", version: "1.0", enabled: "true" },
-    { name: "personal", version: "1.0", enabled: "true" }
+    { name: "personal", version: "1.0", enabled: "true" },
+    { name: "rsk", version: "1.0", enabled: "true" }
 ]
 ```
 It is possible to enable/disable particular methods in a module.
@@ -198,6 +200,12 @@ scoring {
 ```
 ## miner
 For more information about configuring RSK node to mine go [here](https://github.com/rsksmart/rskj/wiki/Configure-your-RSK-node-to-be-used-from-a-merge-mining-pool).
+
+## blockchain.gc
+You can enable/disable garbage collector functionality and configure its behaviour.
+* `blockchain.gc.enable = [true/false]` enables the garbage collection. Default value is `false`.
+* `blockchain.gc.epochs = int` number of generations that are kept. The oldest generation is the one to be discarded after every GC cycle.
+* `blockchain.gc.blocksPerEpoch = int` number of blocks to be discarded for every epoch. The maximum number of accesible blocks -with GC enabled- is the result of multiplying `epochs` times `blocksPerEpoch`.
 
 ## blockchain.config.name
 It is a string that describe the name of the configuration.

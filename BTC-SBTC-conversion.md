@@ -1,1 +1,1 @@
-This page is **outdated**, please refer [here](https://github.com/rsksmart/rskj/wiki/BTC-RBTC-conversion).
+This page was moved: [https://developers.rsk.co/rsk/rbtc/conversion/](https://developers.rsk.co/rsk/rbtc/conversion/)

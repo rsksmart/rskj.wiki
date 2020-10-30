@@ -1,1 +1,0 @@
-This page was moved: [https://developers.rsk.co/rsk/rbtc/conversion/whitelist/](https://developers.rsk.co/rsk/rbtc/conversion/whitelist/)

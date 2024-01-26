@@ -1,1 +1,1 @@
-This page was moved: [https://developers.rsk.co/rsk/node/architecture/json-rpc/](https://developers.rsk.co/rsk/node/architecture/json-rpc/)
+This page was moved: [https://developers.rsk.co/rsk/node/architecture/json-rpc/](https://developers.rsk.co/rsk/node/architecture/json-rpc)

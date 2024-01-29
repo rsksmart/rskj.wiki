@@ -1,1 +1,1 @@
-This page was moved: [https://developers.rsk.co/rsk/node/configure/](https://developers.rsk.co/rsk/node/configure/)
+This page was moved: [https://dev.rootstock.io/rsk/node/configure/reference](https://dev.rootstock.io/rsk/node/configure/reference)

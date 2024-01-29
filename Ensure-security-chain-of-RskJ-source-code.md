@@ -1,1 +1,1 @@
-This page was moved: [https://developers.rsk.co/](https://developers.rsk.co/)
+This page was moved: [https://dev.rootstock.io/rsk/node/security-chain](https://dev.rootstock.io/rsk/node/security-chain)

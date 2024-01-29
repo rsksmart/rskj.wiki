@@ -1,1 +1,1 @@
-This page was moved: [https://developers.rsk.co/rsk/architecture/account-based/](https://developers.rsk.co/rsk/architecture/account-based/)
+This page was moved: [https://dev.rootstock.io/wallet/use/mycrypto](https://dev.rootstock.io/wallet/use/mycrypto)

@@ -1,1 +1,1 @@
-This page was moved: [https://developers.rsk.co/rsk/](https://developers.rsk.co/rsk/)
+This page was moved: [https://dev.rootstock.io/kb/rskj-for-developers](https://dev.rootstock.io/kb/rskj-for-developers)

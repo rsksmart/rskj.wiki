@@ -1,1 +1,1 @@
-This page was moved: [https://developers.rsk.co/develop/](https://developers.rsk.co/develop/)
+This page was moved: [https://dev.rootstock.io/kb/deploy-smart-contracts](https://dev.rootstock.io/kb/deploy-smart-contracts)
